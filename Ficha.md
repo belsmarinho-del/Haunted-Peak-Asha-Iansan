@@ -51,3 +51,11 @@
 
 ㅤㅤㅤ· · ─ ·✶· ─ · · [𝐏𝐎𝐃𝐄𝐑 𝐀𝐓𝐈𝐕𝐎] ⛧⃝𓄃 𝖗𝖊𝖈𝖐𝖔𝖓𝖎𝖓𝖌 𝖔𝖋 𝖙𝖍𝖊 𝖈𝖗𝖔𝖜 𝖒𝖆𝖙𝖗𝖔𝖓ⵑ
 ㅤㅤㅤ⤿ Amália Blackbeak abre seu próprio espírito como um receptáculo para convocar entidades do além e lhes ceder o controle temporário de seu físico. 1 vez por cena, ela pode se tornar o avatar de um espírito ancestral — feito notável que já realizou com a própria Matrona dos Corvos —, mantendo a possessão por até 3 turnos. Durante esse período, Amália assume os traços físicos, a imponência e os poderes arcanos ou divinos da entidade incorporada. O tributo dessa comunhão extrema drena sua vitalidade e vontade; ao término da possessão, ela sofre exaustão profunda e desvantagem em testes de Constituição e Vontade por 2 turnos.
+
+ㅤㅤㅤ· · ─ ·✶· ─ · · [𝐑𝐄𝐋𝐈́𝐐𝐔𝐈𝐀] ⛧⃝𓄃 𝖘𝖍𝖗𝖔𝖚𝖉 𝖔𝖋 𝖙𝖍𝖊 𝖕𝖑𝖚𝖒𝖊𝖉 𝖘𝖍𝖆𝖉𝖔𝖜ⵑ
+
+ㅤㅤㅤ⤿ Um manto sombrio e vivo, composto por um aglomerado denso de penas negras entrelaçadas com fios místicos, dotado de consciência própria e capaz de agir como uma extensão direta do corpo de Amália Blackbeak. Ao vesti-lo, ela se funde às sombras ao redor, tornando-se ofuscada e blindando sua presença contra radares místicos, detecções arcanas e sensores; ainda assim, pode ser localizada caso falhe em seu ocultamento e quem tentar rastreá-la obtenha um resultado igual ou superior a CD 17.
+
+ㅤㅤㅤAmália pode expandir o manto para envolver uma área de até 13 metros, manipulando suas penas e dobras sombrias como membros adicionais para agarrar, desviar, cobrir ou alcançar objetos e alvos à distância. A relíquia é imune a danos mágicos, não podendo ser destruída ou avariada por feitiços ou efeitos arcanos.
+
+ㅤㅤㅤO tributo de ceder espaço a uma relíquia consciente e sombria é absoluto: se o manto for dissipado bruscamente ou forçado ao limite, Amália sofre desvantagem em testes de Percepção e Furtividade por 1 turno. Pior ainda, se permanecer envolvida pela relíquia por tempo demais sem recuar para a luz ou para a própria identidade, a consciência sombria pode absorvê-la por completo, fazendo-a se perder nas sombras e jamais voltar.
