@@ -102,3 +102,16 @@ Obs: Esta cena se passa após os acontecimentos em ''Is Coming To Get You.md''
 
 ㅤㅤㅤ⸻ 𝖁𝖔𝖈𝖊̂ 𝖉𝖊𝖛𝖊 𝖒𝖊 𝖊𝖓𝖙𝖊𝖓𝖉𝖊𝖗, 𝖓𝖆̃𝖔? 𝕾𝖔𝖇𝖗𝖊 𝖔𝖘 𝕻𝖊𝖗𝖕𝖊́𝖙𝖚𝖔𝖘, 𝖆𝖋𝖎𝖓𝖆𝖑, 𝖘𝖚𝖆 𝕾𝖆𝖓𝖐𝖙𝖆, 𝖆 𝖉𝖔𝖈𝖊 𝕮𝖑𝖎𝖔𝖉𝖍𝖓𝖆, 𝖊𝖗𝖆 𝖚𝖒𝖆 𝖉𝖊𝖑𝖊𝖘... 𝖆 𝖕𝖗𝖔́𝖕𝖗𝖎𝖆 𝖊𝖓𝖈𝖆𝖗𝖓𝖆𝖈̧𝖆̃𝖔 𝖉𝖔 𝕯𝖊𝖘𝖙𝖎𝖓𝖔. ⸻ disparou Mary-Ann em um tom atropelado, dando um passo para trás enquanto a aura iridescente e gnóstica ao seu redor começava a cintilar de forma instável, ansiosa por se dissolver de volta nas brumas do sonho.
 
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤ𝔄mália afrouxou os dedos em torno da xícara. Queria perguntar mais sobre Regina e Godfrey, mas não tentou impedir a avó de partir.
+ㅤㅤㅤ
+ㅤㅤㅤ— Entendo, vovó. Espero que reencontre Morpheus em segurança. — Ela sorriu, ainda cansada. — Só não sei tanto sobre os Perpétuos quanto a senhora imagina.
+ㅤㅤㅤ
+ㅤㅤㅤ𝔄o ouvir o nome de Clíodhna, seus dedos tocaram a cicatriz junto à têmpora. Uma palavra da avó a inquietava.
+ㅤㅤㅤ
+ㅤㅤㅤ— A senhora disse que minha Matrona era uma deles... Aconteceu alguma coisa com ela?
+ㅤㅤㅤ
+ㅤㅤㅤ𝔄mália olhou para Cordélia, desejando ampará-la, mas sem forçar proximidade.
+ㅤㅤㅤ
+ㅤㅤㅤ— Ficarei com minha irmã, se ela quiser. Há algo que eu possa fazer para protegê-la enquanto a senhora estiver longe?
