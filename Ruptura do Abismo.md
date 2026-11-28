@@ -87,3 +87,13 @@ Resumo: Amália aceita guiar o grupo por Sorrow Peak com seus fios do destino, m
 ㅤㅤㅤ
 Recursos Utilizados:
 ⤿ Poder ativo — fate’s weave: tramas para guiar o grupo por Sorrow Peak (1/3).
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤSem mais demora sob o céu sem estrelas de 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐, 𝕷𝖞𝖆𝖓𝖓𝖆 𝕭𝖊𝖗𝖎𝖐𝖔𝖛, 𝕺𝖇𝖎𝖊 𝕾𝖙𝖔𝖓𝖊 e 𝕯𝖚𝖓𝖈𝖆𝖓 𝕭𝖎𝖘𝖍𝖔𝖕 assumiram o centro das atenções e guiaram os estudantes para que se deitassem no chão frio do pátio, formando um grande círculo concêntrico sobre as pedras escuras. Assim que todos se acomodaram, os três portadores de 𝕸𝖆𝖌𝖎𝖆 𝕾𝖊𝖑𝖛𝖆𝖌𝖊𝖒 posicionaram-se ao redor e começaram a entoar um cântico primevo; suas vozes se mesclaram em uma cadência grave, ancestral e hipnótica que parecia vibrar diretamente no ar úmido da madrugada.
+
+ㅤㅤAo som das primeiras sílabas, as velas dispostas ao redor do círculo acenderam-se sozinhas, lançando chamas inquietas contra a penumbra. De prontidão, os 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 𝕲𝖓𝖔́𝖘𝖙𝖎𝖈𝖔𝖘 mantiveram-se atentos ao vínculo mental do grupo enquanto os fios de 𝕬𝖒𝖆́𝖑𝖎𝖆 pareciam tomar vida própria no ar para dar início à ritualística. Com precisão firme, 𝕺𝖇𝖘𝖎𝖉𝖎𝖆𝖓 tecia os fios que se atrelavam a cada um dos jovens deitados, conduzindo-os gradualmente ao limiar do estado de semi-morte, ao mesmo tempo em que 𝕯𝖚𝖓𝖈𝖆𝖓 𝕭𝖎𝖘𝖍𝖔𝖕 continha suas almas para que não se dispersassem no vazio e 𝕷𝖞𝖆𝖓𝖓𝖆 erguia uma barreira vigilante, garantindo que nenhum espírito invasor aproveitasse a brecha para usá-los como porta de entrada.
+
+ㅤㅤÀ medida que o rito se aprofundava, a energia dos 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 𝕲𝖓𝖔́𝖘𝖙𝖎𝖈𝖔𝖘 manifestou-se com nitidez sobre o plano espiritual: uma rasga-mortalha de energia onírica surgiu na mente de 𝕰𝖉𝖌𝖆𝖗, abrindo-se sobre ele como uma máscara etérea e vigilante, enquanto o mesmo fenômeno ocorria com 𝕬𝖘𝖙𝖊𝖗, revelando em seu caso a faceta imponente e abissal de um 𝕷𝖊𝖛𝖎𝖆𝖙𝖆̃ erguendo-se para sustentar a ancoragem das consciências.
+
+ㅤㅤEntão, a visão de todos começou a escurecer por completo, mergulhando em um breu denso e sombrio enquanto suas almas eram arrastadas com força através do Véu até 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐. A travessia não teve suavidade alguma: um atrás do outro, seus espíritos despencaram e começaram a rolar desordenadamente por um longo hall de escadas de pedra fria, caindo com baques secos no chão sombrio enquanto, mais à frente, o ar vibrava com gritos e sons guturais ecoando pelas galerias — o estrondo inequívoco de uma batalha em curso.
