@@ -130,3 +130,24 @@ Recursos Utilizados:
 ㅤㅤAo redor daquela disputa violenta, em contraste perturbador com o tumulto, outros inúmeros mortos vagavam lentamente pelas beiradas das galerias sem propósito algum, com olhares vazios e passos arrastados, perdidos na própria inércia enquanto os mais agressivos avançavam sobre a brecha. No entanto, antes que qualquer um dos presentes pudesse dar um passo sequer para intervir, um rugir gutural e profundo sacudiu as paredes de pedra desde as profundezas mais à frente — fazendo a penumbra de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 começar a se tingir por completo de um brilho rubro e sufocante.
 
 ㅤㅤㅤ⸻ 𝐕𝐚𝐦𝐨𝐬 𝐚𝐯𝐚𝐧𝐜̧𝐚𝐫 𝐚𝐧𝐭𝐞𝐬 𝐪𝐮𝐞 𝐞𝐥𝐞𝐬 𝐧𝐨𝐬 𝐧𝐨𝐭𝐞𝐦. 𝐓𝐞𝐦𝐨𝐬 𝐪𝐮𝐞 𝐬𝐚𝐢𝐫 𝐝𝐚𝐪𝐮𝐢 𝐬𝐞𝐦 𝐬𝐞𝐫𝐦𝐨𝐬 𝐩𝐞𝐫𝐜𝐞𝐛𝐢𝐝𝐨𝐬. ⸻ proferia 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍, enquanto 𝕸𝖎𝖓𝖆 estava ao lado dela, desenhando símbolos com nanquim sobre o solo, demarcando uma trilha para que pudessem encurtar o caminho da volta na medida em que o grupo avançava até uma espécime de construção arcaica e que se estendia pelo horizonte; 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆. 
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAmália sentiu a mão de Godfrey firme na sua antes mesmo de abrir os olhos. O calor era a única coisa estável naquela dimensão cinza, onde a penumbra ganhava um brilho rubro e sufocante. Apertou os dedos dele por um instante, sem palavras, e manteve a outra mão apoiada no chão. Os fios ainda ligavam sua respiração às dos colegas, tensos como cordas puxadas por ventos diferentes.
+ㅤㅤㅤ
+ㅤㅤㅤErgueu o rosto para a brecha. A fenda pulsava como uma ferida viva, e os espectros se empurravam para dentro dela, rasgando uns aos outros. Amália não se aproximou. Observou o movimento por inteiro, procurando padrões: os mais agressivos avançavam sempre pelo mesmo flanco, enquanto os vagantes pareciam alheios à disputa. Mediu a distância até a parede e a passagem estreita que levava à construção arcaica. A Análise Tática precisava servir para algo além de manter a calma.
+ㅤㅤㅤ
+ㅤㅤㅤUm cheiro acre, parecido com ferro queimado, subiu da fenda. Amália franziu o nariz, concentrou-se e reconheceu o resíduo de Podridão que sentira na queda, agora mais denso. A aranha de sombra sob o esterno se contraiu, como se reagisse antes dela. Não disse nada em voz alta. Passou a informação a Godfrey apenas com o aperto da mão, um sinal que só ele poderia entender.
+ㅤㅤㅤ
+ㅤㅤㅤLembrou-se da trilha de símbolos de nanquim que encurtaria o retorno. Amália não a tocou. Quando alguém falou em avançar antes que os notassem, ela não se levantou logo. Virou-se para Godfrey, baixou a voz e perguntou se ele conhecia o caminho até a Mansão Endiabrada e qual seria o custo de atravessar até lá com os fios esticados. Não queria seguir uma trilha sem saber o preço.
+ㅤㅤㅤ
+ㅤㅤㅤManteve a lâmina curta guardada na cintura e sentiu o manto de penas arrastar pelas pedras. Os fios continuavam presos aos colegas, sustentados sem novas tramas. Quando respirou fundo, a enxaqueca das teias latejou atrás dos olhos, e Amália esperou que a dor cedesse antes de se mover.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália segura a mão de Godfrey, identifica resíduos de Podridão mais densos na fenda e pergunta a ele o caminho e o custo até a Mansão Endiabrada antes de avançar.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder: Fate's Weave: Shadow Crows (teia do destino), sustentando os fios que já ligam Amália aos colegas (3/3).
+⤿ Perícia: Análise Tática, para identificar padrões de movimento dos espectros.
+⤿Conhecimento: Iniciação à Arte da Khemia, para reconhecer o resíduo de Podridão na fenda.
