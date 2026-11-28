@@ -69,3 +69,21 @@ Resumo: Amália ouve Cornelius anunciar a expedição a Sorrow Peak para fechar 
 
 ㅤㅤㅤ⸻ 𝐏𝐫𝐞𝐬𝐭𝐞𝐦 𝐚𝐭𝐞𝐧𝐜̧𝐚̃𝐨 𝐧𝐨 𝐭𝐞𝐦𝐩𝐨: 𝐧𝐨́𝐬 𝐭𝐞𝐦𝐨𝐬 𝐞𝐱𝐚𝐭𝐚𝐦𝐞𝐧𝐭𝐞 𝐚𝐭𝐞́ 𝐨 𝐚𝐦𝐚𝐧𝐡𝐞𝐜𝐞𝐫 𝐩𝐚𝐫𝐚 𝐫𝐞𝐭𝐨𝐫𝐧𝐚𝐫. 𝐒𝐞 𝐨 𝐬𝐨𝐥 𝐧𝐚𝐬𝐜𝐞𝐫 𝐞 𝐚𝐢𝐧𝐝𝐚 𝐞𝐬𝐭𝐢𝐯𝐞𝐫𝐦𝐨𝐬 𝐝𝐨 𝐨𝐮𝐭𝐫𝐨 𝐥𝐚𝐝𝐨, 𝐨 𝐯𝛊́𝐧𝐜𝐮𝐥𝐨 𝐬𝐞 𝐫𝐨𝐦𝐩𝐞 — 𝐞 𝐭𝐨𝐝𝐨𝐬 𝐧𝐨́𝐬 𝐟𝐢𝐜𝐚𝐫𝐞𝐦𝐨𝐬 𝐩𝐫𝐞𝐬𝐨𝐬 𝐞𝐦 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 𝐩𝐚𝐫𝐚 𝐬𝐞𝐦𝐩𝐫𝐞.
 
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAmália sentiu a aranha de sombra se contrair sob o esterno quando Godfrey a chamou de Vernáculo, diante de tantos olhos. Não se afastou. Seu olhar foi do irmão para o trio que avançara sobre o pátio, Lyanna, Dunca e Obie, e voltou a Godfrey, notando o cansaço escondido em sua postura.
+ㅤㅤㅤ
+ㅤㅤㅤAjustou o manto de penas sobre os ombros e deixou que o tecido cobrisse a mão direita, ainda sem firmeza. Sentiu o peso da lâmina curta na cintura e decidiu que não a sacaria ali. Antes de qualquer coisa, precisava saber o que estava sendo pedido.
+ㅤㅤㅤ
+ㅤㅤㅤ— Eu vou guiar o grupo por Sorrow Peak, Godfrey. — A voz saiu baixa, mas firme. — Só quero que você me diga o que os meus fios precisam fazer e para onde devem nos levar. Não vou puxar ninguém para um lugar que eu não conheço.
+ㅤㅤㅤ
+ㅤㅤㅤFechou os olhos por um instante e sentiu os fios invisíveis do destino vibrarem sob a pele, como cordas esticadas demais. Voltou o rosto para Lyanna, cujos dedos ainda tecem a trama sombria. Não a desafiou. Apenas começou a tecer, devagar, um caminho que ainda não tinha forma definida.
+ㅤㅤㅤ
+ㅤㅤㅤImaginou os colegas seguindo aquele fio sem saber onde ele terminava, e a respiração encurtou. Forçou o ar até o fundo do peito, fechou a mão sobre a bainha da lâmina e manteve a trama presa entre os dedos. Se ia guiá-los, faria isso de olhos abertos, sem prometer um caminho que ainda não conhecia.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália aceita guiar o grupo por Sorrow Peak com seus fios do destino, mas pede a Godfrey que explique o caminho e o destino antes de agir.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder ativo — fate’s weave: tramas para guiar o grupo por Sorrow Peak (1/3).
