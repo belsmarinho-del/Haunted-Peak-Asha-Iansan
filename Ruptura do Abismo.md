@@ -18,3 +18,54 @@
 ㅤㅤO vento soprou ainda mais forte pelo pátio aberto, trazendo consigo o uivo distante das copas da floresta e o cheiro de cinzas frias enquanto os quatro monitores ajustavam suas posturas, preparando-se para assumir o comando das divisões, organizar as fileiras e conduzir os membros de suas respectivas casas para além dos portões de Haunted Peak.
 
 ㅤㅤ⸻ Preparem-se, não façam nada arriscado por hora, principalmente vocês, Emanadores, que sempre acham que estão acima das nossas ordens. Vocês irão obedecer aos monitores que os acompanharão nessa missão enquanto eu e os outros Preceptores buscamos uma maneira de fechar o véu. A última vez que fizeram isso acabou ocasiando A Colheita. — ordenou Cornelius por fim, a voz ressoando definitiva e implacável sob o céu sem estrelas. — Nenhum de vocês deve se desviar do caminho ou agir por conta própria naquela terra. A marcha de vocês começa agora.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAmália ficou na segunda fileira, com o manto de penas fechado até o queixo, e deixou que as palavras de Cornelius se assentassem sobre ela como pedra. Não era a primeira vez que ouvia falar do Véu, mas nunca o ouvira com tanta urgência. Sentiu a aranha de sombra sob o esterno se agitar, inquieta, como se reconhecesse o frio que subia das fendas da floresta.
+ㅤㅤㅤ
+ㅤㅤㅤSeus olhos encontraram Godfrey entre os monitores. Ele estava firme, com os ombros tensos sob a responsabilidade do posto. Amália não o chamou nem fez qualquer sinal. Apenas o observou por um instante, registrando o cansaço escondido naquela postura, e decidiu guardar a imagem para depois.
+ㅤㅤㅤ
+ㅤㅤㅤQuando Cornelius proibiu qualquer ação por conta própria, a mandíbula de Amália travou. Lembrou-se da floresta de Samhain, dos mortos que pediam ajuda e da voz de Liz dizendo que ela ainda não sabia quem era. Para Amália, obedecer não era o mesmo que se calar. Ainda assim, não ergueria a voz no pátio, onde a disciplina já estava sendo imposta com pulso firme.
+ㅤㅤㅤ
+ㅤㅤㅤLevou a mão ao peito e tocou o diário de Hector através do tecido. Se a ferida no Véu era real, talvez houvesse algo ali sobre como os mortos atravessavam. Decidiu que, durante a marcha, observaria as fendas com atenção e não se afastaria do grupo sem avisar o monitor responsável.
+ㅤㅤㅤ
+ㅤㅤㅤAjustou o manto nos ombros, respirou fundo e fixou o olhar no portão que começava a se abrir à frente.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália ouve Cornelius anunciar a expedição a Sorrow Peak para fechar a ruptura do Véu, decide seguir a ordem de não se afastar do grupo e observar as fendas com atenção.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤDo patamar elevado do pátio, 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘 manteve a postura severa enquanto o vento frio agitava as tochas de ferro e a névoa rastejava pelas pedras de 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐. Seu olhar pesado atravessou as fileiras até pousar em 𝕵𝖆𝖈𝖎𝖆𝖗𝖆, apoiada na bengala em meio às sombras da madrugada, antes de voltar-se à voz que ressoava de fora da ordem comum, ecoando como a de 𝕽𝖆𝖟𝖎𝖊𝖑.
+
+ㅤㅤ⸻ Não é apenas o desejo de encontrar um caminho ao Mundo dos Vivos que está rasgando essa fronteira, 𝕵𝖆𝖈𝖎𝖆𝖗𝖆. ⸻ respondeu 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘, a voz grave cortando o burburinho noturno sem hesitação. ⸻ Nós já sabemos o que está mexendo com o 𝖁é𝖚: 𝕳𝖊𝖈𝖙𝖔𝖗 𝕳𝖆𝖗𝖐𝖔𝖓𝖓𝖊𝖓 — ou, como suspeitamos, alguém que está usufruindo dos poderes dele. Até agora, ninguém conseguiu descobrir com clareza onde 𝕳𝖊𝖈𝖙𝖔𝖗 está, o que reforça a teoria de que ele foi levado para algum lugar onde a 𝕻𝖔𝖉𝖗𝖎𝖉ã𝖔 está tão avançada que não pode ser facilmente acessada por meios místicos.
+
+ㅤㅤO Preceptor deslocou o olhar de 𝕵𝖆𝖈𝖎𝖆𝖗𝖆 para a direção de onde vinha a provocação de 𝕽𝖆𝖟𝖎𝖊𝖑, medindo a presença distante e sombria de cima a baixo com uma frieza calculada, sem se deixar abalar pelo tom desafiador. Amaranth se aproximou do irmão, tocando em seu ombro, como se pedisse que ele evitasse confusões, enquanto Mina e Howl estavam diante o restante dos alunos. 
+
+ㅤㅤ⸻ Quanto ao que você diz... Vocês alunos podem ser jovens, mas já são adultos. ⸻ prosseguiu 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘, firme e implacável. ⸻ Deixaram de ser crianças e, como membros da sociedade do sobrenatural, têm o dever de ajudar a manter e prosperar o equilíbrio. O mundo não espera que estejam prontos para cobrar seu preço.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEnquanto o vento gélido açoitava as pedras escuras do pátio e os monitores começavam a organizar as fileiras sob as ordens severas de 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘, três figuras destacaram-se da multidão, avançando em direção ao grupo principal sem qualquer sinal de hesitação diante da atmosfera fúnebre de 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐. À frente vinha 𝕷𝖞𝖆𝖓𝖓𝖆 𝕭𝖊𝖗𝖎𝖐𝖔𝖛, com seu porte magnético que fazia tudo ao redor vibrar e os cabelos grisalhos emoldurando um olhar calculado e afiado; ao seu lado caminhava 𝕯𝖚𝖓𝖈𝖆𝖓 𝕭𝖎𝖘𝖍𝖔𝖕, sombrio e silencioso, os cabelos negros caindo sobre o semblante grave enquanto sua presença emanava o peso bruto da terra e das sombras; fechando o trio estava 𝕺𝖇𝖎𝖊 𝕾𝖙𝖔𝖓𝖊, com a pele escura reluzindo sob a luz das tochas e as vestes em tons de rosa desafiando abertamente o luto daquela madrugada, ostentando um sorriso debochado e a postura de quem não pretendia passar frio à toa.
+
+ㅤㅤOs três portadores de 𝕸𝖆𝖌𝖎𝖆 𝕾𝖊𝖑𝖛𝖆𝖌𝖊𝖒 pararam diante dos estudantes convocados e voltaram seus olhares diretamente para 𝕰𝖉𝖌𝖆𝖗, 𝕬𝖘𝖙𝖊𝖗 e 𝕬𝖙𝖑𝖆𝖘, sabendo que a travessia exigiria mais do que obediência cega às fileiras.
+
+ㅤㅤ⸻ Marcha à pé até lá? Com esse frio e com o Véu sangrando desse jeito? Francamente, Cornelius deve achar que a gente tem a eternidade inteira pra passear. ⸻ comentou 𝕺𝖇𝖎𝖊 𝕾𝖙𝖔𝖓𝖊, revirando os olhos com deboche enquanto ajeitava o tecido rosa contra o vento cortante, embora o brilho atento de seu olhar denunciasse que falava sério. ⸻ Nós três temos um atalho muito mais eficiente, e beeem menos entediante.
+
+ㅤㅤ𝕷𝖞𝖆𝖓𝖓𝖆 𝕭𝖊𝖗𝖎𝖐𝖔𝖛 deu um passo à frente, cruzando os braços com elegância enquanto sua voz firme e sedutora cortava o murmúrio tenso ao redor, assumindo a explicação com precisão cirúrgica.
+
+ㅤㅤ⸻ Através da nossa 𝕸𝖆𝖌𝖎𝖆 𝕾𝖊𝖑𝖛𝖆𝖌𝖊𝖒, nós podemos conduzir um ritual capaz de colocar todos os presentes em um estado controlado de semi-morte. ⸻ revelou a grisalha, sustentando o olhar sobre os presentes. ⸻ Isso nos lançará diretamente em 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, atravessando a fronteira da dimensão dos mortos sem perder tempo em trilhas incertas — e, se necessário, esse mesmo rito abre passagem para alcançarmos outros planos.
+
+ㅤㅤ𝕯𝖚𝖓𝖈𝖆𝖓 𝕭𝖎𝖘𝖍𝖔𝖕 avançou meio passo, a voz baixa e sombria ecoando como um aviso necessário diante do perigo real daquela travessia, fixando seus olhos escuros nos três 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 𝕲𝖓𝖔́𝖘𝖙𝖎𝖈𝖔𝖘.
+
+ㅤㅤ⸻ Mas atravessar assim tem um custo. ⸻ disse 𝕯𝖚𝖓𝖈𝖆𝖓, sério e direto. ⸻ Mientras nós três seguramos as almas de vocês para que não se desfaçam na travessia, precisamos da ajuda de 𝕰𝖉𝖌𝖆𝖗, 𝕬𝖘𝖙𝖊𝖗 e 𝕬𝖙𝖑𝖆𝖘. Como 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 𝕲𝖓𝖔́𝖘𝖙𝖎𝖈𝖔𝖘, vocês precisam manter as consciências de todos ancoradas durante o rito.
+
+ㅤㅤ𝕷𝖞𝖆𝖓𝖓𝖆 trocou um breve olhar com 𝕯𝖚𝖓𝖈𝖆𝖓 e 𝕺𝖇𝖎𝖊, voltando-se uma última vez para o grupo antes que o vento soprasse com ainda mais força pelas muralhas do castelo. Atrás deles, surgiu 𝕲𝖔𝖉𝖋𝖗𝖊𝐲, que se aproximava de sua irmã 𝕬𝖒𝖆́𝖑𝖎𝖆 com um sorriso calmo e fraternal. 
+
+ㅤㅤㅤ⸻ 𝖁𝖔𝖈𝖊̂ 𝖊́ 𝖔 𝖁𝖊𝖗𝖓𝖆́𝖈𝖚𝖑𝖔 𝖉𝖆 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖔𝖘 𝕮𝖔𝖗𝖛𝖔𝖘. 𝕻𝖗𝖊𝖈𝖎𝖘𝖆𝖒𝖔𝖘 𝖖𝖚𝖊 𝖘𝖊𝖚𝖘 𝖋𝖎𝖔𝖘 𝖓𝖔𝖘 𝖌𝖚𝖎𝖊𝖒 𝖕𝖔𝖗 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, 𝖎𝖗𝖒𝖆̃...
+
+ㅤㅤㅤLogo após isso, quem tomou a frente para falar foi Lyanna, cujos dedos sombrios estavam reluzindo enquanto ela começava a tecer sua trama sombria. 
+
+ㅤㅤㅤ⸻ 𝐏𝐫𝐞𝐬𝐭𝐞𝐦 𝐚𝐭𝐞𝐧𝐜̧𝐚̃𝐨 𝐧𝐨 𝐭𝐞𝐦𝐩𝐨: 𝐧𝐨́𝐬 𝐭𝐞𝐦𝐨𝐬 𝐞𝐱𝐚𝐭𝐚𝐦𝐞𝐧𝐭𝐞 𝐚𝐭𝐞́ 𝐨 𝐚𝐦𝐚𝐧𝐡𝐞𝐜𝐞𝐫 𝐩𝐚𝐫𝐚 𝐫𝐞𝐭𝐨𝐫𝐧𝐚𝐫. 𝐒𝐞 𝐨 𝐬𝐨𝐥 𝐧𝐚𝐬𝐜𝐞𝐫 𝐞 𝐚𝐢𝐧𝐝𝐚 𝐞𝐬𝐭𝐢𝐯𝐞𝐫𝐦𝐨𝐬 𝐝𝐨 𝐨𝐮𝐭𝐫𝐨 𝐥𝐚𝐝𝐨, 𝐨 𝐯𝛊́𝐧𝐜𝐮𝐥𝐨 𝐬𝐞 𝐫𝐨𝐦𝐩𝐞 — 𝐞 𝐭𝐨𝐝𝐨𝐬 𝐧𝐨́𝐬 𝐟𝐢𝐜𝐚𝐫𝐞𝐦𝐨𝐬 𝐩𝐫𝐞𝐬𝐨𝐬 𝐞𝐦 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 𝐩𝐚𝐫𝐚 𝐬𝐞𝐦𝐩𝐫𝐞.
+
