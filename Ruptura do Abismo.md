@@ -97,3 +97,36 @@ Recursos Utilizados:
 ㅤㅤÀ medida que o rito se aprofundava, a energia dos 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 𝕲𝖓𝖔́𝖘𝖙𝖎𝖈𝖔𝖘 manifestou-se com nitidez sobre o plano espiritual: uma rasga-mortalha de energia onírica surgiu na mente de 𝕰𝖉𝖌𝖆𝖗, abrindo-se sobre ele como uma máscara etérea e vigilante, enquanto o mesmo fenômeno ocorria com 𝕬𝖘𝖙𝖊𝖗, revelando em seu caso a faceta imponente e abissal de um 𝕷𝖊𝖛𝖎𝖆𝖙𝖆̃ erguendo-se para sustentar a ancoragem das consciências.
 
 ㅤㅤEntão, a visão de todos começou a escurecer por completo, mergulhando em um breu denso e sombrio enquanto suas almas eram arrastadas com força através do Véu até 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐. A travessia não teve suavidade alguma: um atrás do outro, seus espíritos despencaram e começaram a rolar desordenadamente por um longo hall de escadas de pedra fria, caindo com baques secos no chão sombrio enquanto, mais à frente, o ar vibrava com gritos e sons guturais ecoando pelas galerias — o estrondo inequívoco de uma batalha em curso.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAmália se deitou no chão frio do pátio quando o círculo se formou, com as costas contra as pedras e as mãos abertas ao lado do corpo. O cântico dos Emanadores Gnósticos vibrava nos ossos dela, e a aranha de sombra sob o esterno se esticou como uma corda, puxando-a em duas direções ao mesmo tempo.
+ㅤㅤㅤ
+ㅤㅤㅤSentiu os próprios fios se soltarem da sua vontade. Não eram correntes, mas tramas vivas e ansiosas, que se estendiam sobre os colegas deitados e se prendiam ao ritmo de suas respirações. Amália não deixou que se afastassem. Fechou os olhos, procurou o ponto onde a teia se fixava nela e apertou aos poucos, como quem segura uma linha que quer escapar da mão. Não tentou guiar nada além do necessário. Apenas impediu que se rompessem.
+ㅤㅤㅤ
+ㅤㅤㅤQuando a visão escureceu, sentiu o chão desaparecer sob o corpo. A queda veio em degraus, e cada baque ecoava pelo peito. Lá embaixo, os gritos e o estrondo de uma batalha subiam pelas galerias. Amália abriu os olhos e encontrou apenas penumbra e um cheiro de cinza úmida. Ergueu-se devagar, apoiando uma mão na pedra, e contou em silêncio os sons mais próximos: passos, respirações, o estalo de algo quebrando ao longe.
+ㅤㅤㅤ
+ㅤㅤㅤLembrou-se das palavras de Lyanna sobre o amanhecer. Se o sol nascesse antes do retorno, nenhum deles voltaria. Amália não sabia quanto tempo restava, e essa incerteza lhe apertou a garganta. Ainda assim, não pretendia se afastar do grupo. Com os fios latejando sob a pele, decidiu procurar a voz de Godfrey entre os sons, sem presumir onde ele estivesse.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──ㅤ
+ㅤㅤㅤ
+Resumo: Amália mantém seus fios presos aos colegas durante o ritual, despenca com o grupo em Sorrow Peak e, ao se erguer, decide procurar Godfrey sem se afastar do grupo.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder: Fate's Weave: Shadow Crows (teia do destino), mantendo os fios presos aos colegas durante o ritual (2/3).
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤA claridade rubra e iridescente das chamas conjuradas por 𝕰𝖉𝖌𝖆𝖗 rasgou a penumbra úmida de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, revelando o longo hall de escadas de pedra fria por onde o grupo acabara de despencar. Logo à frente, 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 apoiou a mão no chão gelado e ergueu-se com rapidez calculada, varrendo as galerias, as frestas nas paredes e a direção de onde ecoavam os gritos de batalha sem avançar além dos demais. Ao lado dela, 𝕵𝖆𝖈𝖎𝖆𝖗𝖆 recuperou o equilíbrio com dificuldade sobre um corpo espiritual que já não tinha o amparo físico de sua bengala; sentindo o peso das milhares de identidades aglomeradas em seu peito, a jovem inclusive sentia como se vários olhos a a encarassem. 
+
+ㅤㅤUm pouco mais acima nas escadas, 𝕬𝖒𝖆́𝖑𝖎𝖆 levantou-se devagar naquela dimensão cinza e úmida, mantendo sob a pele o latejar dos 𝕱ilamentos que ainda conectavam as respirações dos colegas, com 𝕲𝖔𝖉𝖋𝖗𝖊𝖞 segurando sua mão em meio àquela balbúrdia. Perto dali, 𝕬𝖘𝖙𝖗𝖎𝖉 ergueu-se da pedra fria com uma careta discreta pelo impacto da queda, diante ela, a garota notaria várias raízes escuras que se estendiam por aquele chão. 
+
+ㅤㅤEnquanto 𝕰𝖉𝖌𝖆𝖗 mantinha a areia dourada e rosada cintilando em torno dos dedos para iluminar o avanço do grupo com suas chamas, 𝕬𝖘𝖙𝖊𝖗 levantou-se rapidamente da queda brusca, ainda sentindo o eco da presença abissal do 𝕷𝖊𝖛𝖎𝖆𝖙𝖆̃ em seu espírito, fazendo os dois Emanadores Gnósticos virem quando um vulto alado percorreu por eles. 𝕬𝖙𝖑𝖆𝖘 — puxado à força através do Véu mesmo após recusar o papel gnóstico por conta de sua rivalidade com 𝕰𝖗𝖎𝖘𝖍𝖐𝖎𝖌𝖆𝖑 — acabou despencando sem defesa sobre o piso sombrio de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, permanecendo caído enquanto deu corpo físico estava desacordado junto ao grupo.
+
+ㅤㅤAfastado das chamas e oculto na dobra de uma das esquinas obsidianas dos corredores intermináveis, 𝕱𝖗𝖆𝖓𝖈𝖎𝖘 acompanhou de longe a chegada turbulenta dos estudantes de 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐 sem dar um único passo para unir-se a eles. 𝕳owl, ao ver se primo, se aproximou do outro Skavronsky, mas antes que pudesse falar, algo ocorreu; 
+
+ㅤㅤConforme o grupo avançava pelo corredor principal sob a claridade oscilante das chamas de 𝕰𝖉𝖌𝖆𝖗, a paisagem abriu-se diante deles revelando o cenário caótico de uma briga generalizada que tomava conta daquele setor de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐. Dezenas de espíritos deformados e desesperados degladiavam-se entre si com fúria cega, rasgando uns aos outros em uma disputa frenética para alcançar uma fenda irregular e pulsante aberta no tecido sombrio daquele plano — uma ferida viva por onde os primeiros espectros começavam a se espremer, tentando forçar passagem para atravessar rumo ao mundo dos vivos.
+
+ㅤㅤAo redor daquela disputa violenta, em contraste perturbador com o tumulto, outros inúmeros mortos vagavam lentamente pelas beiradas das galerias sem propósito algum, com olhares vazios e passos arrastados, perdidos na própria inércia enquanto os mais agressivos avançavam sobre a brecha. No entanto, antes que qualquer um dos presentes pudesse dar um passo sequer para intervir, um rugir gutural e profundo sacudiu as paredes de pedra desde as profundezas mais à frente — fazendo a penumbra de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 começar a se tingir por completo de um brilho rubro e sufocante.
+
+ㅤㅤㅤ⸻ 𝐕𝐚𝐦𝐨𝐬 𝐚𝐯𝐚𝐧𝐜̧𝐚𝐫 𝐚𝐧𝐭𝐞𝐬 𝐪𝐮𝐞 𝐞𝐥𝐞𝐬 𝐧𝐨𝐬 𝐧𝐨𝐭𝐞𝐦. 𝐓𝐞𝐦𝐨𝐬 𝐪𝐮𝐞 𝐬𝐚𝐢𝐫 𝐝𝐚𝐪𝐮𝐢 𝐬𝐞𝐦 𝐬𝐞𝐫𝐦𝐨𝐬 𝐩𝐞𝐫𝐜𝐞𝐛𝐢𝐝𝐨𝐬. ⸻ proferia 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍, enquanto 𝕸𝖎𝖓𝖆 estava ao lado dela, desenhando símbolos com nanquim sobre o solo, demarcando uma trilha para que pudessem encurtar o caminho da volta na medida em que o grupo avançava até uma espécime de construção arcaica e que se estendia pelo horizonte; 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆. 
