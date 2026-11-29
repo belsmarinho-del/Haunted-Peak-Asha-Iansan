@@ -185,3 +185,34 @@ Recursos Utilizados:
 
 
 ㅤㅤEnquanto o confronto estourava ali, 𝕬𝖘𝖙𝖗𝖎𝖉 acompanhou o rumo das raízes escuras pelo chão de pedra e percebeu que todas elas convergiam diretamente para 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 erguida pelo horizonte. Ao observar aquela extensão arcaica, a jovem sentiu pulsar lá de dentro uma espécie de energia viva — algo profundamente incomum e inquietante num lugar que deveria ser apenas o berço dos mortos.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤQuando o golpe de Ivy arrancou Godfrey de sua mão, a palma de Amália fechou-se no vazio; a perda do contato pareceu um fio partido. Ao completar o terceiro turno de Fate’s Weave, os filamentos que a ligavam aos companheiros se desfizeram, e o refluxo da trama irrompeu dentro de sua cabeça: uma enxaqueca cegante comprimiu sua visão em clarões rubros, o equilíbrio vacilou e a deixou suscetível a danos psíquicos. O corpo quis correr até Godfrey, mas a Análise Tática conteve o impulso: entre as presenças rubras, os Decrépitos armados e a fenda que Mordred alargava, cruzar o corredor de peito aberto seria oferecer-se a uma batalha que ela não podia resolver sozinha. A névoa iridescente de Edgar ainda a mantinha imperceptível aos Decrépitos, mas não lhe dava garantia alguma contra os espectros. No ar persistia o acre de ferro queimado e Podridão que ela já reconhecera; a linha de nanquim de Mina marcava o retorno, e a Mansão Endiabrada continuava visível no horizonte. A instrução de Godfrey doía, mas fazia sentido: sair dali, alcançar a construção e não deixar que o pânico a separasse do grupo. A vertigem e a enxaqueca eram o preço da tecelagem e a acompanhariam pelos dois turnos seguintes; Amália não tentou reatar os fios.
+ㅤㅤㅤ
+ㅤㅤㅤCom uma passada lateral, Amália deslocou-se pela margem do corredor em direção à trilha de Mina, sem cruzar o foco da briga nem se aproximar da fenda. Em seguida, desprendeu a borda do manto vivo e o expandiu num arco oblíquo de penas negras, formando uma cobertura parcial entre si e as presenças que avançavam; uma dobra alongou-se na direção do espaço para onde Godfrey fora arremessado, buscando interpor a relíquia entre ele e um possível novo golpe, sem exceder o alcance de treze metros. Não tentou agarrá-lo, erguê-lo ou afirmar que o anteparo o alcançara; tampouco atacou Ivy ou os Decrépitos. Manteve a lâmina curta embainhada e a passagem de retirada livre, com a Mansão à vista e a atenção dividida entre a rota e o irmão — pronta para prosseguir, mas sem presumir que o manto pudesse deter sozinho o avanço dos espectros.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália reage ao golpe que afasta Godfrey sem avançar às cegas sobre os espectros. Ao fim do terceiro turno, a trama do destino se desfaz e cobra seu preço: ela sofre enxaqueca cegante e tontura, além de ficar suscetível a danos psíquicos pelos dois turnos seguintes. Ainda assim, segue pela margem do corredor na direção da trilha de Mina e usa o manto como cobertura defensiva, sem presumir que a barreira alcance o irmão ou detenha os espectros.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Relíquia: Shroud of the Plumed Shadow — expansão parcial do manto para cobertura defensiva.
+⤿ Consequência/recuperação: enxaqueca cegante, tontura e suscetibilidade a danos psíquicos (1/2) 
+⤿ Perícia: Análise Tática — avaliação das ameaças e da rota marcada por Mina.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEm meio ao tumulto e à tensão que tomavam conta de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, 𝕬𝖒𝖆́𝖑𝖎𝖆 sentiu a presença e o toque maternal da 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖔𝖘 𝕮𝖔𝖗𝖛𝖔𝖘 envolvendo-a com uma proteção sombria e firme, enquanto a figura da mulher a fitava por detrás de sua máscara com um olhar penetrante e calmo.
+
+ㅤㅤ⸻ Forças, meu 𝖁𝖊𝖗𝖓𝖆́𝖈𝖚𝖑𝖔. Vocês devem seguir... Na 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 há um fractal do poder de 𝕬𝖇𝖊𝖑, um 𝕬𝖗𝖙𝖎𝖋í𝖈𝖎𝖔 𝕻𝖗𝖔𝖎𝖇𝖎𝖉𝖔 que pode os ajudar a selar essa passagem; encontre o 𝕿𝖊𝖆𝖗 𝖉𝖔 𝕯𝖊𝖘𝖙𝖎𝖓𝖔, ele os ajudará com isso. ⸻ murmurou a 𝕸𝖆𝖙𝖗𝖔𝖓𝖆, imprimindo urgência e direção na mente de 𝕬𝖒𝖆́𝖑𝖎𝖆 antes que o som da batalha avançasse ainda mais.
+
+ㅤㅤMais atrás, o combate se intensificava de forma brutal: 𝕳𝖔𝖜𝖑 lutava diretamente contra o próprio 𝕸𝖔𝖗𝖉𝖗𝖊𝖉 enquanto tentava dar cobertura a 𝕸𝖎𝖓𝖆, ambos cercados pelos 𝕯𝖊𝖈𝖗é𝖕𝖎𝖙𝖔𝖘 que avançavam com armas reluzentes em meio aos gritos e à névoa da fenda. Diante da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, porém, 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 voltou o rosto para 𝕱𝖗𝖆𝖓𝖈𝖎𝖘 com o cenho franzido, avaliando a presença do jovem ali antes de falar.
+
+ㅤㅤ⸻ Você não ficou sabendo? Estão rasgando o 𝖁é𝖚 para que os mortos escapem. Eu ainda só não entendi o que os 𝕯𝖊𝖈𝖗é𝖕𝖎𝖙𝖔𝖘 querem com tudo isso.
+
+ㅤㅤ⸻ Eles querem poder, oras. Trazer guerreiros dos 𝕸𝖔𝖗𝖙𝖔𝖘 para o seu lado somente para que lutem consigo agora que estão perdendo. ⸻ respondeu uma voz feminina serena, surgindo diante da entrada da 𝕸𝖆𝖓𝖘𝖆̃𝖔, que parecia acolher a chegada do grupo de bom grado.
+
+ㅤㅤA mulher permanecia postada junto aos umbrais enquanto os observava com um olhar incomum e calmo; seus olhos de botão começaram a brilhar em vários tons distintos enquanto percorriam cada um dos presentes, antes que ela abrisse um sorriso gentil de canto e estendesse a mão em direção a 𝕬𝖘𝖙𝖗𝖎𝖉.
+
+ㅤㅤ⸻ Venha, querida. Traga seus amigos. Você sente, não sente...? As raízes aqui dentro. Elas estão clamando para que sejam tocadas por uma 𝕱𝖎𝖑𝖍𝖆 𝖉𝖊 𝕬𝖗𝖆𝖉𝖎𝖆.
