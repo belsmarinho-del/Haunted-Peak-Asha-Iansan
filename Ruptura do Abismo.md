@@ -216,3 +216,20 @@ Recursos Utilizados:
 ㅤㅤA mulher permanecia postada junto aos umbrais enquanto os observava com um olhar incomum e calmo; seus olhos de botão começaram a brilhar em vários tons distintos enquanto percorriam cada um dos presentes, antes que ela abrisse um sorriso gentil de canto e estendesse a mão em direção a 𝕬𝖘𝖙𝖗𝖎𝖉.
 
 ㅤㅤ⸻ Venha, querida. Traga seus amigos. Você sente, não sente...? As raízes aqui dentro. Elas estão clamando para que sejam tocadas por uma 𝕱𝖎𝖑𝖍𝖆 𝖉𝖊 𝕬𝖗𝖆𝖉𝖎𝖆.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤCom a presença materna envolvendo-a, Amália deixou os ombros cederem um pouco. O amparo da Matrona lhe deu um eixo, mas não desfez a dor: o refluxo de Fate’s Weave ainda cegava sua visão em manchas e inclinava o chão, enquanto a vulnerabilidade psíquica persistia. Ela respirou com cuidado, guardando as informações recebidas: na Mansão havia um fractal do poder de Abel, um Artifício Proibido; o Tear do Destino era a pista indicada para selar a passagem. A fala sobre os Decrépitos e os mortos acrescentava urgência, não certeza. Com Análise Tática, avaliou a mulher de olhos de botão: o sorriso era gentil, o gesto se dirigia a Astrid, mas o olhar percorria o grupo. Nada disso bastava para concluir que o convite fosse seguro.
+ㅤㅤㅤ
+ㅤㅤㅤAmália moveu-se para o flanco de Astrid, sem tocá-la nem bloquear a mão estendida, e manteve livre o caminho para a entrada. Reorientou uma dobra do Shroud of the Plumed Shadow numa meia-lua baixa de penas negras voltada para a retaguarda, oferecendo cobertura parcial contra o tumulto atrás deles, sem presumir que deteria qualquer avanço. A lâmina curta permaneceu embainhada. 
+ㅤㅤㅤ
+ㅤㅤㅤ— A Matrona também nos mandou buscar o Tear do Destino. Se você decidir seguir o chamado das raízes, vou ao seu lado; não precisamos tocar em nada sem entender o preço. — a visão ainda turva fez Amália firmar os pés antes de voltar a atenção para a entrada, pronta para acompanhar Astrid sem decidir por ela.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália acolhe a proteção da Matrona sem tratar o efeito como cura, registra a pista do Tear do Destino e permanece cautelosa diante da mulher. Ela se posiciona junto a Astrid e orienta o manto para cobrir a retaguarda, deixando a escolha de seguir o chamado com Astrid.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Relíquia: Shroud of the Plumed Shadow — meia-lua de penas como cobertura defensiva parcial.
+⤿ Consequência/recuperação: enxaqueca cegante, tontura e suscetibilidade a danos psíquicos (2/2).
+⤿ Perícia: Análise Tática — observação da mulher e da entrada, sem concluir suas intenções.
