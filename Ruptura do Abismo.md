@@ -151,3 +151,37 @@ Recursos Utilizados:
 ⤿ Poder: Fate's Weave: Shadow Crows (teia do destino), sustentando os fios que já ligam Amália aos colegas (3/3).
 ⤿ Perícia: Análise Tática, para identificar padrões de movimento dos espectros.
 ⤿Conhecimento: Iniciação à Arte da Khemia, para reconhecer o resíduo de Podridão na fenda.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+
+
+ㅤㅤAo ouvir a pergunta baixa de 𝕬𝖘𝖙𝖊𝖗, 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 virou o rosto na direção dele sob o clarão rubro que começava a tingir o corredor de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, mantendo a postura firme enquanto os traços de nanquim de 𝕸𝖎𝖓𝖆 permaneciam marcados sobre a pedra para demarcar a trilha de retorno.
+
+
+
+ㅤㅤ⸻ Não. Antes fosse esse o nosso problema. São eles. ⸻ apontou 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 na direção de onde vinha a luz avermelhada.
+
+
+
+ㅤㅤAssim que ela ergueu o braço, todos enxergaram o grupo de mascarados avançando: 𝕺𝖘 𝕯𝖊𝖈𝖗é𝖕𝖎𝖙𝖔𝖘 trajavam suas mortalhas sombrias enquanto armas reluziam em suas mãos. À frente deles, 𝕸𝖔𝖗𝖉𝖗𝖊𝖉 — os cabelos negros e longos caindo sobre os ombros e os olhos claros em contraste com a penumbra — puxou a máscara para o lado, revelando o rosto belo enquanto apontava rumo à confusão dos mortos, ordenando que 𝕾𝖔𝖑𝖔𝖒𝖔𝖓 e 𝕷𝖔𝖗𝖈𝖆𝖓 avançassem para o meio da balbúrdia enquanto 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 puxava os estudantes para longe do foco principal.
+
+
+
+ㅤㅤQuase todos — com exceção de 𝕲𝖔𝖉𝖋𝖗𝖊𝖞, 𝕸𝖎𝖓𝖆 e 𝕳𝖔𝖜𝖑 — foram rapidamente envolvidos pela névoa iridescente conjurada por 𝕰𝖉𝖌𝖆𝖗, tornando-se invisíveis e imperceptíveis para 𝕺𝖘 𝕯𝖊𝖈𝖗é𝖕𝖎𝖙𝖔𝖘, incapazes de ouvi-los, senti-los ou localizá-los ali. Os vitrais próximos cintilaram com o movimento, enquanto 𝕸𝖔𝖗𝖉𝖗𝖊𝖉 fitava os três que haviam ficado expostos e abria um sorriso largo de orelha a orelha.
+
+
+
+ㅤㅤ⸻ Carne nova. Que ótimo, talvez nossos novos recrutas possam fazer algo em relação a isso, que tal? ⸻ provocou 𝕸𝖔𝖗𝖉𝖗𝖊𝖉, antes de aproximar-se da fenda pulsante no tecido de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, os olhos brilhando intensamente enquanto ele começava a rasgá-la ainda mais, alargando a passagem e fazendo mais e mais espíritos escaparem pelo buraco.
+
+
+
+ㅤㅤDiante de 𝕲𝖔𝖉𝖋𝖗𝖊𝖞, 𝕸𝖎𝖓𝖆 e 𝕳𝖔𝖜𝖑, as presenças espectrais de 𝕹𝖆𝖗𝖐𝖎𝖘𝖘𝖚𝖘 𝕾𝖐𝖆𝖛𝖗𝖔𝖓𝖘𝖐𝖞, 𝕰𝖑𝖆𝖗𝖎𝖙𝖍 𝕶𝖗𝖎𝖊𝖒𝖍𝖎𝖑𝖉𝖊 e 𝕴𝖛𝖞 𝕾𝖐𝖆𝖛𝖗𝖔𝖓𝖘𝖐𝖞 avançaram com os olhos ardendo em rubro. 𝕲𝖔𝖉𝖋𝖗𝖊𝖞 virou-se para 𝕬𝖒𝖆́𝖑𝖎𝖆, segurando a mão dela com firmeza em meio ao caos.
+
+
+
+ㅤㅤ⸻ Vocês têm que ir até a 𝕸𝖆𝖓𝖘𝖆̃𝖔, agora! Não deixem que eles os alcancem, iremos os segurar o máximo que podemos, ok? Fica protegida, logo os encon-... ⸻ começou 𝕲𝖔𝖉𝖋𝖗𝖊𝖞, mas não chegou a concluir a frase: um soco brutal de 𝕴𝖛𝖞 o atingiu em cheio, ignorando a jovem enquanto avançava atrás do próprio irmão, lançando 𝕲𝖔𝖉𝖋𝖗𝖊𝖞 para longe pelo impacto.
+
+
+
+ㅤㅤEnquanto o confronto estourava ali, 𝕬𝖘𝖙𝖗𝖎𝖉 acompanhou o rumo das raízes escuras pelo chão de pedra e percebeu que todas elas convergiam diretamente para 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 erguida pelo horizonte. Ao observar aquela extensão arcaica, a jovem sentiu pulsar lá de dentro uma espécie de energia viva — algo profundamente incomum e inquietante num lugar que deveria ser apenas o berço dos mortos.
