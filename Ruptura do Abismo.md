@@ -277,3 +277,19 @@ Recursos Utilizados:
 ㅤㅤNa penumbra da nova passagem, uma criatura formada de sombras densas ergueu-se diante do grupo: uma massa grotesca que parecia vários espectros amalgamados em uma coisa só, avançando com fúria para atacá-los. Porém, antes que o golpe pudesse alcançá-los, a ameaça se desfez de maneira absurda e súbita — os espectros amalgamados foram transformados em vários grãos de confete que caíram dispersos pelo ar, no exato instante em que uma mulher de fios loiros e iridescentes surgia em um dos corredores da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, exalando a essência pura e imprevisível da personificação do 𝕯𝖊𝖑í𝖗𝖎𝖔.
 
 ㅤㅤ⸻ Oi, fofinhos! Vocês finalmente chegaram! Vamos subir, bora? Tenho que falar com vocês sobre 𝕺 𝕷𝖆𝖇𝖎𝖗𝖎𝖓𝖙𝖔, né? Pensei que não iam chegar nunca, fiquei sozinho maior cota com esses malucooss! 
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤQuando a névoa de Edgar se desfez, Amália abandonou qualquer expectativa de permanecer oculta. A enxaqueca e a tontura de Fate’s Weave já tinham cedido ao fim do turno anterior; ela não tentou reacender os fios, que haviam cumprido seu papel na travessia. O trovão rubro e o tremor que percorreu a Mansão tornavam urgente a busca pelo Tear, mas a massa de gosma à frente exigia atenção imediata. A proteção da Matrona podia ampará-la, não torná-la invulnerável.
+ㅤㅤㅤ
+ㅤㅤㅤPela Análise Tática, distinguiu os pedaços de cadáveres que avançavam rente ao piso das estacas que cortavam o ar. Na primeira ação, deslocou-se em diagonal para junto de uma peça pesada de mobília negra, afastando-se da linha da investida e mantendo uma saída à vista. 
+ㅤㅤㅤ
+ㅤㅤㅤ— Edgar, à cobertura! — avisou, sem presumir que ele a seguiria. Na segunda, reorientou o Shroud of the Plumed Shadow numa barreira inclinada de penas, tentando resguardá-la e interceptar parte da rajada dentro do alcance da relíquia. 
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália tenta sair da linha dos cadáveres e usa o manto como defesa parcial contra as estacas.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Relíquia: Shroud of the Plumed Shadow — barreira defensiva parcial, em tentativa e dentro do alcance de até treze metros.
+⤿ Perícia: Análise Tática — leitura das trajetórias e escolha de cobertura.
