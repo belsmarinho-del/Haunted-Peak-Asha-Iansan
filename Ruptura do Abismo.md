@@ -233,3 +233,47 @@ Recursos Utilizados:
 ⤿ Relíquia: Shroud of the Plumed Shadow — meia-lua de penas como cobertura defensiva parcial.
 ⤿ Consequência/recuperação: enxaqueca cegante, tontura e suscetibilidade a danos psíquicos (2/2).
 ⤿ Perícia: Análise Tática — observação da mulher e da entrada, sem concluir suas intenções.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤCom o encerramento do feitiço de ocultação de 𝕰𝖉𝖌𝖆𝖗, a névoa iridescente dissipou-se no ar úmido de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 e o véu que separava os sentidos de 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 rompeu-se por completo. Agora ele conseguia enxergar 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 nitidamente diante de si — com o rosto banhado por lágrimas incontidas e as mãos entrelaçadas às suas —, e o impacto daquela visão fez o espírito começar a chorar também, incrédulo e comovido demais para conter a própria emoção.
+
+ㅤㅤCom um cuidado quase reverente, 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 aproximou-se e a beijou na penumbra daquele plano sombrio, mantendo-se super carinhoso com ela, acariciando seu rosto com uma ternura dilacerante enquanto segurava suas mãos como se temesse que ela desaparecesse no segundo seguinte. Ao tentar responder ao apelo desesperado dela, o espectro balançou a cabeça com pesar, deixando escapar a verdade fragmentada que lhe restara.
+
+ㅤㅤ⸻ Eu não lembro de quase nada, meu bem... só de tudo ficando rubro, de algo me perfurando, da dor... e então, o vazio. ⸻ murmurou 𝕸𝖆𝖑𝖙𝖍𝖚𝖘, a voz embargada e carinhosa enquanto seus dedos buscavam os dela mais uma vez.
+
+ㅤㅤNo mesmo instante, um trovão rubro rasgou os céus sombrios de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, fazendo o solo vibrar e a ameaça se aproximar ainda mais. Sem soltar a mão de 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙, 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 a conduziu com zelo na direção da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 para que entrassem antes que a tempestade e os espectros os alcançassem, parando junto aos umbrais apenas o suficiente para fitá-la com preocupação genuína.
+
+ㅤㅤ⸻ Você está bem? ⸻ perguntou 𝕸𝖆𝖑𝖙𝖍𝖚𝖘, baixinho e protetor, com os olhos fixos nela.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤConforme 𝕻𝖊𝖗𝖈𝖞 avançava com o sorriso torto nos cantos da boca e o anel prateado girando no polegar, acompanhando o passo silencioso e atento de 𝕬𝖘𝖙𝖊𝖗 em direção à 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, o chão sombrio sob os pés dos dois pareceu ceder espaço a uma paisagem súbita e imprevista. Antes que alcançassem os umbrais onde a mulher de olhos de botão aguardava, a névoa iridescente conjurada por 𝕰𝖉𝖌𝖆𝖗 vacilou por completo e chegou ao fim, dissipando-se no ar úmido de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 e deixando ambos expostos novamente àquele plano.
+
+ㅤㅤDiante de 𝕬𝖘𝖙𝖊𝖗 e 𝕻𝖊𝖗𝖈𝖞, estendendo-se como um espelho escuro e imóvel entre as pedras e as raízes retorcidas, surgiu um lago de águas úmbrias e densas, cuja superfície negra parecia absorver o próprio clarão avermelhado do céu sem devolver reflexo algum. Magia primeva gritava em seus ouvidos, o cântico etéreo os alcançando como se fosse um hino familiar escapando pela atmosfera. 
+
+ㅤㅤㅤPor entre a penumbra aquática e o movimento silencioso sob a superfície, ambos enxergaram várias mulheres úmidas que os encaravam fixamente enquanto deslizavam para dentro das águas, como se os chamassem com uma atração hipnótica e gélida.
+
+ㅤㅤAo mesmo tempo, o fim da ocultação não passou despercebido: ao redor das margens e entre as frestas das galerias próximas, dezenas de espíritos sombrios detiveram seus passos errantes e voltaram os rostos diretamente para os dois, com dezenas de pares de olhos brilhando intensamente na penumbra enquanto começavam a cercá-los em silêncio ameaçador. Diante daquele cerco imediato, restava apenas uma decisão a tomar: enfrentar de frente a horda de espectros ali mesmo ou mergulhar nas águas úmbrias daquele lago desconhecido — a escolha estava inteiramente nas mãos dos dois.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+        Conforme os três avançavam em direção à Mansão Endiabrada, a longa escadaria gradualmente dava lugar a uma antiga estrada de pedra desgastada, que os conduzia até um imponente e pesado portão de ferro negro. Ao cruzarem aquela entrada sombria, Edgar, Astrid e Amália depararam-se com a grandiosa mansão erguida em pedras obsidianas, cuja arquitetura monumental e sombria mais se assemelhava a um vasto castelo gótico isolado na penumbra. Enquanto Edgar e Amália seguiam adiante pelo caminho em direção à entrada principal, Astrid permaneceu detida na região do jardim, onde uma presença misteriosa chamou sua atenção.
+
+        — Sim, querida! Filha de Aradia… há muito tempo atrás, tinha uma guardiãzinha que protegia a árvore de Aradia, que tem uma de suas raízes aqui em Sorrow Peak, mas alguns anos atrás ela foi arborizada tragicamente, coitadinha. Ela disse: "tenho que proteger minha senhora, ela precisa de mim", mas os males da podridão a alcançaram, e ela dormiu, clamando por ajudar sua senhora. Venha, vamos até lá.
+
+        Logo após proferir aquelas palavras, a mulher acenou para Astrid, guiando-a com gestos suaves por entre a vegetação retorcida e sombria do jardim rumo a uma grande árvore que se erguia imponente ao longe. Enquanto isso, Edgar e Amália concluíam a travessia pela estrada de pedra fria e cruzavam o limiar da mansão, deparando-se com um interior surpreendentemente preservado, impecavelmente arrumado e ornamentado com móveis antigos de madeira negra, tapeçarias pesadas e candelabros que desafiavam o abandono daquele plano.
+
+        Contudo, mal seus pés tocaram o piso polido do salão principal, um tremor violento sacudiu as fundações da construção quando uma criatura grotesca, uma massa descomunal coberta de gosma escura, muco espesso e tentáculos retorcidos, irrompeu diante deles com um som viscoso e ensurdecedor. Da substância pútrida que escorria em torrentes de seu corpo deformado desprenderam-se pedaços de cadáveres amalgamados que ganharam movimento próprio, investindo como touros desgovernados e famintos na direção de Edgar e Amália, ao mesmo tempo em que a criatura principal chicoteou seus tentáculos pesados no ar, disparando uma rajada implacável de inúmeras estacas de gosma solidificada como projéteis afiados contra os dois.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEnquanto conduzia 𝕷𝖔𝖌𝖆𝖓 com pressa rumo à entrada da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, 𝕬𝖙𝖑𝖆𝖘 despejou as explicações sobre o rompimento com 𝕰𝖗𝖎𝖘𝖍𝖐𝖎𝖌𝖆𝖑, o acordo sombrio com o 𝕽𝖊𝖝 𝕹𝖊𝖒𝖔𝖗𝖊𝖓𝖘𝖎𝖘 e a suspeita sobre a marca de Nexus da 𝕸𝖆𝖌𝖎𝖆 𝕻𝖗𝖔𝖋𝖆𝖓𝖆. Ao ouvir tudo aquilo em meio à urgência do caminho, 𝕷𝖔𝖌𝖆𝖓 soltou um suspiro profundo, passando a mão livre pelo rosto com uma expressão que misturava incredulidade e um humor cansado diante da facilidade com que o primo se metia em problemas piores que os anteriores.
+
+ㅤㅤ⸻ Você realmente não sabe ficar longe de encrenca nem por cinco minutos, né, Atlas? Um deus da floresta podre dividindo o corpo com você... Parabéns! Pelo menos sei que alguém tá irritando meu pai no meu lugar, por isso te amo. ⸻ comentou 𝕷𝖔𝖌𝖆𝖓, apertando a mão do primo enquanto acompanhava o ritmo apressado dos passos. ⸻ Mas sobre a minha marca... aqui no reino dos mortos, as correntes dos vivos não funcionam do mesmo jeito. Eu sinto o eco do ramo 𝕻𝖗𝖔𝖋𝖆𝖓𝖔, mas é algo extremamente difuso para mim, tipo uma cicatriz que já não sangra mais. Se 𝕺 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔 realmente tomou o posto de Nexus lá fora, isso explica por que a 𝕻rofanidade não está sendo controlada por mim como eu queria. 
+
+ㅤㅤAntes que 𝕬𝖙𝖑𝖆𝖘 pudesse formular qualquer outra pergunta sobre o impacto daquilo, a própria arquitetura da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 reagiu sob o céu rubro de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐. Sem aviso prévio, o espaço se dobrou como um mecanismo vivo e 𝕬𝖙𝖑𝖆𝖘 e 𝕷𝖔𝖌𝖆𝖓 — arrastando 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 e 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 junto naquela correnteza — foram puxados abruptamente para outro corredor, enquanto a mansão se desdobrava inteiramente ao redor deles.
+
+ㅤㅤNa penumbra da nova passagem, uma criatura formada de sombras densas ergueu-se diante do grupo: uma massa grotesca que parecia vários espectros amalgamados em uma coisa só, avançando com fúria para atacá-los. Porém, antes que o golpe pudesse alcançá-los, a ameaça se desfez de maneira absurda e súbita — os espectros amalgamados foram transformados em vários grãos de confete que caíram dispersos pelo ar, no exato instante em que uma mulher de fios loiros e iridescentes surgia em um dos corredores da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, exalando a essência pura e imprevisível da personificação do 𝕯𝖊𝖑í𝖗𝖎𝖔.
+
+ㅤㅤ⸻ Oi, fofinhos! Vocês finalmente chegaram! Vamos subir, bora? Tenho que falar com vocês sobre 𝕺 𝕷𝖆𝖇𝖎𝖗𝖎𝖓𝖙𝖔, né? Pensei que não iam chegar nunca, fiquei sozinho maior cota com esses malucooss! 
