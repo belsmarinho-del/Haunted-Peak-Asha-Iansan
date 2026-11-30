@@ -293,3 +293,19 @@ Resumo: Amália tenta sair da linha dos cadáveres e usa o manto como defesa par
 Recursos Utilizados:
 ⤿ Relíquia: Shroud of the Plumed Shadow — barreira defensiva parcial, em tentativa e dentro do alcance de até treze metros.
 ⤿ Perícia: Análise Tática — leitura das trajetórias e escolha de cobertura.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀No instante em que a gosma escura atingiu a redoma de magia onírica erguida por Edgar ao redor de si e de Amália, o brilho etéreo da barreira estremeceu e se desfez por completo, dissolvendo-se em fagulhas que evaporaram no ar pesado do salão. Sem a proteção mágica para contê-la, a substância viscosa despencou diretamente sobre o chão e respingou contra a pele exposta de Edgar; o tecido de suas vestes começou a queimar e fumegar imediatamente sob o efeito corrosivo daquela secreção profana.
+
+⠀⠀⠀⠀⠀A poucos passos dali, Amália conseguiu lançar-se para trás de um móvel pesado antes que a onda ácida a alcançasse. Contudo, o abrigo durou apenas segundos: a madeira antiga começou a apodrecer em ritmo acelerado, escurecendo, rachando e se desfazendo em pó úmido diante da contaminação no ambiente. Quando os restos do móvel cederam por completo, porém, não havia ninguém visível atrás dele, Amália havia sumido de vista, oculta sob o véu de sua invisibilidade.
+
+⠀⠀⠀⠀⠀Privada do alvo feminino, a criatura monstruosa girou seu corpo grotesco novamente na direção de Edgar. Erguendo um de seus tentáculos espessos para o alto, ela o chicoteou contra o teto com violência; no segundo seguinte, uma verdadeira chuva de estacas sombrias e afiadas despencou do alto, perfurando e acertando tudo o que havia ao redor. Onde quer que aquelas estacas se cravassem, a pedra sólida da mansão começava a chiar, derreter e se desfazer como se estivesse sendo corroída por lixo tóxico.
+
+⠀⠀⠀⠀⠀Enquanto o caos e a destruição consumiam o interior da mansão endiabrada, o jardim externo mantinha uma quietude ancestral e distante, alheia ao estrondo das pedras sendo corroídas lá dentro. Sob a copa luminosa e o ar perfumado de terra úmida, Astrid permanecia ao lado da sacerdotisa, absorvendo o peso do que estava diante de si. Observando as mãos de Astrid próximas à madeira viva, a sacerdotisa inclinou levemente o rosto sereno e retomou a fala.
+
+⠀⠀⠀⠀⠀⸻ Existe, sim, uma forma de você conseguir salvá-la — declarou a sacerdotisa, apontando com o olhar para o ponto exato onde os dedos de Astrid repousavam. — Isso que você está tocando agora é a raiz de Aradia que se estende até Sorrow Peak. A Árvore de Aradia não pertence a um único lugar; ela está enraizada através de todas as dimensões, sustentando a trama que as une.
+
+⠀⠀⠀⠀⠀A mulher deu um pequeno passo à frente, deixando que a luz esverdeada das folhas iluminasse os traços sérios de seu rosto enquanto revelava o preço daquele resgate.
+
+⠀⠀⠀⠀⠀⸻ Cada uma dessas guardiãs está ligada a uma das dimensões das quais Aradia faz parte. Para quebrar esse selo de madeira e trazê-la de volta, uma verdadeira filha de Aradia precisa sangrar sobre a raiz e conectar-se diretamente com a essência da árvore. Somente através desse vínculo de sangue ela receberá novamente o sopro de vida.
