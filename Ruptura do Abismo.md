@@ -309,3 +309,46 @@ Recursos Utilizados:
 ⠀⠀⠀⠀⠀A mulher deu um pequeno passo à frente, deixando que a luz esverdeada das folhas iluminasse os traços sérios de seu rosto enquanto revelava o preço daquele resgate.
 
 ⠀⠀⠀⠀⠀⸻ Cada uma dessas guardiãs está ligada a uma das dimensões das quais Aradia faz parte. Para quebrar esse selo de madeira e trazê-la de volta, uma verdadeira filha de Aradia precisa sangrar sobre a raiz e conectar-se diretamente com a essência da árvore. Somente através desse vínculo de sangue ela receberá novamente o sopro de vida.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤQuando os restos do móvel se desfizeram em pó úmido, não sobrou nada entre Amália e a chuva de estacas que perfurava o salão e derretia a pedra onde cravava. Esconder-se não segurava aquilo, e o intervalo de desvios a amarrava: ela se lançara para trás do móvel no turno anterior, e agora lhe era vedado esquivar-se de novo — restava defender-se ou receber. O susto da onda ácida ainda chegava em ondas, com as mãos tremendo e o estômago revolto, mas ela forçou o ar até o fundo do peito e leu o cenário pela Análise Tática: a distância até Edgar, a gosma que ainda escorria dele, o clarão rubro que tingia as paredes. Não sacou a lâmina — retalhar aquela massa parecia a melhor forma de espalhar a Podridão pelo salão — e não avançou às cegas.
+ㅤㅤㅤ
+ㅤㅤㅤInvocou o Uivante do Víuvo Vorpal. Das silhuetas que os inimigos projetavam sobre o piso, a matilha umbral irrompeu — chacais e cães tricéfalos — para atacá-los pelos pontos cegos, enquanto a lã densa das mortalhas-ovelha se enrolava ao redor de Amália e de Edgar, erguida para absorver o que ainda despencava do teto e amortecer os impactos sobre os dois. Amália não presumiu que as mortalhas segurariam toda a chuva nem que a matilha os feriria; segurava o que podia, pelo tempo que o efeito durasse.
+ㅤㅤㅤ
+ㅤㅤㅤEm seguida, atravessou o espaço aberto até o rapaz, sem esquivar-se do que viesse. 
+ㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤ— Edgar! — a voz saiu rouca de fumaça. — Pra parede! Não limpa a gosma com a mão! 
+ㅤㅤㅤ
+ㅤㅤㅤNão presumiu que ele a ouviria nem que conseguiria obedecer; era o que ela tinha a oferecer naquele instante. Chegando ao lado dele, postou-se de pé na linha entre a criatura e Edgar, ombro à frente, pronta para receber o que as mortalhas não amortecessem. O Tear do Destino ainda esperava lá dentro, e nenhum dos dois chegaria até ele se aquela gosma consumisse Edgar primeiro.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Invocou o Uivante do Víuvo Vorpal para envolver a si e Edgar em mortalhas umbrais contra a chuva de estacas e atravessa o salão até o rapaz, chamando-o para a parede e interpondo o próprio corpo entre ele e a criatura.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder ativo — Uivante do Víuvo Vorpal: matilha umbral nas sombras dos inimigos e mortalhas-ovelha de proteção sobre si e Edgar (1/2).
+⤿ Perícia: Análise Tática — leitura do salão, da distância até Edgar e da linha da criatura.
+⤿ Conhecimento: Iniciação à Arte da Khemia — reconhecer a Podridão e recusar-se a espalhá-la com a lâmina.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀Diante da tempestade mortal de estacas sombrias que caía sobre o salão, Edgar reagiu com reflexos impecáveis. Esquivando-se com precisão milimétrica dos projéteis que cortavam o ar à sua volta, ele estendeu a mente e ergueu uma onda de telecinese, desviando e arremessando as demais estacas para o mais longe possível. Antes que pudesse assumir a ofensiva, contudo, a criatura disparou um de seus tentáculos maciços, enlaçando o corpo de Edgar em pleno movimento. Com força bruta, o monstro o puxou, girou-o violentamente no ar e o arremessou com um estrondo seco contra o piso de pedra, arrastando-o pelo salão destruído.
+
+⠀⠀⠀⠀⠀No exato instante em que o impacto sacudiu o chão, uma transformação irrompeu das costas de Edgar: grandes asas emplumadas abriram-se com imponência, enquanto dezenas de penas densas cobriam suas omoplatas. Uma luminescência intensa — como o próprio clarão do crepúsculo rasgando a escuridão — envolveu sua silhueta, fazendo surgir anéis mágicos crepusculares que giraram ao seu redor antes de dispararem em alta velocidade contra a aberração, fatiando o tentáculo da criatura em um corte limpo e fumegante.
+
+⠀⠀⠀⠀⠀Enquanto o primo erguia-se envolto em luz e penas, Amália não teve a mesma sorte. Mesmo oculta, as estacas de podridão atingiram seu corpo em cheio. No segundo do impacto, ela sentiu suas forças se esvaírem brutalmente, drenadas por uma fraqueza súbita e avassaladora que a arremessou para longe pelo salão. Antes que seu corpo ferido colidisse contra o chão, porém, mãos espirituais etéreas surgiram das sombras para ampará-la suavemente pelas costas, sustentando seu peso no ar enquanto a voz solene e ancestral da Matrona dos Corvos ecoava diretamente dentro de sua mente.
+
+⠀⠀⠀⠀⠀⸻ Não tema, minha criança, não é hora de cair. Ignore a criatura de podridão, chegue ao segundo andar e ache o tear... só assim conseguirá fechar a fenda.
+
+⠀⠀⠀⠀⠀Lá fora, no jardim silencioso, o instante em que o sangue de Astrid pingou e tocou a raiz de Aradia desencadeou uma reação imediata e colossal. Um pulso mágico avassalador irrompeu da base da árvore, varrendo tudo em um raio de dezenas de metros com uma onda de choque tão violenta que atravessou as paredes da mansão, empurrando tanto Edgar quanto a criatura monstruosa para ainda mais longe um do outro.
+
+⠀⠀⠀⠀⠀Sob o impacto daquela descarga arcana, o tronco escuro da árvore brilhou intensamente, pulsando com uma luz cegante até que uma fenda profunda se abriu bem no centro da madeira. No segundo em que a brecha surgiu, uma das fadinhas arborizadas desprendeu-se do tronco, flutuando meio tonta no ar antes de pousar os olhos arregalados de pavor sobre Astrid.
+
+⠀⠀⠀⠀⠀⸻ Minha senhora... você não deveria ter feito isso! — exclamou a pequena guardiã, a voz trêmula de desespero.
+
+⠀⠀⠀⠀⠀Antes que Astrid pudesse processar o aviso, mãos fortes e brutais agarraram seus cabelos por trás, puxando-a com violência e arremessando-a pelo ar até que suas costas colidissem com força contra o tronco de outra árvore distante. Caída no chão, Astrid viu a mulher que até segundos atrás mantinha uma postura simpática e serena curvar os lábios em um sorriso perverso e triunfante.
+
+⠀⠀⠀⠀⠀⸻ Muito obrigada, fofinha.
+
+⠀⠀⠀⠀⠀Sem perder um segundo, a falsa sacerdotisa enfiou ambas as mãos diretamente dentro da fenda recém-aberta no caule de Aradia. Imediatamente, um cheiro nauseante de enxofre e podridão tomou conta do jardim; a corrupção começou a se infiltrar pelas veias da madeira antiga, escurecendo o tronco luminoso pouco a pouco enquanto um fedor insuportável de lixo tóxico infestava todo o ar ao redor.
