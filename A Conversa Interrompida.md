@@ -27,3 +27,29 @@ Obs: Essa cena se passa após A Sankta que Ninguém Lembra, e conecta-se com As 
 ⠀⠀⠀⠀⠀Ao cruzar a soleira, Amália encontrou Marco Aurélio debruçado sobre a mesa, rabiscando anotações com a pena enquanto ouvia o que ela dizia sem sequer erguer os olhos. Ele absorvia cada palavra da filha de forma distante, quase mecânica, sem qualquer paciência para aquele tipo de drama emocional. Nunca fora um bom pai para nenhum dos filhos nem para Godfrey, nem para Cordélia, e com Amália não seria diferente. Ele sabia disso perfeitamente, mas simplesmente não se importava o bastante para tentar mudar. A pena continuou arranhando o pergaminho por mais um segundo antes de ele deixar escapar um comentário seco e desprovido de qualquer afeto.
 
 ⠀⠀⠀⠀⠀⸻ Ah, Regina? Nunca amei ela, sabe? — disse Marco Aurélio, sem tirar os olhos do que escrevia. — Fiquei com ela porque era muito bonita. Ela sempre foi uma mulher espetacular, só era muito chata... e muito gananciosa. Não tanto quanto a mim, claro, mas era bonitinho ver ela querendo ficar mais forte. Regina faz parte da família real de Gardênia, filha de Boris Vasiliev, 𝖉𝖊𝖘𝖈𝖊𝖓𝖉𝖊𝖓𝖙𝖊 𝖉𝖔𝖘 𝖕𝖗𝖎𝖒𝖊𝖎𝖗𝖔𝖘 𝖍𝖚𝖒𝖆𝖓𝖔𝖘 e de 𝕿𝖆𝖑𝖎𝖆𝖍 𝖁𝖆𝖘𝖎𝖑𝖎𝖊𝖛, uma das irmãs de Morgana, a antiga Rainha das Bruxas. Quanto ao que ela fez para a Rosa Negra... o que exatamente quer saber? Ela fez muitas coisas para ela. — Marco Aurélio soltou uma risada curta, baixa e cínica. Só então a pena parou de se mover; ele pousou o instrumento sobre a mesa, ergueu o rosto devagar e finalmente encarou Amália nos olhos.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAmália sustentou o olhar do pai sem piscar. A risada dele ainda ecoava no gabinete quando ela percebeu que as unhas estavam cravadas na própria palma. Afrouxou os dedos um a um, devagar, para que o gesto não se transformasse em um sinal de fraqueza diante dele. Não se virou para os guardas à porta, mas registrou o ruído dos passos atrás de si e o modo como o silêncio mudou de peso.
+ㅤㅤㅤ
+ㅤㅤㅤO nome de Boris Vasiliev soou familiar. Lembrou-se do salão de Samhain, da voz de Anton recebendo os convidados e do sobrenome que ela reconhecera sem saber por que. Agora, com as palavras de Marco ainda no ar, a família de Regina parecia maior do que ela imaginara, e Talia Vasiliev, irmã de Morgana, era uma peça que Amália ainda não entendia.
+ㅤㅤㅤ
+ㅤㅤㅤ— "Muitas coisas" não é uma resposta, pai. — a voz saiu baixa, mas firme. — O senhor disse que ela queria ficar mais forte. Forte para quê? E o senhor sabia que a Rosa Negra a estava chamando de sua?
+ㅤㅤㅤ
+ㅤㅤㅤAmália apertou a mão contra o manto, sentindo a capa de couro do diário pressionar a pele sob o tecido. Não o mostrou. Havia um peso em ter aquele livro e saber mais do que o pai imaginava que ela sabia. Ao mesmo tempo, percebeu que, se ele realmente não se importava com Regina, cada palavra dele seria uma escolha, e não um descuido.
+ㅤㅤㅤ
+ㅤㅤㅤDeixou o silêncio se alongar entre os dois. Não preencheria a pausa com desculpas nem recuaria para a porta. Ficou ali, de pé, com o queixo erguido e os olhos fixos nos dele, aguardando a próxima palavra do pai.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀Marco Aurélio sustentou o olhar rígido da filha por um instante antes de revirar os olhos com um suspiro carregado de pura impaciência, recostando-se na cadeira como quem precisa lidar com uma criança teimosa.
+
+⠀⠀⠀⠀⠀⸻ Por que você fala assim, toda estranha? — perguntou ele, franzindo o cenho com um desdém evidente. — Já falei para você falar normal, esse seu jeito ensaiado me irrita.
+
+⠀⠀⠀⠀⠀Sem esperar qualquer reação, Marco Aurélio estendeu as mãos sobre a escrivaninha, alinhando e ajeitando os pergaminhos espalhados em uma pilha organizada antes de tornar a encarar Amália, adotando um tom seco, pragmático e cortante.
+
+⠀⠀⠀⠀⠀⸻ "Muitas coisas" é exatamente a resposta necessária. Na vida, você precisa aprender a ser direta e prática; querer dissecar detalhes demais torna tudo abstrato e inútil. A sua mãe sempre manteve um vínculo com a Rosa. Como eu acabei de dizer, ela fazia parte da antiga família real de Gardênia — e Gardênia é o país da Rosa. Ela só se desvinculou dela lá atrás, quando resolveu se juntar com o irmão dela, o Gato Risonho. Ainda assim, os Vasiliev sempre foram cobiçados pela Rosa por serem considerados perfeitos, um traço que vem direto da descendência dos primeiros humanos.
+
+⠀⠀⠀⠀⠀Marco apoiou os cotovelos sobre a madeira da mesa, entrelaçando os dedos com uma frieza quase entediada ao destrinchar a ambição da ex-companheira.
+
+⠀⠀⠀⠀⠀⸻ A sua mãe é gananciosa, eu acabei de te dizer isso, você não ouviu? Não existe um motivo nobre ou uma grande causa para ela querer poder; ela simplesmente quer mais, mais e mais. Talvez, na cabeça dela, isso sirva para um dia conseguir usurpar a importância do seu avô, mesmo que ela ainda esteja bem longe de chegar perto disso. Hoje ela não passa de uma cadela encoleirada pela Rosa Negra. Ser a familiar de uma Sankta nova não traz prestígio algum, e ela sabe perfeitamente disso... mas está usando essa posição como escada para tentar alcançar o que quer.
