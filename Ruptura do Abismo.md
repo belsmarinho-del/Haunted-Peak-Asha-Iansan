@@ -460,3 +460,37 @@ Recursos Utilizados:
 
 ⠀⠀⠀⠀⠀No exato instante em que aquela nova magia ganhou forma, a 𝕸𝖆̃𝖊 𝕹𝖊𝖌𝖗𝖆, 𝖌𝖗𝖆𝖓𝖉𝖊 𝖒𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖆 𝖒𝖆𝖌𝖎𝖆, 𝖈𝖍𝖔𝖗𝖔𝖚; seu pranto ressoou através dos planos a ponto de fazer todos os Emanadores estremecerem com a sensação de que algo gravíssimo estava fora do lugar, num calafrio tão profundo que até mesmo sua Sankta da magia temeu. Garreth apenas sorriu de canto, virou-se de costas com calma calculada e atravessou um rasgo aberto no céu, desaparecendo novamente na imensidão.
 
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEm meio ao abalo profundo que atravessava os planos, os 𝕹𝖊𝖝𝖚𝖘 começaram a se manifestar. 𝕽𝖔𝖘𝖊𝖙𝖙𝖆 𝕽𝖔𝖇𝖎𝖓𝖘𝖔𝖓, simbolizando o 𝕽𝖆𝖒𝖔 𝕾𝖊𝖑𝖛𝖆𝖌𝖊𝖒, e 𝕬𝖓𝖉𝖗𝖊𝖜 𝕽𝖔𝖇𝖎𝖓𝖘𝖔𝖓, simbolizando o 𝕽𝖆𝖒𝖔 𝕮𝖆𝖇𝖆𝖑í𝖘𝖙𝖎𝖈𝖔, surgiram juntos — pai e filha amparando um 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘 𝕭𝖗𝖚𝖒𝖆𝖎𝖗𝖊 gravemente ferido e exaurido até o limite após a extinção do 𝕽𝖆𝖒𝖔 𝕬𝖗𝖈𝖆𝖓𝖔. Enquanto o trio sustentava o peso daquele momento, observaram ao longe a silhueta ameaçadora do 𝕳𝖔𝖒𝖊𝖒 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔 tomar forma, erguendo-se como o símbolo do 𝕽𝖆𝖒𝖔 𝕻𝖗𝖔𝖋𝖆𝖓𝖔.
+
+ㅤㅤOcupando o corpo de 𝕷𝖔𝖌𝖆𝖓 𝕭𝖗𝖚𝖒𝖆𝖎𝖗𝖊, 𝕺 𝕳𝖔𝖒𝖊𝖒 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔 potencializava a 𝕸𝖆𝖌𝖎𝖆 𝕻𝖗𝖔𝖋𝖆𝖓𝖆 sem contenção, dando início a uma onda de corrupção que ameaçava converter os 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 em servos do 𝖁𝖆𝖟𝖎𝖔. Mas 𝕽𝖔𝖘𝖊𝖙𝖙𝖆 e 𝕬𝖓𝖉𝖗𝖊𝖜 não permitiram que o avanço se completasse: unindo as mãos, fizeram fluir fios úmbrios e incontáveis 𝕺𝖘𝖘á𝖗𝖎𝖔𝖘 contra a entidade perversa, enquanto 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘, ainda que à beira da exaustão, reuniu o que lhe restava de força para disparar uma lâmina de luz cortante contra 𝕺 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔.
+
+ㅤㅤLogo em seguida, o cenário voltou a se alterar quando mais dois espaços reluziram. O corpo de 𝕬𝖙𝖑𝖆𝖘 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖒𝖕 entrou em incandescência mística, envolto por flores putrefatas enquanto espinhos rubros se fechavam ao redor dele; diante de si, pôde enxergar uma silhueta úmbria que o encarava com profunda confusão no olhar, no exato instante em que raízes e espinhos rubros eram arrancados à força dela e entrelaçados ao redor de 𝕬𝖙𝖑𝖆𝖘. Transfigurado em um ser de pura energia mística, ele assumiu seu lugar como 𝕾𝖊𝖓𝖍𝖔𝖗 𝖉𝖆 𝕻𝖊𝖓𝖚𝖒𝖇𝖗𝖆, irradiando uma torrente mágica tão intensa que explodia pelas palmas e pelos olhos, contendo o avanço do 𝕳𝖔𝖒𝖊𝖒 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔.
+
+ㅤㅤAs antigas restrições já não bastavam — 𝕻𝖊𝖗𝖈𝖎𝖛𝖆𝖑 𝖂𝖎𝖓𝖌𝖗𝖆𝖛𝖊 havia rompido as regras da magia, e o posto de 𝕹𝖊𝖝𝖚𝖘 não pertencia mais apenas aos 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖒𝖕 ou ao sangue de seu clã. Rasgando os céus, águas estígias irromperam no ar e 𝕬𝖘𝖙𝖊𝖗𝖎𝖔𝖓 se manifestou, deixando sua essência fluir sem amarras ao ser proclamado 𝕻𝖗𝖔𝖙𝖊𝖙𝖔𝖗 𝖉𝖔 𝕲𝖓𝖔𝖘𝖙𝖎𝖈𝖎𝖘𝖒𝖔. Como 𝕾𝖊𝖓𝖍𝖔𝖗 𝖉𝖔 𝖟𝖔𝖉í𝖆𝖈𝖔, canalizou sua magia estígia — densa, gélida e carregada de ecos abissais e clarões estelares — para somar forças a 𝕬𝖙𝖑𝖆𝖘, sustentando 𝕽𝖔𝖘𝖊𝖙𝖙𝖆, 𝕬𝖓𝖉𝖗𝖊𝖜 e 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘 para barrar a corrupção caótica sobre os 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 e afugentar 𝕺 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔 dali, selando seus papéis como 𝕲𝖚𝖆𝖗𝖉𝖎õ𝖊𝖘 𝖉𝖆 𝕸𝖆𝖌𝖎𝖆 antes de tombarem desacordados pelo peso daquele despertar.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEm meio à penumbra sufocante daquele cenário, onde o ar parecia espesso de cinza, umidade e presságios fúnebres, 𝕬𝖒á𝖑𝖎𝖆 𝕭𝖑𝖆𝖈𝖐𝖇𝖊𝖆𝖐 prendeu a respiração ao contemplar a presença imponente de sua deusa, a 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖔𝖘 𝕮𝖔𝖗𝖛𝖔𝖘, erguida como um monumento sombrio diante de vários corpos caídos ao chão. Sob o olhar fixo, gélido e impassível da entidade, aqueles corpos inertes começaram a se remexer em espasmos secos, erguendo-se e levantando-se devagar, com articulações estalando no silêncio pesado até revelarem traços perturbadoramente familiares — rostos que se assemelhavam muito aos de todos os seus amigos, familiares e conhecidos, distorcidos pela morte e por uma semelhança cruel demais para ser mera coincidência.
+
+ㅤㅤCada uma daquelas figuras erguidas trazia sobre a cabeça um halo putrefato, feito de matéria apodrecida, miasmas e luzes doentias que pulsavam como feridas abertas, enquanto curvavam os lábios em sorrisos largos, vazios e inquietantes. Marcas sinistras desenhavam-se sobre suas faces e peles pálidas, carregando em cada detalhe o peso de uma sentença antiga e o eco de um prelúdio inevitável e sombrio: o fim da era do sobrenatural, quando tudo aquilo que outrora desafiou os limites do mundo começava a ruir sob a própria decadência.
+
+ㅤㅤAo mesmo tempo, às costas da 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖔𝖘 𝕮𝖔𝖗𝖛𝖔𝖘, inúmeras portas de madeira estufada e corredores retorcidos começaram a surgir e a se multiplicar numa espiral apodrecida que parecia não ter fim, girando sobre si mesma como uma engrenagem enferrujada de carne, sombra e mofo. Cada passagem entreaberta revelava profundezas doentias e labirínticas, onde o espaço parecia apodrecer a cada metro que se estendia para o vazio.
+
+ㅤㅤEntão, um corvo de plumagem negra e úmida pousou bem à frente de 𝕬𝖒á𝖑𝖎𝖆, cravando as garras com um estalo seco e soltando um grasnado áspero e cortante que rasgou o ar pesado. O som ecoou como um sinal sombrio antes que o rosto pálido e os olhos penetrantes de ave da 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 se voltassem lentamente para a jovem, fixando-se nela com uma intensidade gélida e coroando o instante com um sorriso macabro, carregado de promessas que nenhum mortal ouviria sem sentir o sangue gelar.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤAos poucos, os alunos começaram a despertar exatamente no mesmo ponto onde haviam iniciado o ritual, puxando o ar em sobressaltos pesados enquanto os sentidos retornavam à realidade física. Por mais inacreditável que parecesse diante de todo o caos, das travessias abissais e do colapso que haviam enfrentado, ninguém havia ficado para trás e ninguém havia morrido no retorno — todos estavam ali, respirando, ainda marcados pela exaustão e pelo choque do que haviam atravessado.
+
+ㅤㅤBem, com uma única e brutal exceção: bem diante deles, no centro do círculo onde o ritual havia começado, jazia o corpo desmembrado de 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 𝕲𝖗𝖊𝖞𝖜𝖆𝖗𝖉. A cena era grotesca e implacável — seus membros espalhados de forma cruel, um símbolo profundo entalhado diretamente em seu peitoral ensanguentado e a cabeça rolando lentamente pelo solo frio diante dos olhares paralisados de horror e incredulidade de todos os presentes.
+
+ㅤㅤTodavia, segundos antes de 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 abrir os olhos e encarar aquela visão horrenda, sua consciência foi arrancada para um lugar distante — uma cidade abandonada, silenciosa e tomada por ruínas cinzentas. Diante dela, 𝕳𝖊𝖈𝖙𝖔𝖗 𝕳𝖆𝖗𝖐𝖔𝖓𝖓𝖊𝖓 sangrava profusamente, com vários fios tensos enrolados ao redor de seu pescoço enquanto sangue áureo escorria por sua derme, soltando gritos rasgados de pura agonia. Sobre ele, um homem loiro e alto, de olhos azuis intensos, o torturava com um sadismo frio, abrindo um sorriso largo de orelha a orelha.
+
+ㅤㅤ⸻ Vamos, garoto. Você vai me deixar mais forte, goste ou não. Se não me der o que quero por bem, eu vou tomar, e acredita em mim: gosto quando vejo vocês com dor.
+
+ㅤㅤNo instante seguinte, uma mulher encapuzada surgiu silenciosamente atrás dele e sussurrou algo próximo ao seu ouvido. Como se respondessem a um mesmo sinal invisível, 𝕬𝖑𝖊𝖈 𝕮𝖗𝖆𝖓𝖊, a mulher encapuzada e todos os seus súditos ali presentes viraram-se ao mesmo tempo diretamente na direção de 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙, encarando a projeção da jovem com plena consciência de que ela observava tudo — sabe-se lá quem havia aberto aquela janela para que ela visse aquilo. 𝕬𝖑𝖊𝖈 soltou uma risada baixa, aproximou-se dela sem pressa, ergueu a mão até a altura onde deveria estar seu rosto e atravessou a visão com o próprio punho, arrancando-a do transe de supetão num grito desesperado ao acordar — não sem antes ouvir a voz do 𝕮𝖊𝖑𝖊𝖘𝖙𝖎𝖆𝖑 sussurrar rente à sua mente.
+
+ㅤㅤ⸻ 𝕻𝖆𝖕𝖆𝖎 𝖙á 𝖎𝖓𝖉𝖔 𝖆𝖙𝖗á𝖘 𝖉𝖊 𝖛𝖔𝖈ê, 𝖋𝖎𝖑𝖍𝖔𝖙𝖆.
+
