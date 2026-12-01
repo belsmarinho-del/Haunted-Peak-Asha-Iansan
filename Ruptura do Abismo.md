@@ -426,3 +426,37 @@ Recursos Utilizados:
 
 ㅤㅤNo ápice daquela transfiguração absoluta, enquanto o eixo entortava ao ritmo irregular de seu próprio sangue e a nova magia se firmava fora de esquadro, 𝕻𝖊𝖗𝖈𝖞 viu a si mesmo erguido no centro da tempestade sobre um trono rubro — coroado pelo próprio caos que acabara de impor sobre as leis da existência.
 
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤCom a antiga 𝕰𝖌𝖗é𝖌𝖔𝖗𝖆 reduzida a estilhaços e a 𝕽𝖔𝖉𝖆 𝖉𝖊 𝕿𝖔𝖉𝖆𝖘 𝖆𝖘 𝕮𝖔𝖎𝖘𝖆𝖘 expandida pela heresia de 𝕻𝖊𝖗𝖈𝖞, os dois novos ramos recém-paridos pelo ventre de 𝕰𝖛𝖆, 𝕬 𝕸ã𝖊 𝕹𝖊𝖌𝖗𝖆, começaram a se firmar e ganhar raízes firmes ao lado dos cinco ramos originais. O círculo ancestral pulsou em sete frequências distintas e entrelaçadas — a nova magia redefinida pela assinatura caótica e irregular de 𝕻𝖊𝖗𝖈𝖞 vibrando em tensão constante contra o equilíbrio antigo — no exato instante em que os corpos de 𝕻𝖊𝖗𝖈𝖞 e 𝕱𝖔𝖗𝖌𝖊𝖗 foram envolvidos por um vórtice poderoso de magia pura e arremessados com violência em direções opostas pelo salão.
+
+ㅤㅤEnquanto eram lançados pelo impacto daquele redesenho cósmico, os olhos de ambos reluziram com uma claridade profética, rasgando o véu do tempo e permitindo que vislumbrassem o futuro da magia. Diante de suas visões sobrepostas, uma legião imensa de 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 portando os diferentes 𝕽𝖆𝖒𝖔𝖘 avançava unida, conjurando feitiços combinados de proporções avassaladoras para enfrentar um grande mal que tentava se erguer e lutar contra eles nas sombras do porvir.
+
+ㅤㅤNa linha de frente daquela guerra vindoura, erguia-se a figura imponente e grandiosa do 𝕽𝖊𝖎 𝖉𝖆𝖘 𝕭𝖗𝖚𝖝𝖆𝖘, conduzindo a investida com autoridade absoluta, enquanto ao seu lado marchava sua própria 𝕮𝖔𝖔𝖗𝖙𝖊 — liderada de perto pelo 𝕸𝖊𝖘𝖘𝖎𝖆𝖘 𝖉𝖆 𝕸𝖆𝖌𝖎𝖆 —, selando o vislumbre de um destino grandioso e turbulento antes que o impacto os separasse de vez.
+
+ㅤㅤPor fim, a força daquela expulsão rasgou o plano ao redor deles e ambos despencaram pelo céu e pelo espaço distorcido, sendo disparados para longe daquela dimensão esquecida enquanto cada um caía em um ponto distinto do mundo.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEm meio à convulsão da estrutura mágica, a alma de 𝕱𝖔𝖗𝖌𝖊𝖗 𝕲𝖔𝖙𝖍𝖊𝖑 foi projetada pelos 𝕽𝖆𝖒𝖔𝖘 𝕸á𝖌𝖎𝖈𝖔𝖘, brilhando em espirais luminosas enquanto contemplava uma grandiosa mariposa arcana desfazer-se lentamente no ar. Ao redor, a essência caótica lançada por 𝕻𝖊𝖗𝖈𝖎𝖛𝖆𝖑 𝖂𝖎𝖓𝖌𝖗𝖆𝖛𝖊 avançava como uma fratura implacável, quebrando o acesso à 𝕸𝖆𝖌𝖎𝖆 𝕬𝖗𝖈𝖆𝖓𝖆 e cerrando de forma definitiva os portões que antes a sustentavam.
+
+ㅤㅤㅤ⸻ 𝖁𝖔𝖈𝖊̂ 𝖊 𝖊𝖚 𝖊𝖘𝖙𝖆𝖗𝖊𝖒𝖔𝖘 𝖏𝖚𝖓𝖙𝖔𝖘 𝖊𝖒 𝖙𝖔𝖉𝖆𝖘 𝖆𝖘 𝖓𝖔𝖘𝖘𝖆𝖘 𝖁𝖎𝖉𝖆𝖘, 𝖓𝖆̃𝖔 𝖕𝖔𝖘𝖘𝖔 𝖕𝖊𝖗𝖒𝖎𝖙𝖎𝖗 𝖖𝖚𝖊 𝕺 𝕮𝖆𝖔𝖘 𝖕𝖗𝖊𝖛𝖆𝖑𝖊𝖈̧𝖆 𝖓𝖊𝖘𝖘𝖊 𝖚𝖓𝖎𝖛𝖊𝖗𝖘𝖔. 𝕰𝖚 𝖙𝖊𝖓𝖍𝖔 𝖖𝖚𝖊 𝖓𝖔𝖘 𝖘𝖆𝖑𝖛𝖆𝖗 𝖉𝖊 𝖚𝖒𝖆 𝖊𝖗𝖆 𝖉𝖊 𝖉𝖊𝖘𝖙𝖗𝖚𝖎𝖈̧𝖆̃𝖔. 𝕮𝖊𝖉𝖆 𝖆 𝖒𝖎𝖒 𝖘𝖚𝖆 𝖚́𝖑𝖙𝖎𝖒𝖆 𝖍𝖆𝖗𝖒𝖔𝖓𝖎𝖆, 𝕲𝖗𝖆𝖓𝖉𝖊 𝕸𝖆𝖗𝖎𝖕𝖔𝖘𝖆 𝖉𝖆 𝕺𝖗𝖉𝖊𝖒. 
+
+ㅤㅤGuiado por todos os 𝕬𝖛𝖆𝖙𝖆𝖗𝖊𝖘 que o antecederam, 𝕱𝖔𝖗𝖌𝖊𝖗 tomou a iniciativa e estendeu a mão: ao tocar a mariposa, dissipou-a entre os próprios dedos enquanto seu corpo inteiro reluzia com uma intensidade ancestral. A 𝕰𝖓𝖊𝖗𝖌𝖎𝖆 𝕬𝖗𝖈𝖆𝖓𝖆 passou então a imbuir os 𝕽𝖆𝖒𝖔𝖘 𝕾𝖊𝖑𝖛𝖆𝖌𝖊𝖓𝖘, tornando-os os que mais teriam acesso à fonte de 𝕰𝖉𝖊𝖓𝖎𝖆, ao passo que partículas menores se dispersavam pelos outros dois ramos que o jovem continha nas palmas — o 𝕲𝖓ó𝖘𝖙𝖎𝖈𝖔 e o 𝕮𝖆𝖇𝖆𝖑í𝖘𝖙𝖎𝖈𝖔 —, diluindo parte de seus dons entre eles.
+
+ㅤㅤAinda assim, por todos os planos e dimensões, os seres mágicos sentiam a presença do 𝕸𝖊𝖘𝖘𝖎𝖆𝖘 𝖉𝖆 𝕸𝖆𝖌𝖎𝖆 diante deles, tocando-os como um eco impossível de ignorar, ao mesmo tempo em que viam a aura da 𝕲𝖗𝖆𝖓𝖉𝖊 𝕷𝖚𝖆 cintilar acima de suas cabeças. Um grito agudo de dor e luto rasgou o vazio enquanto 𝕸𝖆𝖙𝖊𝖗 𝕮𝖔𝖓𝖈𝖔𝖗𝖉𝖎𝖆 se desfazia por inteiro diante dos olhos de todos, não restando de seu corpo e de sua alma senão pequenos pontos de luz espalhados pelos quatro cantos do mundo.
+
+ㅤㅤA 𝕸𝖆𝖌𝖎𝖆 𝕬𝖗𝖈𝖆𝖓𝖆 estava extinta — e, junto dela, haviam caído todas as forças que sustentavam e projetavam a 𝕺𝖗𝖉𝖊𝖒 naquele mundo.
+
+ㅤㅤLogo em seguida, foi possível enxergar quando mais algumas silhuetas começaram a surgir no véu de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, sendo igualmente vistas em 𝕬𝖗𝖆𝖉𝖎𝖆, 𝕹𝖎𝖌𝖍𝖙𝖛𝖆𝖑𝖊, 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐 e em todo outro zigurate ou berço do sobrenatural — os 𝕹𝖊𝖝𝖚𝖘, 𝕲𝖚𝖆𝖗𝖉𝖎õ𝖊𝖘 𝖉𝖆 𝕸𝖆𝖌𝖎𝖆, agora começavam a descer pelos céus.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀No coração da dimensão esquecida, onde pulsa a fonte primordial de toda a magia, o ar estremeceu antes que um ser alado, alto e de estatura quase descomunal surgisse no horizonte. Ele vestia uma armadura grega arcaica, marcada pelo peso de eras esquecidas, e avançou batendo asas largas e imponentes cuja envergadura parecia engolir e tampar qualquer resquício de luz solar. Ao tocar o solo com um passo firme, ele varreu tudo ao redor com o olhar e soltou uma risadinha baixa e cortante. Era 𝕲𝖆𝖗𝖗𝖊𝖙𝖍 𝕭𝖊𝖑𝖓𝖆𝖉𝖊𝖘, mas nada restava ali daquele homem brincalhão e divertido que costumava aparentar; cada gesto seu agora ditava o compasso frio, solene e implacável de alguém que parecia ser o exato oposto de tudo o que um dia mostrou ser.
+
+⠀⠀⠀⠀⠀⸻ 𝗔 𝗮𝘀𝗰𝗲𝗻𝘀𝗮̃𝗼 𝗱𝗼𝘀 𝗢𝗽𝗵𝗮𝗻𝗶𝗺 𝗰𝗼𝗺𝗲𝗰̧𝗮 𝗮𝗴𝗼𝗿𝗮, 𝗲 𝗻𝗲𝗻𝗵𝘂𝗺 𝘁𝗿𝗼𝗻𝗼, 𝗿𝗲𝗴𝗿𝗮 𝗼𝘂 𝗱𝗲𝘂𝘀 𝗮𝗻𝘁𝗶𝗴𝗼 𝘃𝗮𝗶 𝘀𝗲𝗴𝘂𝗿𝗮𝗿 𝗼 𝗾𝘂𝗲 𝘃𝗲𝗺 𝗱𝗲𝗽𝗼𝗶𝘀... 𝗩𝗲𝗻𝗵𝗮 𝗮𝘁𝗲́ 𝗺𝗶𝗺,𝕰𝖗𝖗𝖆́𝖙𝖎𝖈𝖔! 𝗠𝗼𝘀𝘁𝗿𝗮 𝗼 𝗾𝘂𝗲 𝗵𝗮́ 𝗱𝗲 𝗺𝗮𝗶𝘀 𝗶𝗻𝗱𝗼𝗺𝗮́𝘃𝗲𝗹, 𝗽𝗼𝗿𝗾𝘂𝗲 𝗮 𝗽𝗮𝗿𝘁𝗶𝗿 𝗱𝗲 𝗵𝗼𝗷𝗲 𝗼 𝗺𝘂𝗻𝗱𝗼 𝘃𝗮𝗶 𝗮𝗽𝗿𝗲𝗻𝗱𝗲𝗿 𝗼 𝗾𝘂𝗲 𝗮𝗰𝗼𝗻𝘁𝗲𝗰𝗲 𝗾𝘂𝗮𝗻𝗱𝗼 𝗮 𝗼𝗿𝗱𝗲𝗺 𝗲́ 𝗿𝗲𝗲𝘀𝗰𝗿𝗶𝘁𝗮 𝗽𝗼𝗿 𝗺𝗮̃𝗼𝘀 𝗱𝗲 𝗱𝘂𝗮𝘀 𝗰𝗿𝗶𝗮𝗻𝗰̧𝗮𝘀ⵑ
+
+⠀⠀⠀⠀⠀Sem hesitar, Garreth estendeu a mão e tomou o canal de magia recém-aberto, deixando que a energia pura e bruta corresse por seus dedos. Seus olhos brilharam com intensidade fulgurante enquanto sua própria essência invadia e reivindicava aquele ramo como seu, moldando uma nova forma de magia, algo inédito, complexo e jamais visto por qualquer criatura antes. O nascimento daquela vertente alterou o fluxo da própria fonte, fazendo com que a força daquele domínio se manifestasse com uma presença impositiva e desconhecida.
+
+⠀⠀⠀⠀⠀No exato instante em que aquela nova magia ganhou forma, a 𝕸𝖆̃𝖊 𝕹𝖊𝖌𝖗𝖆, 𝖌𝖗𝖆𝖓𝖉𝖊 𝖒𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖆 𝖒𝖆𝖌𝖎𝖆, 𝖈𝖍𝖔𝖗𝖔𝖚; seu pranto ressoou através dos planos a ponto de fazer todos os Emanadores estremecerem com a sensação de que algo gravíssimo estava fora do lugar, num calafrio tão profundo que até mesmo sua Sankta da magia temeu. Garreth apenas sorriu de canto, virou-se de costas com calma calculada e atravessou um rasgo aberto no céu, desaparecendo novamente na imensidão.
+
