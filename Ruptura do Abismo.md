@@ -352,3 +352,44 @@ Recursos Utilizados:
 ⠀⠀⠀⠀⠀⸻ Muito obrigada, fofinha.
 
 ⠀⠀⠀⠀⠀Sem perder um segundo, a falsa sacerdotisa enfiou ambas as mãos diretamente dentro da fenda recém-aberta no caule de Aradia. Imediatamente, um cheiro nauseante de enxofre e podridão tomou conta do jardim; a corrupção começou a se infiltrar pelas veias da madeira antiga, escurecendo o tronco luminoso pouco a pouco enquanto um fedor insuportável de lixo tóxico infestava todo o ar ao redor.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀Diante da enxurrada espectral que avançava com fúria, o Cervo de Aradia ergueu as galhadas luminosas e moldou uma barreira de luz protetora ao redor de si e de Astrid, contendo o impacto inicial das almas que se chocavam contra o escudo com uivos distorcidos. Ainda assim, o brilho protetor cedia sob o peso constante do ataque: a cada investida das aparições, a barreira ia se desfazendo pouco a pouco, trincando como vidro sob pressão. Em meros segundos, a falsa sacerdotisa — Walpurga — surgiu repentinamente às costas do cervo, agarrando-o pelas galhadas e arremessando-o com violência para longe, num impacto brutal que partiu um de seus chifres.
+
+⠀⠀⠀⠀⠀Com o caminho livre, Walpurga girou o corpo na direção de Edgar e de Astrid, exibindo um sorriso insano e triunfante no rosto manchado de sangue.
+
+⠀⠀⠀⠀⠀⸻ 𝗢𝗹𝗵𝗲𝗺 𝘀𝗼́ 𝗼 𝗾𝘂𝗲 𝗲𝘂 𝗽𝗲𝗴𝘂𝗲𝗶... 𝗛𝗔𝗛𝗔𝗛𝗔ⵑ — gargalhou ela, vangloriando-se com uma euforia doentia enquanto o eco de sua risada rasgava a clareira.
+
+⠀⠀⠀⠀⠀Ao redor, Edgar mantinha a guarda alta, esquivando-se e bloqueando com precisão os espíritos de podridão que tentavam alcançá-lo. Aproveitando uma abertura, ele disparou uma lâmina de energia crepuscular direto contra a bruxa, decepando o outro braço dela. Walpurga, porém, estalou o pescoço virando a cabeça num ângulo antinatural de morta-viva; de seus ombros, dois novos braços apodrecidos brotaram sem esforço. Visivelmente irritada, ela ergueu uma redoma de podridão ao redor de si, repelindo a investida e fazendo uma coruja sombria ser expelida em um grito gutural na direção de Edgar mais uma vez.
+
+⠀⠀⠀⠀⠀Enquanto isso, Astrid via-se cada vez mais cercada por espíritos de podridão que fechavam o cerco à sua volta. Do solo ao seu redor, vinhas translúcidas e vibrantes irromperam para protegê-la, desintegrando as aparições que tocavam aquela magia vegetal, mas a pressão era sufocante e não parecia o bastante. Tomada pelo desespero, a garota sentiu a atmosfera inteira responder à tormenta interna: nuvens negras e carregadas fecharam o céu, rajadas de vento uivante varreram a clareira e trovões estrondosos romperam o ar. As lâminas de vento cortavam os espíritos ao atravessá-los, arremessando-os para longe — mas no meio da ventania, Walpurga surgiu como um espectro cruel, agarrou Astrid pelos cabelos e a arrastou pelo chão enlameado até parar diante de Edgar, caído mais adiante. Com a mão livre, a bruxa segurou também os cabelos de Edgar, puxando os dois para o chão lado a lado, sob seu domínio.
+
+⠀⠀⠀⠀⠀Walpurga inclinou o tronco sobre os dois, saboreando a cena com um sorriso cruel e divertido estampado no rosto.
+
+⠀⠀⠀⠀⠀⸻ 𝕺𝖑𝖍𝖆 𝖔 𝖖𝖚𝖊 𝖙𝖊𝖒𝖔𝖘 𝖆𝖖𝖚𝖎... 𝖒𝖊𝖚𝖘 𝖉𝖊𝖘𝖈𝖊𝖓𝖉𝖊𝖓𝖙𝖊𝖘, 𝖖𝖚𝖊 𝖋𝖔𝖋𝖔ⵑⵑ 𝕱𝖎𝖑𝖍𝖔 𝖉𝖊 𝕲𝖆𝖗𝖗𝖊𝖙𝖍 𝕭𝖊𝖑𝖓𝖆𝖉𝖊𝖘 𝖊 𝖋𝖎𝖑𝖍𝖆 𝖉𝖊 𝕴𝖘𝖔𝖑𝖉𝖊 𝕭𝖊𝖑𝖓𝖆𝖉𝖊𝖘?? 𝕿𝖆̃𝖔 𝖇𝖔𝖓𝖎𝖙𝖎𝖓𝖍𝖔𝖘... 𝖛𝖆𝖎 𝖘𝖊𝖗 𝖇𝖔𝖒 𝖒𝖆𝖓𝖉𝖆𝖗 𝖆 𝖌𝖆𝖗𝖌𝖆𝖓𝖙𝖆 𝖉𝖊 𝖛𝖔𝖈𝖊̂𝖘 𝖕𝖗𝖆 𝖊𝖑𝖊𝖘.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀Antes que Walpurga pudesse afundar as garras e cumprir sua ameaça macabra de arrancar a garganta dos dois jovens, a tensão na clareira se rompeu de forma abrupta: Scarlett irrompeu na cena montada em sua raposa, deixando que seus poderes de gênese moldassem duas criaturas ferozes no ar. As bestas conjuradas avançaram como um raio contra a bruxa profanada, cravando peso e força sobre seus membros e imobilizando-a sem lhe dar respiro. Foi a abertura exata que Scarlett precisava para avançar, puxar Walpurga pelos cabelos com firmeza e desferir um tapa estalado e humilhante bem no meio de seu rosto.
+
+⠀⠀⠀⠀⠀A bofetada acendeu um surto de fúria imediato em Walpurga, que se contorceu contra a contenção das criaturas e soltou um berro estridente, cuspiu sangue de lado e disparou com a língua afiada como navalha.
+
+⠀⠀⠀⠀⠀⸻ 𝕾𝖆𝖎 𝖉𝖊 𝖈𝖎𝖒𝖆 𝖉𝖊 𝖒𝖎𝖒, 𝖘𝖚𝖆 𝖗𝖊𝖘𝖙𝖔 𝖉𝖊 𝖆𝖇𝖔𝖗𝖙𝖔 𝖒𝖆𝖑𝖋𝖊𝖎𝖙𝖆ⵑ 𝕾𝖊 𝖊𝖓𝖝𝖊𝖗𝖌𝖆, 𝖌𝖆𝖗𝖔𝖙𝖆, 𝖓𝖊𝖒 𝖆 𝖘𝖚𝖆 𝖒𝖆̃𝖊 𝖙𝖊 𝖘𝖚𝖕𝖔𝖗𝖙𝖆, 𝖓𝖊𝖒 𝖔 𝖘𝖊𝖚 𝖕𝖆𝖎 𝖋𝖆𝖟 𝖖𝖚𝖊𝖘𝖙𝖆̃𝖔 𝖉𝖊 𝖛𝖔𝖈𝖊̂ⵑ 𝓥𝖔𝖈𝖊̂ 𝖓𝖆̃𝖔 𝖙𝖊𝖒 𝖒𝖆𝖎𝖘 𝖓𝖊𝖒 𝖓𝖆𝖒𝖔𝖗𝖆𝖉𝖔, 𝖓𝖆̃𝖔 𝖙𝖊𝖒 𝖓𝖎𝖓𝖌𝖚𝖊́𝖒... 𝖛𝖔𝖈𝖊̂ 𝖙𝖆́ 𝖈𝖔𝖒𝖕𝖑𝖊𝖙𝖆𝖒𝖊𝖓𝖙𝖊 𝖘𝖔𝖟𝖎𝖓𝖍𝖆 𝖓𝖔 𝖒𝖚𝖓𝖉𝖔ⵑ
+
+⠀⠀⠀⠀⠀Mesmo imobilizada no chão, a bruxa não baixou a crista por um segundo sequer. Ela virou o pescoço na direção de Atlas, que havia acabado de surgir ali, e puxou um sorriso torto, debochado e completamente abusado, medindo-o de cima a baixo com um desdém ácido.
+
+⠀⠀⠀⠀⠀⸻ 𝗘𝗹𝗮𝗿𝗶𝘁𝗵 𝗾𝘂𝗲𝗺? 𝗠𝗲 𝗽𝗼𝘂𝗽𝗲, 𝗴𝗮𝗿𝗼𝘁𝗼... 𝗲𝘂 𝗻𝗲𝗺 𝘁𝗲 𝗰𝗼𝗻𝗵𝗲𝗰̧𝗼, 𝗯𝗿𝗶𝗻𝗾𝘂𝗲𝗱𝗶𝗻𝗵𝗼 𝗱𝗲 𝗲𝘀𝘁𝗶𝗺𝗮𝗰̧𝗮̃𝗼 𝗱𝗼 𝗺𝗲𝘂 𝗽𝗮𝗶ⵑ 𝗙𝗮𝘇 𝘂𝗺 𝗳𝗮𝘃𝗼𝗿 𝗲 𝘀𝗼𝗹𝘁𝗮 𝗲𝗹𝗲 𝗹𝗼𝗴𝗼 𝗱𝗮𝛊́ — 𝗲𝘂 𝘃𝗶𝗺 𝗮𝗾𝘂𝗶 𝗽𝗿𝗮 𝗯𝗿𝗶𝗴𝗮𝗿 𝗰𝗼𝗺 𝗼 𝗰𝗮𝗰𝗵𝗼𝗿𝗿𝗼 𝗴𝗿𝗮𝗻𝗱𝗲, 𝗻𝗮̃𝗼 𝗽𝗿𝗮 𝗽𝗲𝗿𝗱𝗲𝗿 𝗺𝗲𝘂 𝘁𝗲𝗺𝗽𝗼 𝗰𝗼𝗺 𝗼 𝗖𝗵𝗶𝗵𝘂𝗮𝗵𝘂𝗮.. — provocou ela, revirando os olhos e estalando a língua com arrogância, tratando-o como um detalhe patético e insignificante no meio do próprio show.
+
+⠀⠀⠀⠀⠀Antes que Walpurga pudesse destilar mais alguma humilhação gratuita, a ruptura se fechou sobre o caos. Ainda sob sua transformação parcial, Atlas forçou uma fenda espacial usando magia putrefata e a influência de Rex, puxando o enxame de espíritos para longe de Sorrow Peak e arrastando seus aliados para fora do perigo imediato. A descarga daquela distorção foi violenta demais e acabou sugando a própria Walpurga junto no turbilhão mas, em vez de expulsá-los do território, a passagem os cuspiu em outro ponto de Sorrow Peak, bem no meio da refrega onde Ettore e Tyler já travavam um combate feroz contra os decrépitos e os mortos aliados a eles.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀No momento em que Amália subiu os degraus em direção ao segundo andar da mansão, deixando os estrondos do pavimento inferior para trás, ela sentiu uma atração magnética e silenciosa puxá-la para frente como se algo antigo e vivo no andar superior a chamasse pelo próprio sangue. Assim que seus pés pisaram no assoalho do segundo piso, a penumbra foi rasgada por um brilho quente: um fio dourado e cintilante voou sozinho pelo ar na sua direção, pousando suavemente bem no centro de suas mãos.
+
+⠀⠀⠀⠀⠀No instante em que seus dedos fecharam-se sobre aquele filamento luminoso, o corpo inteiro de Amália começou a flutuar acima do chão. Uma energia imensa — ou a presença de outro alguém — tomou conta de si por completo, guiando seus sentidos com uma clareza absoluta; de repente, ela sabia exatamente o que precisava ser feito. Uma presença densa e ancestral ergueu-se bem atrás de suas costas, e a voz solene da Matrona dos Corvos ecoou novamente dentro de sua mente com uma única palavra.
+
+⠀⠀⠀⠀⠀⸻ 𝕵𝖚𝖓𝖙𝖆𝖘.
+
+⠀⠀⠀⠀⠀Imediatamente, o espírito posicionado atrás de Amália começou a mover as mãos no ar em gestos precisos e milenares, e Amália acompanhou cada movimento em perfeita sincronia. Ao longo daquele percurso etéreo, o tear dourado ergueu-se e começou a flutuar diretamente na direção da ferida aberta que sangrava no Véu. Com movimentos contínuos e firmes, ela tecia e entrelaçava a trama luminosa sem hesitar; pouco a pouco, uma luz intensa e purificadora irradiava a cada novo nó que as duas atavam juntas, costurando as bordas rasgadas do véu de Sorrow Peak, té que o último nó foi selado com precisão e fechou-se por completo a fenda que havia sido aberta.
+
