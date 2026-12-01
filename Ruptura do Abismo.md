@@ -41,7 +41,7 @@ Resumo: Amália ouve Cornelius anunciar a expedição a Sorrow Peak para fechar 
 
 ㅤㅤ⸻ Não é apenas o desejo de encontrar um caminho ao Mundo dos Vivos que está rasgando essa fronteira, 𝕵𝖆𝖈𝖎𝖆𝖗𝖆. ⸻ respondeu 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘, a voz grave cortando o burburinho noturno sem hesitação. ⸻ Nós já sabemos o que está mexendo com o 𝖁é𝖚: 𝕳𝖊𝖈𝖙𝖔𝖗 𝕳𝖆𝖗𝖐𝖔𝖓𝖓𝖊𝖓 — ou, como suspeitamos, alguém que está usufruindo dos poderes dele. Até agora, ninguém conseguiu descobrir com clareza onde 𝕳𝖊𝖈𝖙𝖔𝖗 está, o que reforça a teoria de que ele foi levado para algum lugar onde a 𝕻𝖔𝖉𝖗𝖎𝖉ã𝖔 está tão avançada que não pode ser facilmente acessada por meios místicos.
 
-ㅤㅤO Preceptor deslocou o olhar de 𝕵𝖆𝖈𝖎𝖆𝖗𝖆 para a direção de onde vinha a provocação de 𝕽𝖆𝖟𝖎𝖊𝖑, medindo a presença distante e sombria de cima a baixo com uma frieza calculada, sem se deixar abalar pelo tom desafiador. Amaranth se aproximou do irmão, tocando em seu ombro, como se pedisse que ele evitasse confusões, enquanto Mina e Howl estavam diante o restante dos alunos. 
+ㅤㅤO Preceptor deslocou o olhar de 𝕵𝖆𝖈𝖎𝖆𝖗𝖆 para a direção de onde vinha a provocação de 𝕽𝖆𝖟𝖎𝖊𝖑, medindo a presença distante e sombria de cima a baixo com uma frieza calculada, sem se deixar abalar pelo tom desafiador. Amaranth se aproximou do irmão, tocando em seu ombro, como se pedisse que ele evitasse confusões, enquanto Mina e Howl estavam diante o restante dos alunos.
 
 ㅤㅤ⸻ Quanto ao que você diz... Vocês alunos podem ser jovens, mas já são adultos. ⸻ prosseguiu 𝕮𝖔𝖗𝖓𝖊𝖑𝖎𝖚𝖘, firme e implacável. ⸻ Deixaram de ser crianças e, como membros da sociedade do sobrenatural, têm o dever de ajudar a manter e prosperar o equilíbrio. O mundo não espera que estejam prontos para cobrar seu preço.
 
@@ -61,11 +61,11 @@ Resumo: Amália ouve Cornelius anunciar a expedição a Sorrow Peak para fechar 
 
 ㅤㅤ⸻ Mas atravessar assim tem um custo. ⸻ disse 𝕯𝖚𝖓𝖈𝖆𝖓, sério e direto. ⸻ Mientras nós três seguramos as almas de vocês para que não se desfaçam na travessia, precisamos da ajuda de 𝕰𝖉𝖌𝖆𝖗, 𝕬𝖘𝖙𝖊𝖗 e 𝕬𝖙𝖑𝖆𝖘. Como 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 𝕲𝖓𝖔́𝖘𝖙𝖎𝖈𝖔𝖘, vocês precisam manter as consciências de todos ancoradas durante o rito.
 
-ㅤㅤ𝕷𝖞𝖆𝖓𝖓𝖆 trocou um breve olhar com 𝕯𝖚𝖓𝖈𝖆𝖓 e 𝕺𝖇𝖎𝖊, voltando-se uma última vez para o grupo antes que o vento soprasse com ainda mais força pelas muralhas do castelo. Atrás deles, surgiu 𝕲𝖔𝖉𝖋𝖗𝖊𝐲, que se aproximava de sua irmã 𝕬𝖒𝖆́𝖑𝖎𝖆 com um sorriso calmo e fraternal. 
+ㅤㅤ𝕷𝖞𝖆𝖓𝖓𝖆 trocou um breve olhar com 𝕯𝖚𝖓𝖈𝖆𝖓 e 𝕺𝖇𝖎𝖊, voltando-se uma última vez para o grupo antes que o vento soprasse com ainda mais força pelas muralhas do castelo. Atrás deles, surgiu 𝕲𝖔𝖉𝖋𝖗𝖊𝐲, que se aproximava de sua irmã 𝕬𝖒𝖆́𝖑𝖎𝖆 com um sorriso calmo e fraternal.
 
 ㅤㅤㅤ⸻ 𝖁𝖔𝖈𝖊̂ 𝖊́ 𝖔 𝖁𝖊𝖗𝖓𝖆́𝖈𝖚𝖑𝖔 𝖉𝖆 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖔𝖘 𝕮𝖔𝖗𝖛𝖔𝖘. 𝕻𝖗𝖊𝖈𝖎𝖘𝖆𝖒𝖔𝖘 𝖖𝖚𝖊 𝖘𝖊𝖚𝖘 𝖋𝖎𝖔𝖘 𝖓𝖔𝖘 𝖌𝖚𝖎𝖊𝖒 𝖕𝖔𝖗 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, 𝖎𝖗𝖒𝖆̃...
 
-ㅤㅤㅤLogo após isso, quem tomou a frente para falar foi Lyanna, cujos dedos sombrios estavam reluzindo enquanto ela começava a tecer sua trama sombria. 
+ㅤㅤㅤLogo após isso, quem tomou a frente para falar foi Lyanna, cujos dedos sombrios estavam reluzindo enquanto ela começava a tecer sua trama sombria.
 
 ㅤㅤㅤ⸻ 𝐏𝐫𝐞𝐬𝐭𝐞𝐦 𝐚𝐭𝐞𝐧𝐜̧𝐚̃𝐨 𝐧𝐨 𝐭𝐞𝐦𝐩𝐨: 𝐧𝐨́𝐬 𝐭𝐞𝐦𝐨𝐬 𝐞𝐱𝐚𝐭𝐚𝐦𝐞𝐧𝐭𝐞 𝐚𝐭𝐞́ 𝐨 𝐚𝐦𝐚𝐧𝐡𝐞𝐜𝐞𝐫 𝐩𝐚𝐫𝐚 𝐫𝐞𝐭𝐨𝐫𝐧𝐚𝐫. 𝐒𝐞 𝐨 𝐬𝐨𝐥 𝐧𝐚𝐬𝐜𝐞𝐫 𝐞 𝐚𝐢𝐧𝐝𝐚 𝐞𝐬𝐭𝐢𝐯𝐞𝐫𝐦𝐨𝐬 𝐝𝐨 𝐨𝐮𝐭𝐫𝐨 𝐥𝐚𝐝𝐨, 𝐨 𝐯𝛊́𝐧𝐜𝐮𝐥𝐨 𝐬𝐞 𝐫𝐨𝐦𝐩𝐞 — 𝐞 𝐭𝐨𝐝𝐨𝐬 𝐧𝐨́𝐬 𝐟𝐢𝐜𝐚𝐫𝐞𝐦𝐨𝐬 𝐩𝐫𝐞𝐬𝐨𝐬 𝐞𝐦 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 𝐩𝐚𝐫𝐚 𝐬𝐞𝐦𝐩𝐫𝐞.
 
@@ -117,19 +117,19 @@ Recursos Utilizados:
 
 ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
 
-ㅤㅤA claridade rubra e iridescente das chamas conjuradas por 𝕰𝖉𝖌𝖆𝖗 rasgou a penumbra úmida de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, revelando o longo hall de escadas de pedra fria por onde o grupo acabara de despencar. Logo à frente, 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 apoiou a mão no chão gelado e ergueu-se com rapidez calculada, varrendo as galerias, as frestas nas paredes e a direção de onde ecoavam os gritos de batalha sem avançar além dos demais. Ao lado dela, 𝕵𝖆𝖈𝖎𝖆𝖗𝖆 recuperou o equilíbrio com dificuldade sobre um corpo espiritual que já não tinha o amparo físico de sua bengala; sentindo o peso das milhares de identidades aglomeradas em seu peito, a jovem inclusive sentia como se vários olhos a a encarassem. 
+ㅤㅤA claridade rubra e iridescente das chamas conjuradas por 𝕰𝖉𝖌𝖆𝖗 rasgou a penumbra úmida de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, revelando o longo hall de escadas de pedra fria por onde o grupo acabara de despencar. Logo à frente, 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 apoiou a mão no chão gelado e ergueu-se com rapidez calculada, varrendo as galerias, as frestas nas paredes e a direção de onde ecoavam os gritos de batalha sem avançar além dos demais. Ao lado dela, 𝕵𝖆𝖈𝖎𝖆𝖗𝖆 recuperou o equilíbrio com dificuldade sobre um corpo espiritual que já não tinha o amparo físico de sua bengala; sentindo o peso das milhares de identidades aglomeradas em seu peito, a jovem inclusive sentia como se vários olhos a a encarassem.
 
-ㅤㅤUm pouco mais acima nas escadas, 𝕬𝖒𝖆́𝖑𝖎𝖆 levantou-se devagar naquela dimensão cinza e úmida, mantendo sob a pele o latejar dos 𝕱ilamentos que ainda conectavam as respirações dos colegas, com 𝕲𝖔𝖉𝖋𝖗𝖊𝖞 segurando sua mão em meio àquela balbúrdia. Perto dali, 𝕬𝖘𝖙𝖗𝖎𝖉 ergueu-se da pedra fria com uma careta discreta pelo impacto da queda, diante ela, a garota notaria várias raízes escuras que se estendiam por aquele chão. 
+ㅤㅤUm pouco mais acima nas escadas, 𝕬𝖒𝖆́𝖑𝖎𝖆 levantou-se devagar naquela dimensão cinza e úmida, mantendo sob a pele o latejar dos 𝕱ilamentos que ainda conectavam as respirações dos colegas, com 𝕲𝖔𝖉𝖋𝖗𝖊𝖞 segurando sua mão em meio àquela balbúrdia. Perto dali, 𝕬𝖘𝖙𝖗𝖎𝖉 ergueu-se da pedra fria com uma careta discreta pelo impacto da queda, diante ela, a garota notaria várias raízes escuras que se estendiam por aquele chão.
 
 ㅤㅤEnquanto 𝕰𝖉𝖌𝖆𝖗 mantinha a areia dourada e rosada cintilando em torno dos dedos para iluminar o avanço do grupo com suas chamas, 𝕬𝖘𝖙𝖊𝖗 levantou-se rapidamente da queda brusca, ainda sentindo o eco da presença abissal do 𝕷𝖊𝖛𝖎𝖆𝖙𝖆̃ em seu espírito, fazendo os dois Emanadores Gnósticos virem quando um vulto alado percorreu por eles. 𝕬𝖙𝖑𝖆𝖘 — puxado à força através do Véu mesmo após recusar o papel gnóstico por conta de sua rivalidade com 𝕰𝖗𝖎𝖘𝖍𝖐𝖎𝖌𝖆𝖑 — acabou despencando sem defesa sobre o piso sombrio de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, permanecendo caído enquanto deu corpo físico estava desacordado junto ao grupo.
 
-ㅤㅤAfastado das chamas e oculto na dobra de uma das esquinas obsidianas dos corredores intermináveis, 𝕱𝖗𝖆𝖓𝖈𝖎𝖘 acompanhou de longe a chegada turbulenta dos estudantes de 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐 sem dar um único passo para unir-se a eles. 𝕳owl, ao ver se primo, se aproximou do outro Skavronsky, mas antes que pudesse falar, algo ocorreu; 
+ㅤㅤAfastado das chamas e oculto na dobra de uma das esquinas obsidianas dos corredores intermináveis, 𝕱𝖗𝖆𝖓𝖈𝖎𝖘 acompanhou de longe a chegada turbulenta dos estudantes de 𝕳𝖆𝖚𝖓𝖙𝖊𝖉 𝕻𝖊𝖆𝖐 sem dar um único passo para unir-se a eles. 𝕳owl, ao ver se primo, se aproximou do outro Skavronsky, mas antes que pudesse falar, algo ocorreu;
 
 ㅤㅤConforme o grupo avançava pelo corredor principal sob a claridade oscilante das chamas de 𝕰𝖉𝖌𝖆𝖗, a paisagem abriu-se diante deles revelando o cenário caótico de uma briga generalizada que tomava conta daquele setor de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐. Dezenas de espíritos deformados e desesperados degladiavam-se entre si com fúria cega, rasgando uns aos outros em uma disputa frenética para alcançar uma fenda irregular e pulsante aberta no tecido sombrio daquele plano — uma ferida viva por onde os primeiros espectros começavam a se espremer, tentando forçar passagem para atravessar rumo ao mundo dos vivos.
 
 ㅤㅤAo redor daquela disputa violenta, em contraste perturbador com o tumulto, outros inúmeros mortos vagavam lentamente pelas beiradas das galerias sem propósito algum, com olhares vazios e passos arrastados, perdidos na própria inércia enquanto os mais agressivos avançavam sobre a brecha. No entanto, antes que qualquer um dos presentes pudesse dar um passo sequer para intervir, um rugir gutural e profundo sacudiu as paredes de pedra desde as profundezas mais à frente — fazendo a penumbra de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 começar a se tingir por completo de um brilho rubro e sufocante.
 
-ㅤㅤㅤ⸻ 𝐕𝐚𝐦𝐨𝐬 𝐚𝐯𝐚𝐧𝐜̧𝐚𝐫 𝐚𝐧𝐭𝐞𝐬 𝐪𝐮𝐞 𝐞𝐥𝐞𝐬 𝐧𝐨𝐬 𝐧𝐨𝐭𝐞𝐦. 𝐓𝐞𝐦𝐨𝐬 𝐪𝐮𝐞 𝐬𝐚𝐢𝐫 𝐝𝐚𝐪𝐮𝐢 𝐬𝐞𝐦 𝐬𝐞𝐫𝐦𝐨𝐬 𝐩𝐞𝐫𝐜𝐞𝐛𝐢𝐝𝐨𝐬. ⸻ proferia 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍, enquanto 𝕸𝖎𝖓𝖆 estava ao lado dela, desenhando símbolos com nanquim sobre o solo, demarcando uma trilha para que pudessem encurtar o caminho da volta na medida em que o grupo avançava até uma espécime de construção arcaica e que se estendia pelo horizonte; 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆. 
+ㅤㅤㅤ⸻ 𝐕𝐚𝐦𝐨𝐬 𝐚𝐯𝐚𝐧𝐜̧𝐚𝐫 𝐚𝐧𝐭𝐞𝐬 𝐪𝐮𝐞 𝐞𝐥𝐞𝐬 𝐧𝐨𝐬 𝐧𝐨𝐭𝐞𝐦. 𝐓𝐞𝐦𝐨𝐬 𝐪𝐮𝐞 𝐬𝐚𝐢𝐫 𝐝𝐚𝐪𝐮𝐢 𝐬𝐞𝐦 𝐬𝐞𝐫𝐦𝐨𝐬 𝐩𝐞𝐫𝐜𝐞𝐛𝐢𝐝𝐨𝐬. ⸻ proferia 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍, enquanto 𝕸𝖎𝖓𝖆 estava ao lado dela, desenhando símbolos com nanquim sobre o solo, demarcando uma trilha para que pudessem encurtar o caminho da volta na medida em que o grupo avançava até uma espécime de construção arcaica e que se estendia pelo horizonte; 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆.
 
 ─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
 ㅤㅤㅤ
@@ -185,3 +185,112 @@ Recursos Utilizados:
 
 
 ㅤㅤEnquanto o confronto estourava ali, 𝕬𝖘𝖙𝖗𝖎𝖉 acompanhou o rumo das raízes escuras pelo chão de pedra e percebeu que todas elas convergiam diretamente para 𝕬 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 erguida pelo horizonte. Ao observar aquela extensão arcaica, a jovem sentiu pulsar lá de dentro uma espécie de energia viva — algo profundamente incomum e inquietante num lugar que deveria ser apenas o berço dos mortos.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤQuando o golpe de Ivy arrancou Godfrey de sua mão, a palma de Amália fechou-se no vazio; a perda do contato pareceu um fio partido. Ao completar o terceiro turno de Fate’s Weave, os filamentos que a ligavam aos companheiros se desfizeram, e o refluxo da trama irrompeu dentro de sua cabeça: uma enxaqueca cegante comprimiu sua visão em clarões rubros, o equilíbrio vacilou e a deixou suscetível a danos psíquicos. O corpo quis correr até Godfrey, mas a Análise Tática conteve o impulso: entre as presenças rubras, os Decrépitos armados e a fenda que Mordred alargava, cruzar o corredor de peito aberto seria oferecer-se a uma batalha que ela não podia resolver sozinha. A névoa iridescente de Edgar ainda a mantinha imperceptível aos Decrépitos, mas não lhe dava garantia alguma contra os espectros. No ar persistia o acre de ferro queimado e Podridão que ela já reconhecera; a linha de nanquim de Mina marcava o retorno, e a Mansão Endiabrada continuava visível no horizonte. A instrução de Godfrey doía, mas fazia sentido: sair dali, alcançar a construção e não deixar que o pânico a separasse do grupo. A vertigem e a enxaqueca eram o preço da tecelagem e a acompanhariam pelos dois turnos seguintes; Amália não tentou reatar os fios.
+ㅤㅤㅤ
+ㅤㅤㅤCom uma passada lateral, Amália deslocou-se pela margem do corredor em direção à trilha de Mina, sem cruzar o foco da briga nem se aproximar da fenda. Em seguida, desprendeu a borda do manto vivo e o expandiu num arco oblíquo de penas negras, formando uma cobertura parcial entre si e as presenças que avançavam; uma dobra alongou-se na direção do espaço para onde Godfrey fora arremessado, buscando interpor a relíquia entre ele e um possível novo golpe, sem exceder o alcance de treze metros. Não tentou agarrá-lo, erguê-lo ou afirmar que o anteparo o alcançara; tampouco atacou Ivy ou os Decrépitos. Manteve a lâmina curta embainhada e a passagem de retirada livre, com a Mansão à vista e a atenção dividida entre a rota e o irmão — pronta para prosseguir, mas sem presumir que o manto pudesse deter sozinho o avanço dos espectros.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália reage ao golpe que afasta Godfrey sem avançar às cegas sobre os espectros. Ao fim do terceiro turno, a trama do destino se desfaz e cobra seu preço: ela sofre enxaqueca cegante e tontura, além de ficar suscetível a danos psíquicos pelos dois turnos seguintes. Ainda assim, segue pela margem do corredor na direção da trilha de Mina e usa o manto como cobertura defensiva, sem presumir que a barreira alcance o irmão ou detenha os espectros.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Relíquia: Shroud of the Plumed Shadow — expansão parcial do manto para cobertura defensiva.
+⤿ Consequência/recuperação: enxaqueca cegante, tontura e suscetibilidade a danos psíquicos (1/2)
+⤿ Perícia: Análise Tática — avaliação das ameaças e da rota marcada por Mina.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEm meio ao tumulto e à tensão que tomavam conta de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, 𝕬𝖒𝖆́𝖑𝖎𝖆 sentiu a presença e o toque maternal da 𝕸𝖆𝖙𝖗𝖔𝖓𝖆 𝖉𝖔𝖘 𝕮𝖔𝖗𝖛𝖔𝖘 envolvendo-a com uma proteção sombria e firme, enquanto a figura da mulher a fitava por detrás de sua máscara com um olhar penetrante e calmo.
+
+ㅤㅤ⸻ Forças, meu 𝖁𝖊𝖗𝖓𝖆́𝖈𝖚𝖑𝖔. Vocês devem seguir... Na 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 há um fractal do poder de 𝕬𝖇𝖊𝖑, um 𝕬𝖗𝖙𝖎𝖋í𝖈𝖎𝖔 𝕻𝖗𝖔𝖎𝖇𝖎𝖉𝖔 que pode os ajudar a selar essa passagem; encontre o 𝕿𝖊𝖆𝖗 𝖉𝖔 𝕯𝖊𝖘𝖙𝖎𝖓𝖔, ele os ajudará com isso. ⸻ murmurou a 𝕸𝖆𝖙𝖗𝖔𝖓𝖆, imprimindo urgência e direção na mente de 𝕬𝖒𝖆́𝖑𝖎𝖆 antes que o som da batalha avançasse ainda mais.
+
+ㅤㅤMais atrás, o combate se intensificava de forma brutal: 𝕳𝖔𝖜𝖑 lutava diretamente contra o próprio 𝕸𝖔𝖗𝖉𝖗𝖊𝖉 enquanto tentava dar cobertura a 𝕸𝖎𝖓𝖆, ambos cercados pelos 𝕯𝖊𝖈𝖗é𝖕𝖎𝖙𝖔𝖘 que avançavam com armas reluzentes em meio aos gritos e à névoa da fenda. Diante da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, porém, 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 voltou o rosto para 𝕱𝖗𝖆𝖓𝖈𝖎𝖘 com o cenho franzido, avaliando a presença do jovem ali antes de falar.
+
+ㅤㅤ⸻ Você não ficou sabendo? Estão rasgando o 𝖁é𝖚 para que os mortos escapem. Eu ainda só não entendi o que os 𝕯𝖊𝖈𝖗é𝖕𝖎𝖙𝖔𝖘 querem com tudo isso.
+
+ㅤㅤ⸻ Eles querem poder, oras. Trazer guerreiros dos 𝕸𝖔𝖗𝖙𝖔𝖘 para o seu lado somente para que lutem consigo agora que estão perdendo. ⸻ respondeu uma voz feminina serena, surgindo diante da entrada da 𝕸𝖆𝖓𝖘𝖆̃𝖔, que parecia acolher a chegada do grupo de bom grado.
+
+ㅤㅤA mulher permanecia postada junto aos umbrais enquanto os observava com um olhar incomum e calmo; seus olhos de botão começaram a brilhar em vários tons distintos enquanto percorriam cada um dos presentes, antes que ela abrisse um sorriso gentil de canto e estendesse a mão em direção a 𝕬𝖘𝖙𝖗𝖎𝖉.
+
+ㅤㅤ⸻ Venha, querida. Traga seus amigos. Você sente, não sente...? As raízes aqui dentro. Elas estão clamando para que sejam tocadas por uma 𝕱𝖎𝖑𝖍𝖆 𝖉𝖊 𝕬𝖗𝖆𝖉𝖎𝖆.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤCom a presença materna envolvendo-a, Amália deixou os ombros cederem um pouco. O amparo da Matrona lhe deu um eixo, mas não desfez a dor: o refluxo de Fate’s Weave ainda cegava sua visão em manchas e inclinava o chão, enquanto a vulnerabilidade psíquica persistia. Ela respirou com cuidado, guardando as informações recebidas: na Mansão havia um fractal do poder de Abel, um Artifício Proibido; o Tear do Destino era a pista indicada para selar a passagem. A fala sobre os Decrépitos e os mortos acrescentava urgência, não certeza. Com Análise Tática, avaliou a mulher de olhos de botão: o sorriso era gentil, o gesto se dirigia a Astrid, mas o olhar percorria o grupo. Nada disso bastava para concluir que o convite fosse seguro.
+ㅤㅤㅤ
+ㅤㅤㅤAmália moveu-se para o flanco de Astrid, sem tocá-la nem bloquear a mão estendida, e manteve livre o caminho para a entrada. Reorientou uma dobra do Shroud of the Plumed Shadow numa meia-lua baixa de penas negras voltada para a retaguarda, oferecendo cobertura parcial contra o tumulto atrás deles, sem presumir que deteria qualquer avanço. A lâmina curta permaneceu embainhada.
+ㅤㅤㅤ
+ㅤㅤㅤ— A Matrona também nos mandou buscar o Tear do Destino. Se você decidir seguir o chamado das raízes, vou ao seu lado; não precisamos tocar em nada sem entender o preço. — a visão ainda turva fez Amália firmar os pés antes de voltar a atenção para a entrada, pronta para acompanhar Astrid sem decidir por ela.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália acolhe a proteção da Matrona sem tratar o efeito como cura, registra a pista do Tear do Destino e permanece cautelosa diante da mulher. Ela se posiciona junto a Astrid e orienta o manto para cobrir a retaguarda, deixando a escolha de seguir o chamado com Astrid.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Relíquia: Shroud of the Plumed Shadow — meia-lua de penas como cobertura defensiva parcial.
+⤿ Consequência/recuperação: enxaqueca cegante, tontura e suscetibilidade a danos psíquicos (2/2).
+⤿ Perícia: Análise Tática — observação da mulher e da entrada, sem concluir suas intenções.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤCom o encerramento do feitiço de ocultação de 𝕰𝖉𝖌𝖆𝖗, a névoa iridescente dissipou-se no ar úmido de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 e o véu que separava os sentidos de 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 rompeu-se por completo. Agora ele conseguia enxergar 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 nitidamente diante de si — com o rosto banhado por lágrimas incontidas e as mãos entrelaçadas às suas —, e o impacto daquela visão fez o espírito começar a chorar também, incrédulo e comovido demais para conter a própria emoção.
+
+ㅤㅤCom um cuidado quase reverente, 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 aproximou-se e a beijou na penumbra daquele plano sombrio, mantendo-se super carinhoso com ela, acariciando seu rosto com uma ternura dilacerante enquanto segurava suas mãos como se temesse que ela desaparecesse no segundo seguinte. Ao tentar responder ao apelo desesperado dela, o espectro balançou a cabeça com pesar, deixando escapar a verdade fragmentada que lhe restara.
+
+ㅤㅤ⸻ Eu não lembro de quase nada, meu bem... só de tudo ficando rubro, de algo me perfurando, da dor... e então, o vazio. ⸻ murmurou 𝕸𝖆𝖑𝖙𝖍𝖚𝖘, a voz embargada e carinhosa enquanto seus dedos buscavam os dela mais uma vez.
+
+ㅤㅤNo mesmo instante, um trovão rubro rasgou os céus sombrios de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐, fazendo o solo vibrar e a ameaça se aproximar ainda mais. Sem soltar a mão de 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙, 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 a conduziu com zelo na direção da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 para que entrassem antes que a tempestade e os espectros os alcançassem, parando junto aos umbrais apenas o suficiente para fitá-la com preocupação genuína.
+
+ㅤㅤ⸻ Você está bem? ⸻ perguntou 𝕸𝖆𝖑𝖙𝖍𝖚𝖘, baixinho e protetor, com os olhos fixos nela.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤConforme 𝕻𝖊𝖗𝖈𝖞 avançava com o sorriso torto nos cantos da boca e o anel prateado girando no polegar, acompanhando o passo silencioso e atento de 𝕬𝖘𝖙𝖊𝖗 em direção à 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, o chão sombrio sob os pés dos dois pareceu ceder espaço a uma paisagem súbita e imprevista. Antes que alcançassem os umbrais onde a mulher de olhos de botão aguardava, a névoa iridescente conjurada por 𝕰𝖉𝖌𝖆𝖗 vacilou por completo e chegou ao fim, dissipando-se no ar úmido de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐 e deixando ambos expostos novamente àquele plano.
+
+ㅤㅤDiante de 𝕬𝖘𝖙𝖊𝖗 e 𝕻𝖊𝖗𝖈𝖞, estendendo-se como um espelho escuro e imóvel entre as pedras e as raízes retorcidas, surgiu um lago de águas úmbrias e densas, cuja superfície negra parecia absorver o próprio clarão avermelhado do céu sem devolver reflexo algum. Magia primeva gritava em seus ouvidos, o cântico etéreo os alcançando como se fosse um hino familiar escapando pela atmosfera.
+
+ㅤㅤㅤPor entre a penumbra aquática e o movimento silencioso sob a superfície, ambos enxergaram várias mulheres úmidas que os encaravam fixamente enquanto deslizavam para dentro das águas, como se os chamassem com uma atração hipnótica e gélida.
+
+ㅤㅤAo mesmo tempo, o fim da ocultação não passou despercebido: ao redor das margens e entre as frestas das galerias próximas, dezenas de espíritos sombrios detiveram seus passos errantes e voltaram os rostos diretamente para os dois, com dezenas de pares de olhos brilhando intensamente na penumbra enquanto começavam a cercá-los em silêncio ameaçador. Diante daquele cerco imediato, restava apenas uma decisão a tomar: enfrentar de frente a horda de espectros ali mesmo ou mergulhar nas águas úmbrias daquele lago desconhecido — a escolha estava inteiramente nas mãos dos dois.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+        Conforme os três avançavam em direção à Mansão Endiabrada, a longa escadaria gradualmente dava lugar a uma antiga estrada de pedra desgastada, que os conduzia até um imponente e pesado portão de ferro negro. Ao cruzarem aquela entrada sombria, Edgar, Astrid e Amália depararam-se com a grandiosa mansão erguida em pedras obsidianas, cuja arquitetura monumental e sombria mais se assemelhava a um vasto castelo gótico isolado na penumbra. Enquanto Edgar e Amália seguiam adiante pelo caminho em direção à entrada principal, Astrid permaneceu detida na região do jardim, onde uma presença misteriosa chamou sua atenção.
+
+        — Sim, querida! Filha de Aradia… há muito tempo atrás, tinha uma guardiãzinha que protegia a árvore de Aradia, que tem uma de suas raízes aqui em Sorrow Peak, mas alguns anos atrás ela foi arborizada tragicamente, coitadinha. Ela disse: "tenho que proteger minha senhora, ela precisa de mim", mas os males da podridão a alcançaram, e ela dormiu, clamando por ajudar sua senhora. Venha, vamos até lá.
+
+        Logo após proferir aquelas palavras, a mulher acenou para Astrid, guiando-a com gestos suaves por entre a vegetação retorcida e sombria do jardim rumo a uma grande árvore que se erguia imponente ao longe. Enquanto isso, Edgar e Amália concluíam a travessia pela estrada de pedra fria e cruzavam o limiar da mansão, deparando-se com um interior surpreendentemente preservado, impecavelmente arrumado e ornamentado com móveis antigos de madeira negra, tapeçarias pesadas e candelabros que desafiavam o abandono daquele plano.
+
+        Contudo, mal seus pés tocaram o piso polido do salão principal, um tremor violento sacudiu as fundações da construção quando uma criatura grotesca, uma massa descomunal coberta de gosma escura, muco espesso e tentáculos retorcidos, irrompeu diante deles com um som viscoso e ensurdecedor. Da substância pútrida que escorria em torrentes de seu corpo deformado desprenderam-se pedaços de cadáveres amalgamados que ganharam movimento próprio, investindo como touros desgovernados e famintos na direção de Edgar e Amália, ao mesmo tempo em que a criatura principal chicoteou seus tentáculos pesados no ar, disparando uma rajada implacável de inúmeras estacas de gosma solidificada como projéteis afiados contra os dois.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤEnquanto conduzia 𝕷𝖔𝖌𝖆𝖓 com pressa rumo à entrada da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, 𝕬𝖙𝖑𝖆𝖘 despejou as explicações sobre o rompimento com 𝕰𝖗𝖎𝖘𝖍𝖐𝖎𝖌𝖆𝖑, o acordo sombrio com o 𝕽𝖊𝖝 𝕹𝖊𝖒𝖔𝖗𝖊𝖓𝖘𝖎𝖘 e a suspeita sobre a marca de Nexus da 𝕸𝖆𝖌𝖎𝖆 𝕻𝖗𝖔𝖋𝖆𝖓𝖆. Ao ouvir tudo aquilo em meio à urgência do caminho, 𝕷𝖔𝖌𝖆𝖓 soltou um suspiro profundo, passando a mão livre pelo rosto com uma expressão que misturava incredulidade e um humor cansado diante da facilidade com que o primo se metia em problemas piores que os anteriores.
+
+ㅤㅤ⸻ Você realmente não sabe ficar longe de encrenca nem por cinco minutos, né, Atlas? Um deus da floresta podre dividindo o corpo com você... Parabéns! Pelo menos sei que alguém tá irritando meu pai no meu lugar, por isso te amo. ⸻ comentou 𝕷𝖔𝖌𝖆𝖓, apertando a mão do primo enquanto acompanhava o ritmo apressado dos passos. ⸻ Mas sobre a minha marca... aqui no reino dos mortos, as correntes dos vivos não funcionam do mesmo jeito. Eu sinto o eco do ramo 𝕻𝖗𝖔𝖋𝖆𝖓𝖔, mas é algo extremamente difuso para mim, tipo uma cicatriz que já não sangra mais. Se 𝕺 𝕰𝖓𝖋𝖔𝖗𝖈𝖆𝖉𝖔 realmente tomou o posto de Nexus lá fora, isso explica por que a 𝕻rofanidade não está sendo controlada por mim como eu queria.
+
+ㅤㅤAntes que 𝕬𝖙𝖑𝖆𝖘 pudesse formular qualquer outra pergunta sobre o impacto daquilo, a própria arquitetura da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆 reagiu sob o céu rubro de 𝕾𝖔𝖗𝖗𝖔𝖜 𝕻𝖊𝖆𝖐. Sem aviso prévio, o espaço se dobrou como um mecanismo vivo e 𝕬𝖙𝖑𝖆𝖘 e 𝕷𝖔𝖌𝖆𝖓 — arrastando 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 e 𝕸𝖆𝖑𝖙𝖍𝖚𝖘 junto naquela correnteza — foram puxados abruptamente para outro corredor, enquanto a mansão se desdobrava inteiramente ao redor deles.
+
+ㅤㅤNa penumbra da nova passagem, uma criatura formada de sombras densas ergueu-se diante do grupo: uma massa grotesca que parecia vários espectros amalgamados em uma coisa só, avançando com fúria para atacá-los. Porém, antes que o golpe pudesse alcançá-los, a ameaça se desfez de maneira absurda e súbita — os espectros amalgamados foram transformados em vários grãos de confete que caíram dispersos pelo ar, no exato instante em que uma mulher de fios loiros e iridescentes surgia em um dos corredores da 𝕸𝖆𝖓𝖘𝖆̃𝖔 𝕰𝖓𝖉𝖎𝖆𝖇𝖗𝖆𝖉𝖆, exalando a essência pura e imprevisível da personificação do 𝕯𝖊𝖑í𝖗𝖎𝖔.
+
+ㅤㅤ⸻ Oi, fofinhos! Vocês finalmente chegaram! Vamos subir, bora? Tenho que falar com vocês sobre 𝕺 𝕷𝖆𝖇𝖎𝖗𝖎𝖓𝖙𝖔, né? Pensei que não iam chegar nunca, fiquei sozinho maior cota com esses malucooss!
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤQuando a massa de gosma irrompeu no salão, o tremor subiu pelo piso até os joelhos de Amália. Ela não tentou enfrentar de frente os cadáveres que avançavam rente ao chão: pela Análise Tática, acompanhou por um instante as trajetórias cruzadas da investida e das estacas, então se deslocou em diagonal até uma peça robusta de mobília negra, usando-a como cobertura sem se encurralar. — Edgar, à cobertura! — avisou, mantendo uma saída lateral no campo de visão. Não sacou a lâmina; contra uma rajada, um movimento precipitado poderia deixá-la exposta.
+ㅤㅤㅤ
+ㅤㅤㅤAmália invocou o Uivante do Viúvo Vorpal, conduzindo o poder pelas sombras projetadas no salão. Delas emergiram chacais umbrais que avançaram pelos flancos da criatura, tentando pressioná-la e desviar sua atenção. Perto de Amália, outras sombras se aglutinaram em formas ovinas e se interpuseram na rota dos projéteis, buscando amortecer parte das estacas. A defesa era irregular e não cobria todo o espaço; ela permaneceu baixa atrás do móvel, pronta para recuar caso a cobertura cedesse, sem presumir que o poder alcançaria Edgar ou deteria a rajada por completo.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália busca cobertura e invoca o Uivante do Viúvo Vorpal para pressionar a criatura e tentar amortecer parte das estacas, sem garantir que os ataques sejam bloqueados ou que Edgar fique protegido.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder: Uivante do Viúvo Vorpal — chacais umbrais para pressionar a criatura e ovelhas de sombra para tentar amortecer os projéteis; até dois turnos.
+⤿ Tributo: ao término do efeito, a sombra de Amália ficará ancorada ao solo por dois turnos, restringindo seus movimentos e esquivas.
+⤿ Perícia: Análise Tática — leitura das trajetórias e escolha de cobertura.
+⤿ Fate’s Weave: Shadow Crows — efeitos encerrados; não reativado.
+⤿ Sistema de combate: deslocamento e poder; sem ataque adicional.
