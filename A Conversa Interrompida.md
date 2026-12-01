@@ -53,3 +53,21 @@ Obs: Essa cena se passa após A Sankta que Ninguém Lembra, e conecta-se com As 
 ⠀⠀⠀⠀⠀Marco apoiou os cotovelos sobre a madeira da mesa, entrelaçando os dedos com uma frieza quase entediada ao destrinchar a ambição da ex-companheira.
 
 ⠀⠀⠀⠀⠀⸻ A sua mãe é gananciosa, eu acabei de te dizer isso, você não ouviu? Não existe um motivo nobre ou uma grande causa para ela querer poder; ela simplesmente quer mais, mais e mais. Talvez, na cabeça dela, isso sirva para um dia conseguir usurpar a importância do seu avô, mesmo que ela ainda esteja bem longe de chegar perto disso. Hoje ela não passa de uma cadela encoleirada pela Rosa Negra. Ser a familiar de uma Sankta nova não traz prestígio algum, e ela sabe perfeitamente disso... mas está usando essa posição como escada para tentar alcançar o que quer.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAmália deixou os adjetivos passarem. Ao ouvir o nome do Gato Risonho, lembrou-se do pergaminho e da palavra “novamente” na visão do pacto. Marco dizia que Regina se afastara da Rosa Negra para se aliar ao Gato Risonho, mas a visão não mostrava como o pacto se encaixava nesse afastamento. Regina a chamara de filha e, logo depois, lançara fogo contra ela. Amália ainda não sabia o que fazer com essas lembranças. Afrouxou os dedos sobre o diário sob o manto e ergueu o olhar.
+ㅤㅤㅤ
+ㅤㅤㅤ— Vou ser direta, pai. O senhor disse que Regina se afastou da Rosa Negra para se aliar ao Gato Risonho. Eu vi a Rosa chamá-la de "minha novamente" enquanto selava um pacto com ela. O que aconteceu entre essas duas coisas?
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀O silêncio do gabinete da Coordenação pareceu se dobrar sobre si mesmo quando Marco Aurélio soltou um suspiro longo, áspero e profundamente impaciente, passando uma das mãos pela testa como quem tenta afastar um incômodo persistente. A atmosfera da sala, já carregada pelo cheiro de tinta fresca, pergaminhos antigos e pela vigilância constante dos guardas sombrios do lado de fora, tornou-se ainda mais densa. Para um homem que enxergava cada minuto como uma engrenagem calculada de poder, a insistência de Amália soava como um ruído fora de compasso, um desvio indesejado na rotina rigorosa que ele insistia em manter apesar do caos que cercava Haunted Peak.
+
+⠀⠀⠀⠀⠀Com um movimento seco, Marco Aurélio ergueu os olhos cinzentos e duros na direção da filha, fixando nela um olhar carregado de tédio cortante e exasperação mal contida. Não havia calor paterno ali, nem hesitação; apenas a frieza afiada de quem julga ter sido claro demais para tolerar ser questionado outra vez. Inclinando o tronco ligeiramente para a frente sobre a mesa de madeira escura, ele apontou um dedo acusador diretamente na direção de Amália enquanto deixava a voz grave ecoar pela sala.
+
+⠀⠀⠀⠀⠀⸻ Minha filha, você presta atenção nas coisas que eu te disse? Caramba, eu acabei de te dizer tudo o que você perguntou! Você não ouviu?! — disparou ele, deixando a irritação rasgar o tom pragmático de antes enquanto o dedo permanecia estendido em direção a ela, marcando cada palavra com um peso quase cruel. — A sua mãe se tornou o familiar da Rosa Negra! Ela tinha a traído porque tinha feito um acordo com o Gato Risonho em troca de um ritual que trouxesse a sua magia de volta... mas isso é impossível. Ela acabou aceitando esse fato e se tornou... vernáculo dele. Só que, com a queda do Gato, elas voltaram a se culminar, sendo assim selando o pacto que torna ela familiar da Rosa! Elas sempre teve essas idas e vindas de interesse, isso que acontece entre as duas, interesse mútuo, poder e ganância, todo Sankto precisa de um familiar, e sua mãe queria poder, isso aconteceu, pontos de interesse.
+
+⠀⠀⠀⠀⠀Por um breve instante, a luz bruxuleante das velas pareceu projetar sombras alongadas sobre os papéis espalhados à frente de Marco Aurélio, desenhando contrastes severos sobre o rosto impassível do coordenador. Sem demonstrar qualquer remorso ou abertura para um novo embate de palavras, ele recolheu o impulso, girou a pena entre os dedos com naturalidade calculada e tornou a baixar os olhos para os pergaminhos, encerrando o diálogo com a dureza .
+
+⠀⠀⠀⠀⠀⸻ Agora saia. Estou ocupado, você me dá dor de cabeça.
