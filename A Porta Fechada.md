@@ -18,8 +18,16 @@ Obs: Essa cena se passa após os acontecimentos em Ruptura do Abismo.md e se con
 ㅤㅤㅤ
 ㅤㅤㅤ𝔄mália estancou diante da porta de madeira escura. Respirou fundo uma única vez, sentindo o ar frio da serra encher os pulmões, e deixou a mão cair no cabo da lâmina para que nenhum gesto seu parecesse ameaça. O coração batia rápido sobre a marca sob o esterno, mas o queixo permaneceu erguido e a postura, firme.
 ㅤㅤㅤ
-ㅤㅤㅤ𝔈rguendo a mão direita, Amália fechou os dedos e bateu três vezes na madeira, com golpes firmes, contidos e urgentes, aguardando do lado de fora que Padre Michael Crane abrisse a porta. traído porque tinha feito um acordo com o Gato Risonho em troca de um ritual que trouxesse a sua magia de volta... mas isso é impossível. Ela acabou aceitando esse fato e se tornou... vernáculo dele. Só que, com a queda do Gato, elas voltaram a se culminar, sendo assim selando o pacto que torna ela familiar da Rosa! Elas sempre teve essas idas e vindas de interesse, isso que acontece entre as duas, interesse mútuo, poder e ganância, todo Sankto precisa de um familiar, e sua mãe queria poder, isso aconteceu, pontos de interesse.
+ㅤㅤㅤ𝔈rguendo a mão direita, Amália fechou os dedos e bateu três vezes na madeira, com golpes firmes, contidos e urgentes, aguardando do lado de fora que Padre Michael Crane abrisse a porta. 
 
-⠀⠀⠀⠀⠀Por um breve instante, a luz bruxuleante das velas pareceu projetar sombras alongadas sobre os papéis espalhados à frente de Marco Aurélio, desenhando contrastes severos sobre o rosto impassível do coordenador. Sem demonstrar qualquer remorso ou abertura para um novo embate de palavras, ele recolheu o impulso, girou a pena entre os dedos com naturalidade calculada e tornou a baixar os olhos para os pergaminhos, encerrando o diálogo com a dureza .
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
 
-⠀⠀⠀⠀⠀⸻ Agora saia. Estou ocupado, você me dá dor de cabeça.
+⠀⠀⠀⠀⠀O dia finalmente havia se encerrado nas dependências da faculdade, e o Padre Michael Crane havia retornado aos seus aposentos carregando o cansaço sereno de quem passou horas em atividade. Ele jamais imaginara que preparar comida para tantos jovens pudesse ser tão exaustivo, exigindo atenção, ritmo e fôlego contínuo; ainda assim, no fundo, gostava daquilo e sentia-se verdadeiramente realizado em cozinhar para aqueles rapazes e moças, revivendo o mesmo senso de cuidado e propósito que costumava cultivar na igreja de Dusk Falls.
+
+⠀⠀⠀⠀⠀Havia acabado de sair do banho, com o vapor ainda morno pairando pelo quarto, quando o som de três batidas firmes ecoou contra a porta. Sem demora, vestiu uma calça de moletom, deixando o tronco descoberto e os cabelos molhados pingando sobre a pele e o tecido enquanto caminhava até a entrada. Assim que girou a maçaneta e abriu a porta, deu de cara com Amália; seus olhos se arregalaram em um sobressalto imediato, surpreso e levemente constrangido diante da visita inesperada naquele estado.
+
+⠀⠀⠀⠀⠀⸻ Amália... estava me procurando? Podia ter marcado! — exclamou ele, visivelmente desconcertado, com a voz saindo num tom de espanto contido. — Em nome de Lilith, não é adequado a senhorita me ver nesses trajes... meus Sanktos!
+
+⠀⠀⠀⠀⠀Sem perder tempo, Michael recuou apressado para dentro do quarto, puxou um lençol e o enrolou ao redor do corpo improvisando uma túnica às pressas, ajeitando o terço antes de retornar para perto da entrada. Ele pigarreou baixo, tentando recompor a postura formal e a gravidade sacerdotal enquanto encarava a jovem à sua frente com uma expressão ainda dividida entre o embaraço e a prontidão.
+
+⠀⠀⠀⠀⠀⸻ Err... como eu poderia lhe ajudar?
