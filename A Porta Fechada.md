@@ -1,4 +1,4 @@
-Obs: Essa cena se passa após os acontecimentos em Ruptura do Abismo.md e se conecta com Almoço com o Desconhecido.md e 
+Obs: Essa cena se passa após os acontecimentos em Ruptura do Abismo.md e se conecta com Almoço com o Desconhecido.md e A Sankta que Ninguém Lembra.md
 
 ╭━─━─━─━─━─━─━─━─≪ ✧ 𖤓 ✧ ≫─━─━─━─━─━─━─━─━╮
 ✦ 𝗖𝗲𝗻𝗮: A Porta Fechada.
