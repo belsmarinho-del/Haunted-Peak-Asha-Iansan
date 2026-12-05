@@ -51,3 +51,21 @@ Obs: Essa cena se passa após os acontecimentos em Ruptura do Abismo.md e se con
 ㅤㅤㅤ— Eu venho segurando tudo isso com as duas mãos desde que voltei, padre, e esta é a primeira vez que eu não quero esconder o tremor. — a voz não subiu; ela ficou onde estava, perto o bastante para que o corredor não escutasse nada. — Podia ter ido ao dormitório. Podia ter ido a Cordélia, ou a Marco Aurélio, ou a qualquer um que soubesse menos e me devesse menos. Vim para o senhor. Pelo que o senhor sabe, e por quem o senhor é. As duas coisas. E porque eu não quero fazer isso sozinha. O que eu preciso agora é a única coisa que eu não consigo arrancar sozinha. — ela não recuou nem desviou o olhar; deixou a mão pousar no terço por mais um instante, e só então a baixou. — Onde está o seu pai, padre? E o que nós dois podemos fazer para salvar Hector?
 ㅤㅤㅤ
 ㅤㅤㅤAmália não preencheu o silêncio. Não recuou, não desviou o olhar e não voltou a se esconder atrás da própria postura. Ficou perto — perto demais para a cortesia, perto o bastante para que o frio do corredor não a alcançasse —, com o diário entre os dois e a mão ainda sem luva, à espera de que ele escolhesse o que fazer com a distância que ela tinha acabado de encurtar.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀O Padre Michael Crane ouviu cada palavra de Amália em silêncio absoluto, absorvendo não apenas o peso grave das revelações sobre o diário, a masmorra, Alec Crane e o rastro de sangue deixado em Sorrow Peak, mas também a proximidade deliberada dela. Quando os dedos nus da jovem tocaram o terço sobre o tecido improvisado do lençol, demorando-se ali sem recuar, o sacerdote não se afastou de imediato; ainda assim, manteve no olhar aquela serenidade contida e firme de quem se ancora na própria fé para não cruzar uma linha que sabe não lhe pertencer, sustentando uma distância espiritual mesmo a poucos centímetros de pele.
+
+⠀⠀⠀⠀⠀Com a expressão compreensiva, porém marcada por uma resignação antiga e quase cansada, Michael respirou fundo e deixou escapar um sorriso discreto de canto sem ironia, apenas o reflexo de quem já enfrentou o impossível e conhece o preço exato de insistir no mesmo erro.
+
+⠀⠀⠀⠀⠀⸻ Eu não irei fazer nada... porque da última vez que cruzei o caminho desse herege, ele voltou no tempo para que eu nunca tivesse nascido — disse ele, a voz baixa e calma, carregada de uma lucidez quase implacável. — Sinto muito, Amália, mas existem coisas que cabe somente ao destino decidir, e nesse destino eu não estou entrelaçado.
+
+⠀⠀⠀⠀⠀Ele sustentou os olhos de aro dourado dela por mais um segundo, com a gentileza austera de um conselheiro que oferece um caminho alternativo sem tomar a espada para si.
+
+⠀⠀⠀⠀⠀⸻ Mas, se busca ajuda nessa sua jornada, vá com Jaciara e Nicholas. Eles são primos de Hector; talvez ela queira salvá-lo e tenha motivos de sobra para caminhar ao seu lado nisso.
+
+⠀⠀⠀⠀⠀O silêncio então se instalou entre os dois no limiar do quarto. Michael baixou levemente o olhar, ficando pensativo por alguns instantes enquanto pesava na consciência o que deveria ou não revelar, debatendo-se entre a prudência e a confiança que Amália acabara de depositar nele ao bater naquela porta. Por fim, o padre ergueu novamente os olhos para ela e deixou escapar uma confissão quase relutante, num tom mais leve e confidencial.
+
+⠀⠀⠀⠀⠀⸻ Bom... eu não deveria estar te dizendo isso, mas algumas fontes me disseram, não que eu seja fofoqueiro, logicamente, que ele está a caminho de Uncanny Valley.
+
+https://i.pinimg.com/originals/19/05/65/190565614df2a458430780a87996e73c.gif
