@@ -58,3 +58,52 @@ Então tornou a olhar para a mata adiante mais uma vez, antes de prosseguir ao l
 ㅤㅤMais adiante, no horizonte encoberto pela neblina invernal e pela queda constante da neve, Amália e Scarlett já conseguiam distinguir a silhueta de 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞, uma cidade meio destruída, com telhados desabados, estruturas enegrecidas e ruínas silenciosas que pareciam aguardar em meio ao isolamento.
 
 ㅤㅤAntes que pudessem dar muitos passos rumo àquele cenário desolado, um urro profundo, gutural e distante rasgou o silêncio gélido do ambiente, reverberando por entre as árvores mortas e fazendo a neve vibrar levemente sobre os galhos, um aviso imediato para que ambas mantivessem todos os sentidos em alerta máximo diante dos perigos desconhecidos que habitavam aquela estrada e aquela floresta.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤAs palavras de Scarlett permaneceram com Amália enquanto a neve se acumulava nas penas de seu manto. Saber que ela também vira Hector nas mãos de Alec tornava a lembrança da pena no diário ainda mais difícil de suportar: a visão deixava de ser o único vestígio que tinham, embora a localização atual do enfermeiro continuasse incerta.
+ㅤㅤㅤ
+ㅤㅤㅤAo ouvir sobre a possibilidade de Scarlett se aproximar de Alec como filha, Amália voltou o rosto para ela. Não havia censura em seus olhos de aro dourado, apenas uma atenção séria.
+ㅤㅤㅤ
+ㅤㅤㅤ— Eu não vou julgar você por tentar sobreviver a ele. E não vou confundir uma escolha feita para detê-lo com lealdade aos métodos dele. — sua voz saiu baixa, mas firme. — Só não quero que precise se colocar ao alcance dele sem que tenhamos uma forma de tirar você de lá. Se chegar a esse ponto, combinamos um sinal antes. Nenhuma das duas precisa improvisar sozinha.
+ㅤㅤㅤ
+ㅤㅤㅤO alerta sobre a matrioska também encontrara lugar em seus pensamentos. Amália conferiu a bolsa junto ao corpo, mantendo a boneca embrulhada e fora de vista. Se Alec conhecia aquele objeto melhor do que elas, exibi-lo antes da hora poderia entregar mais do que uma vantagem.
+ㅤㅤㅤ
+ㅤㅤㅤEntão, o urro atravessou a estrada.
+ㅤㅤㅤ
+ㅤㅤㅤAmália estancou. Seus dedos desceram até o cabo da lâmina curta prateada, sem desembainhá-la; o som parecera distante, e ela não sabia se a criatura que o produzira estava se aproximando ou sequer percebera a presença das duas. Procurou distinguir a direção de onde viera, observando as árvores, a neve sobre os galhos e qualquer movimento que rompesse a névoa.
+ㅤㅤㅤ
+ㅤㅤㅤCom passos cuidadosos, afastou-se do centro da estrada em direção ao abrigo das árvores mais próximas, procurando uma posição de onde pudesse observar tanto o caminho quanto os limites da floresta. Fez um gesto discreto para indicar sua intenção a Scarlett, sem presumir que ela a seguiria.
+ㅤㅤㅤ
+ㅤㅤㅤ— Não sabemos o que é. Vamos tentar vê-lo antes que ele nos veja.
+ㅤㅤㅤ
+ㅤㅤㅤAmália manteve a respiração controlada e examinou também o céu cinzento e os galhos à procura de algum corvo nas proximidades. Se encontrasse um, poderia tentar usar sua Corvomancia para observar a estrada adiante; por enquanto, não arriscaria uma conjuração maior nem avançaria às cegas na direção do urro. Com a mão ainda próxima à lâmina, aguardou qualquer novo som ou movimento.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália acolhe a confiança de Scarlett sem julgá-la e propõe que combinem um sinal caso seja necessário se aproximar de Alec. Após o urro, procura abrigo, observa os arredores e busca um corvo para possível reconhecimento, sem atacar ou presumir a origem do som.
+
+𓆩 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖒𝖕 𓆪  
+•━━━━━━━━━━━━━ •❧• ━━━━━━━━━━━━━•
+
+Scarlett sustentou o olhar de Amália por alguns segundos quando ela sugeriu que combinassem um sinal. Gostava da ideia de não precisarem decidir tudo no calor do momento, principalmente porque conhecia o suficiente sobre Alec para saber que ele faria qualquer tentativa de plano desmoronar assim que encontrasse uma maneira de entrar na cabeça das duas. 
+
+— Certo. Vamos fazer uma coisa bem idiota justamente para ninguém perceber. — Levou o indicador até a lateral do nariz e coçou-o de maneira rápida, demonstrando o gesto. — Se eu fizer isso, significa que eu vou ficar com ele, se isso for necessário. Não tenta me tirar de lá, , só continua o que estiver fazendo e confia em mim. Eu vou encontrar meu caminho de volta, mesmo que tenha que fingir por algum tempo que escolhi ficar do lado dele.
+
+O urro interrompeu qualquer possibilidade de aprofundar aquela conversa. Scarlett virou o rosto imediatamente na direção do som, acompanhando Amália para fora do centro da estrada sem discutir a prudência da decisão. A paisagem de Uncanny Valley já era suficientemente desagradável por si só, e a última coisa de que precisavam era chamar a atenção de alguma criatura antes mesmo de encontrarem um único rastro de Alec. 
+
+Mantendo-se próxima às árvores, observou a neblina e a neve entre os troncos, tentando perceber qualquer alteração no movimento ao redor enquanto deixava que Amália procurasse pelos corvos. 
+
+— Concordo. Se tiver alguma coisa vindo na nossa direção, prefiro descobrir o que é antes de me surpreender. Meu pai já é preocupação o suficiente.
+
+Ainda assim, Scarlett não queria depender apenas da visão. Fechou os olhos por alguns instantes e tentou concentrar-se na percepção mais familiar que possuía, permitindo que a Sanguine Resonance se estendesse para além dos próprios sentidos comuns. Ignorou deliberadamente o cheiro da mata, da neve e da terra úmida para procurar aquilo que lhe interessava: sangue; qualquer vestígio recente deixado entre aquelas árvores, sobre a estrada ou vindo das ruínas adiante poderia fornecer uma direção muito mais confiável do que simplesmente seguir a cidade no horizonte.
+
+Scarlett tentou então separar as presenças que percebesse, procurando alguma essência que lhe parecesse familiar o bastante para relacionar a Alec ou Hector. Alec podia esconder poder, apagar seus rastros, mas continuava tendo o mesmo sangue que ela.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤNos galhos mais altos e enegrecidos pela geada, um corvo solitário respondeu ao chamado silencioso de Amália, batendo as asas pesadas contra a nevasca para planar sobre a estrada e contornar os limites enevoados da cidade em ruínas. Através dos olhos da ave, a extensão do perigo revelou-se com clareza implacável; tanto as ruas destruídas de 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞 quanto toda a faixa florestal que a cercava estavam infestadas por dezenas de monstros colossais e deformados, esculpidos inteiramente em gelo sólido, geada e neve compactada. Suas silhuetas grotescas e afiadas camuflavam-se parcialmente entre os bancos de neve e os destroços congelados, patrulhando o perímetro de forma errática e emitindo aquele mesmo urro grave sempre que o vento cortava suas fendas cristalinas.
+
+ㅤㅤAo mesmo tempo, sob o abrigo das árvores onde permaneciam ocultas, Scarlett espalhou-se pelo terreno gélido e imediatamente retornou com uma sensação de que não havia o pulsar quente ou familiar de Alec ou de Hector em lugar algum daquele perímetro imediato, provavelmente se aproximando da cidade teria uma clareza maior; em vez disso, o sentido sanguíneo da Beauchamp captou um coro frio, lento e antinatural vindo de dezenas de pontos espalhados ao redor da cidade. Mesmo sendo compostos de gelo e neve endurecida, algo orgânico ou corrompido circulava dentro daquelas criaturas uma espécie de seiva congelada e densa que pulsava como sangue morto, denunciando a presença exata de cada uma das aberrações que cercavam 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞 e bloqueavam qualquer passagem descuidada pela estrada.
+
+ㅤㅤA dupla poderia arrumar uma forma de se infiltrar na cidade ou bater com o pé na porta enfrentando todas as criaturas no caminho e possivelmente chamando atenção de quem quer que esteja no interior de 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞.
