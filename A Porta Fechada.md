@@ -68,4 +68,28 @@ Obs: Essa cena se passa após os acontecimentos em Ruptura do Abismo.md e se con
 
 ⠀⠀⠀⠀⠀⸻ Bom... eu não deveria estar te dizendo isso, mas algumas fontes me disseram, não que eu seja fofoqueiro, logicamente, que ele está a caminho de Uncanny Valley.
 
-https://i.pinimg.com/originals/19/05/65/190565614df2a458430780a87996e73c.gif
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤPor um instante, Amália não respondeu. A recusa doeu justamente porque ela não batera àquela porta ao acaso; ainda assim, o vínculo que construíra naquela cozinha — entre uma tigela de caldo e verdades difíceis — não se desfazia por causa da recusa. Ela não confundiria um limite com indiferença, nem transformaria a confiança em cobrança.
+ㅤㅤㅤ
+ㅤㅤㅤA mão nua deixou o terço. Amália recolheu o diário, fechou a capa e calçou de novo a luva, ajustando cada dedo até recuperar a firmeza. O tremor não desapareceu; apenas deixou de decidir por ela.
+ㅤㅤㅤ
+ㅤㅤㅤ— Entendi, padre. Alec está a caminho de Uncanny Valley, e Jaciara e Nicholas são o primeiro passo. Vou procurá-los. Não vou pedir que venha comigo. — a voz saiu baixa, sem acusação. — Mas isso me dá um rumo e dois nomes, não um plano para tirar Hector de lá. Seu contato sabe o que Alec pretende fazer em Uncanny Valley?
+ㅤㅤㅤ
+ㅤㅤㅤAmália manteve o diário junto ao peito, sem se voltar para a saída. Não pediu consolo nem promessa; a pergunta era tudo de que precisava naquele instante. A confiança não apagava o que ainda faltava saber, mas a urgência tampouco precisava fazê-la fingir que não confiava nele. Ela sustentou o olhar e deixou espaço para a resposta.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+⠀⠀⠀⠀⠀A firmeza tranquila com que Amália aceitou o limite imposto por Michael, sem rancor ou cobrança, fez o semblante do sacerdote suavizar-se apenas o suficiente para dar lugar a uma gravidade mais profunda e vigilante. Ali, no limiar iluminado pela luz morna do quarto enquanto o corredor permanecia mergulhado na penumbra fria de Haunted Peak, o Padre Michael Crane ajustou o lençol sobre o ombro com um gesto contido, como quem organiza os próprios pensamentos antes de entregar uma peça decisiva do quebra-cabeça.
+
+⠀⠀⠀⠀⠀Com a voz grave, pausada e carregada de um presságio sombrio, Michael respondeu à pergunta de Amália sem rodeios, deixando claro que aquilo que chegara até ele não era uma certeza fechada, mas um alerta perigoso.
+
+⠀⠀⠀⠀⠀⸻ O meu contato não sabe o que exatamente ele pretende fazer por lá, Amália... mas me disse que Alec também foi atrás do cadáver de Opala Stone em Uncanny Valley. — O padre fez uma pausa breve, o olhar fixo no diário que ela segurava contra o peito, antes de prosseguir com o cenho ligeiramente contraído. — E eu temo que isso tenha alguma relação com a podridão. Quando o nome de Opala Stone surge em um lugar como Uncanny Valley, acompanhado dos passos de Alec Crane, não há margem para inocência: o que quer que ele esteja tramando envolve forças que não deveriam ser mexidas.
+
+⠀⠀⠀⠀⠀Sem perder tempo, Michael recuou alguns passos para dentro do quarto, deixando a porta entreaberta enquanto ia até onde mantinha guardado um objeto antigo e silencioso. Pouco depois, ele voltou ao limiar trazendo nas mãos uma boneca russa uma matrioska de madeira escurecida pelo tempo, cujo aspecto aparentemente singelo contrastava com o peso de uma história antiga e perigosa e a estendeu até a mão de Amália, depositando-a ali com cuidado.
+
+⠀⠀⠀⠀⠀⸻ Essa boneca foi quem aprisionou uma Mater no passado — explicou o sacerdote, observando o objeto repousar entre os dois antes de erguer novamente os olhos para ela. — Uma Mater que o próprio Alec havia prendido. Eu a peguei e a soltei há muito tempo atrás, porque nunca achei justo manter algo assim aprisionado daquela forma. Mas, se tudo sair do controle e você não tiver outra saída... essa boneca pode prender ele.
+
+⠀⠀⠀⠀⠀Michael sustentou o olhar de Amália por mais um instante, unindo a sobriedade de quem conhece os riscos daquele caminho a um desejo genuíno de que ela não tombasse nele. Por fim, deu um aceno sereno e firme com a cabeça.
+
+⠀⠀⠀⠀⠀⸻ Boa sorte, Amália. Tome cuidado com o que você vai enfrentar lá fora... e boa sorte para trazer o que você precisa sem pagar um preço alto demais por isso. Chame minha irmã, Scarlett pra ir contigo também, acredito que ela irá querer ir.
