@@ -107,3 +107,51 @@ Scarlett tentou então separar as presenças que percebesse, procurando alguma e
 ㅤㅤAo mesmo tempo, sob o abrigo das árvores onde permaneciam ocultas, Scarlett espalhou-se pelo terreno gélido e imediatamente retornou com uma sensação de que não havia o pulsar quente ou familiar de Alec ou de Hector em lugar algum daquele perímetro imediato, provavelmente se aproximando da cidade teria uma clareza maior; em vez disso, o sentido sanguíneo da Beauchamp captou um coro frio, lento e antinatural vindo de dezenas de pontos espalhados ao redor da cidade. Mesmo sendo compostos de gelo e neve endurecida, algo orgânico ou corrompido circulava dentro daquelas criaturas uma espécie de seiva congelada e densa que pulsava como sangue morto, denunciando a presença exata de cada uma das aberrações que cercavam 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞 e bloqueavam qualquer passagem descuidada pela estrada.
 
 ㅤㅤA dupla poderia arrumar uma forma de se infiltrar na cidade ou bater com o pé na porta enfrentando todas as criaturas no caminho e possivelmente chamando atenção de quem quer que esteja no interior de 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤO gesto de Scarlett era simples o bastante para passar despercebido; a promessa que ele carregava, não. Amália guardou na memória o movimento do indicador junto ao nariz e o pedido que o acompanhava. Não gostava da ideia de deixá-la ao alcance de Alec, mas Scarlett conhecia o risco e havia feito sua escolha.
+ㅤㅤㅤ
+ㅤㅤㅤ— Eu entendi. Se você fizer o sinal, continuo o que estiver fazendo e confio que encontrará o caminho de volta. — a voz saiu baixa, protegida pelo vento. — Mas estarei esperando por você, Scarlett.
+ㅤㅤㅤ
+ㅤㅤㅤA visão através dos olhos do corvo arrancou-lhe qualquer ilusão de que a estrada ofereceria uma entrada simples. As criaturas de gelo espalhavam-se entre a floresta e as ruínas, confundindo suas formas com a neve. Amália acompanhou o deslocamento irregular das silhuetas e procurou, entre uma patrulha e outra, alguma abertura que pudesse alcançar sem atravessar o centro exposto do caminho.
+ㅤㅤㅤ
+ㅤㅤㅤEla manteve a ligação com a ave por mais alguns instantes, tentando orientá-la a observar a borda mais próxima da cidade e os intervalos entre os monstros. Não ordenou um mergulho sobre eles nem procurou provocá-los; precisava de uma rota, não de uma distração que anunciasse sua presença.
+ㅤㅤㅤ
+ㅤㅤㅤ— Há dezenas deles. Nas ruas e na floresta. São grandes, feitos de gelo e neve, e não seguem uma patrulha regular. — Amália baixou um pouco mais a voz. — Quero procurar uma passagem pela lateral, onde os troncos e os destroços possam nos dar cobertura. Não sei quanto tempo uma abertura vai durar.
+ㅤㅤㅤ
+ㅤㅤㅤCom cuidado, ela ajeitou o Shroud of the Plumed Shadow junto ao corpo e procurou permanecer entre as sombras dos troncos, confiando à relíquia uma tentativa de ocultar sua própria presença. A mão enluvada continuou próxima da lâmina, mas não a sacou. Contra tantas criaturas, o primeiro golpe poderia ser também o aviso que alcançaria toda a cidade.
+ㅤㅤㅤ
+ㅤㅤㅤAmália indicou discretamente a direção da borda florestal e aguardou junto ao abrigo, concentrada no que pudesse distinguir através da ave antes de avançar. A ausência de notícias de Hector naquele trecho não significava que ele não estivesse na cidade; significava apenas que ainda precisavam chegar mais perto.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália aceita o sinal combinado com Scarlett, informa a presença das criaturas de gelo e mantém a ligação com o corvo para procurar uma rota de infiltração. Enquanto isso, tenta ocultar-se junto às árvores e evita iniciar um confronto.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder: Corvomancy: The Ashy Layer — manutenção da ligação com o corvo já estabelecida pela narração; tentativa de examinar a borda da cidade e os intervalos entre as criaturas, sem resultado imposto. 
+⤿ Perícia: Análise Tática — avaliação das patrulhas irregulares e tentativa de identificar uma rota com cobertura pela lateral.
+⤿ Relíquia: Shroud of the Plumed Shadow — tentativa de ocultar a presença de Amália junto às sombras das árvores.
+
+𓆩 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖒𝖕 𓆪  
+•━━━━━━━━━━━━━ •❧• ━━━━━━━━━━━━━•
+
+Scarlett permaneceu imóvel por alguns segundos depois de sentir o primeiro corpo frio sob a neve. A ausência de qualquer pulsação reconhecível de Alec ou Hector naquele trecho não a surpreendeu, mas o que prendeu sua atenção foram as dezenas de assinaturas lentas e antinaturais espalhadas ao redor da cidade.  Quando Amália terminou de explicar o que o corvo havia visto, Scarlett desviou os olhos para a lateral da estrada, acompanhando a direção indicada por ela entre os troncos e os destroços parcialmente cobertos pela neve.
+
+— Então fazemos assim. Você continua sendo os olhos e eu fico com o que não conseguimos ver. — Murmurou, baixando ainda mais a voz. — Essas coisas têm alguma coisa circulando dentro delas. Não é sangue de verdade, mas pulsa o bastante para eu sentir onde estão. Se alguma ficar escondida na neve ou atrás das ruínas, eu provavelmente consigo perceber antes que a gente dê de cara com ela.
+
+Scarlett voltou a concentrar a Sanguine Resonance naquele conjunto de pulsações frias, tentando diferenciar distâncias, movimentos e aproximações. A estratégia era simples: o corvo mostraria os espaços vazios por cima; Scarlett tentaria confirmar por baixo da própria pele se alguma criatura ainda estava escondida onde os olhos não alcançavam.
+
+Começou então a seguir pela lateral da floresta, mantendo-se entre os troncos e evitando o centro exposto da estrada. Não avançava de forma contínua; parava sempre que alguma das assinaturas parecia se aproximar, aguardando o movimento se afastar antes de prosseguir. Quando Amália indicava um novo intervalo entre as patrulhas, Scarlett tentava cruzá-lo com aquilo que sentia através do sangue, procurando garantir que a abertura visual também estivesse livre das pulsações ocultas entre a neve e os destroços.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+ㅤㅤA combinação precisa entre os olhos do corvo nos céus e as habilidades de Scarlett sob a neve provou-se impecável. Guiadas pelas aberturas mapeadas por Amália e pelos alertas silenciosos da Beauchamp sempre que uma daquelas pulsações frias se aproximava demais, as duas deslizaram pela margem sombria da floresta sem disparar um único alarme entre as patrulhas erráticas. Contornando troncos caídos, rochas cobertas de geada e bancos altos de neve que ocultavam seus movimentos, conseguiram encontrar uma passagem estreita e surpreendentemente desprotegida ao longo de uma antiga vala de drenagem parcialmente soterrada.
+
+ㅤㅤEm poucos minutos de avanço cauteloso, o bosque seco ficou para trás. Amália e Scarlett emergiram bem próximas aos limites externos de 𝖀𝖓𝖈𝖆𝖓𝖓𝖞 𝖁𝖆𝖑𝖑𝖊𝖞. A visão abriu-se para o coração da cidade arruinada. Erguendo-se soberano ao fundo das construções enegrecidas, dominava a paisagem um imponente castelo, cujas torres altas e muralhas góticas estavam cobertas por formações afiadas e detalhes esculpidos em gelo maciço. Para Amália, aquela silhueta não guardava mistério algum ela já estivera ali antes e reconheceu de imediato a arquitetura fria daquele lugar, sabendo exatamente o que aquela fortaleza representava.
+
+ㅤㅤAo mesmo tempo, Scarlett voltou a estender sua percepção além dos muros da praça e captou pulsações bem diferentes daquelas que pertenciam às aberrações congeladas. Lá dentro do castelo, protegidas pelas paredes de pedra e geada, haviam pessoas vivas  e entre elas destacava-se uma assinatura sanguínea inconfundível, densa e familiar que a Beauchamp reconheceu sem margem para dúvida: Alec Crane estava lá dentro.
+
+ㅤㅤO verdadeiro obstáculo, contudo, estendia-se exatamente entre onde estavam e os portões da fortaleza. Ainda havia um longo caminho a percorrer até o castelo, e a ampla praça principal que cortava o trajeto encontrava-se completamente tomada por uma horda daqueles mesmos monstros de gelo e neve vistos do lado de fora, vagando entre estátuas partidas e escombros cobertos de geada. Restava agora a Amália e Scarlett decidirem o próximo passo diante daquele bloqueio: arriscar uma distração para chamar a atenção das criaturas e abrir passagem à força, ou tentar cruzar a praça infestada inteiramente às escondidas.
+
+ㅤㅤ𝐄𝐦 𝐜𝐚𝐬𝐨 𝐝𝐞 𝐅𝐮𝐫𝐭𝐢𝐯𝐢𝐝𝐚𝐝𝐞, 𝐫𝐨𝐝𝐚𝐫 𝐭𝐞𝐬𝐭𝐞 𝐝𝐞 𝐀𝐠𝐢𝐥𝐢𝐝𝐚𝐝𝐞 [𝔬𝔲 𝔲𝔱𝔦𝔩𝔦𝔷𝔞𝔯 𝔥𝔞𝔟𝔦𝔩𝔦𝔡𝔞𝔡𝔢𝔰 𝔮𝔲𝔢 𝔬𝔣𝔲𝔰𝔮𝔲𝔢𝔪 𝔫𝔬 𝔞𝔪𝔟𝔦𝔢𝔫𝔱𝔢].
