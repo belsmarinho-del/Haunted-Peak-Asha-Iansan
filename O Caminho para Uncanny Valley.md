@@ -154,4 +154,54 @@ Começou então a seguir pela lateral da floresta, mantendo-se entre os troncos 
 
 ㅤㅤO verdadeiro obstáculo, contudo, estendia-se exatamente entre onde estavam e os portões da fortaleza. Ainda havia um longo caminho a percorrer até o castelo, e a ampla praça principal que cortava o trajeto encontrava-se completamente tomada por uma horda daqueles mesmos monstros de gelo e neve vistos do lado de fora, vagando entre estátuas partidas e escombros cobertos de geada. Restava agora a Amália e Scarlett decidirem o próximo passo diante daquele bloqueio: arriscar uma distração para chamar a atenção das criaturas e abrir passagem à força, ou tentar cruzar a praça infestada inteiramente às escondidas.
 
-ㅤㅤ𝐄𝐦 𝐜𝐚𝐬𝐨 𝐝𝐞 𝐅𝐮𝐫𝐭𝐢𝐯𝐢𝐝𝐚𝐝𝐞, 𝐫𝐨𝐝𝐚𝐫 𝐭𝐞𝐬𝐭𝐞 𝐝𝐞 𝐀𝐠𝐢𝐥𝐢𝐝𝐚𝐝𝐞 [𝔬𝔲 𝔲𝔱𝔦𝔩𝔦𝔷𝔞𝔯 𝔥𝔞𝔟𝔦𝔩𝔦𝔡𝔞𝔡𝔢𝔰 𝔮𝔲𝔢 𝔬𝔣𝔲𝔰𝔮𝔲𝔢𝔪 𝔫𝔬 𝔞𝔪𝔟𝔦𝔢𝔫𝔱𝔢].
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤㅤ
+ㅤㅤㅤA vala de drenagem ficara para trás, mas Amália ainda sentia o frio da neve entranhado no tecido de suas roupas. Diante dela, além das construções arruinadas, o castelo erguia suas torres sobre a cidade. Reconheceu as arcadas e o gelo que revestia a pedra antes mesmo de permitir que a lembrança viesse inteira: a fuga até aqueles portões, as pernas feridas pela podridão e o sangue de Nicholas abrindo a passagem.
+ㅤㅤㅤ
+ㅤㅤㅤA fortaleza já lhes oferecera abrigo uma vez. Isso não fazia dela um lugar seguro agora.
+ㅤㅤㅤ
+ㅤㅤㅤAmália conservou a ligação com o corvo, procurando observar a praça do alto. Entre as estátuas partidas e os escombros, as criaturas vagavam próximas demais umas das outras para que ela confiasse em uma travessia apressada. Procurou acompanhar seus deslocamentos e identificar uma sequência de coberturas pela borda da praça — não uma passagem garantida, apenas um caminho possível para examinar em conjunto com Scarlett.
+ㅤㅤㅤ
+ㅤㅤㅤ— É o Castelo de Gelo e Giz. Eu estive lá antes. — sua voz permaneceu baixa. — A entrada se abriu quando o sangue de Nicholas tocou os degraus. Não sei se responderá a nós da mesma forma. E, da última vez, havia magia cabalística lá dentro que interferia nas minhas sombras e na minha tecelagem.
+ㅤㅤㅤ
+ㅤㅤㅤEla voltou o olhar para as ruínas mais próximas da praça e ajustou o Shroud of the Plumed Shadow sobre os ombros, procurando fundir a própria silhueta à sombra da cobertura. Não podia presumir que o manto também esconderia Scarlett, nem que funcionaria da mesma maneira dentro da fortaleza.
+ㅤㅤㅤ
+ㅤㅤㅤ— Podemos tentar contornar a praça pelas construções, passando de um abrigo ao outro. Eu observo por cima; se você perceber alguma dessas coisas escondida adiante, me avise. Se não houver abertura suficiente, paramos e procuramos outra.
+ㅤㅤㅤ
+ㅤㅤㅤMantendo-se junto à margem das ruínas, Amália tentou alcançar a próxima cobertura sem atravessar o espaço aberto da praça. Não soltou a ligação com o corvo nem chamou a atenção das criaturas de propósito. A cada trecho, pretendia verificar novamente as patrulhas antes de se comprometer com o seguinte.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália reconhece o castelo, compartilha com Scarlett o que lembra sobre a entrada e a interferência mágica, e propõe contornar a praça pelas ruínas. Mantém a Corvomancia e usa o manto para tentar ocultar a própria presença, sem presumir sucesso na travessia.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder: Corvomancy: The Ashy Layer — manutenção da ligação já estabelecida com o corvo; tentativa de observar as patrulhas e as coberturas da praça.
+⤿ Relíquia: Shroud of the Plumed Shadow — tentativa de ofuscar a presença de Amália junto às sombras das ruínas.
+⤿ Perícia: Análise Tática — avaliação da praça e tentativa de traçar um percurso lateral entre coberturas.
+
+𓆩 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖚𝖒𝖕 𓆪  
+•━━━━━━━━━━━━━ •❧• ━━━━━━━━━━━━━•
+
+Scarlett respirou fundo ao reconhecer a assinatura de Alec sobre todas as outras. Estava finalmente perto e não havia dúvida nenhuma. A sensação lhe provocou um aperto desagradável no estômago. Seus olhos se fixaram na fortaleza antes que ela se aproximasse o suficiente de Amália para falar sem elevar a voz. 
+
+— Ele está lá dentro. — Sussurrou, mantendo os olhos sobre as torres cobertas de gelo. — Alec; consigo senti-lo, infelizmente.
+
+A informação de que aquele era o Castelo de Gelo e Giz fez Scarlett observar a construção com ainda mais cuidado, principalmente quando Amália mencionou a interferência sobre sua magia e a maneira peculiar pela qual Nicholas conseguira abrir a entrada anteriormente. 
+
+— Vamos continuar escondidas. Quanto mais perto conseguirmos chegar sem ninguém perceber, melhor; mas se alguma dessas coisas resolver estragar nosso tour, vamos partir logo para a briga. 
+
+Voltou então a concentrar a Sanguine Resonance nas pulsações anormais espalhadas pela praça, mantendo a assinatura de Alec como uma presença distante ao fundo enquanto utilizava aquelas espécies de seivas congeladas para acompanhar os movimentos das criaturas mais próximas. Conforme Amália buscava os intervalos por meio dos olhos do corvo, Scarlett tentou complementar o reconhecimento da mesma maneira que haviam feito na floresta: avançava apenas quando as pulsações à frente pareciam afastar-se, parando junto aos escombros sempre que alguma presença se aproximava demais e indicando à companheira, por pequenos gestos ou sussurros, qualquer ameaça que percebesse fora do campo de visão dela.
+
+Seguiu pela margem das ruínas, reduzindo ao máximo a exposição entre uma cobertura e outra, procurando aproximar-se progressivamente da entrada principal do castelo sem cruzar diretamente o centro da praça. 
+
+Ainda assim, quanto mais se aproximava daquela fortaleza, mais difícil se tornava ignorar uma sensação incômoda. Sentia que aquela furtividade duraria pouco e, pior, que Alec também a sentiria quando ameaçasse chegar perto. Era uma sensação ruim, de mau presságio, de agouro. Como se algo ruim estivesse por vir.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+ㅤㅤSeguindo com rigor a margem sombria da praça, passando de uma ruína enegrecida a outra, a dupla conseguiu traçar um caminho surpreendentemente eficiente em direção à fortaleza. A cada intervalo apontado pelo corvo nos céus e confirmado pela Scarlett sob os escombros, elas avançavam mais alguns metros, mantendo a exposição reduzida ao mínimo entre as estátuas partidas e os montes altos de neve.
+
+ㅤㅤO momento mais tenso ocorreu próximo à metade do trajeto, quando uma das aberrações congeladas desviou subitamente de sua rota errática e contornou o paredão de pedra onde Amália estava abaixada. Por um instante sufocante, a criatura estancou bem diante de seu abrigo, inclinando a massa cristalina e farejando o ar gélido a poucos centímetros do rosto da jovem, o vapor frio que escapava das fendas do monstro quase roçou as penas de seu manto. Se não fosse pelo seu poder dissolvendo sua presença nas sombras do muro, ela teria sido encontrada ali mesmo. Após alguns segundos intermináveis de silêncio absoluto, a criatura soltou um estalo grave de gelo e voltou a caminhar para o centro da praça, afastando-se na nevasca.
+
+ㅤㅤSem cometer nenhum outro deslize, Amália e Scarlett venceram o restante da praça principal e alcançaram a base dos degraus do 𝕮𝖆𝖘𝖙𝖊𝖑𝖔 𝖉𝖊 𝕲𝖊𝖑𝖔 𝖊 𝕲𝖎𝖟 sem chamar a atenção de uma única criatura sequer.
+
+ㅤㅤAo erguerem os olhos para a entrada monumental da fortaleza, porém, uma surpresa desconcertante aguardava por ambas, ao contrário do que a memória de Amália anunciava onde fora necessário sangue para romper a passagem, os pesados portões do castelo encontravam-se estranhamente abertos. Do interior escuro daquela construção imponente, não escapava nenhum som de batalha, nenhuma voz ou passo, apenas o silêncio espesso e um vento cortante que soprava para fora como um convite mudo. Conseguiriam observarr uma gigantesca escadaria dando diretamente para o seu interior, convidando as duas para o castelo.
