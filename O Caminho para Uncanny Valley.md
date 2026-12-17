@@ -205,3 +205,86 @@ Ainda assim, quanto mais se aproximava daquela fortaleza, mais difícil se torna
 ㅤㅤSem cometer nenhum outro deslize, Amália e Scarlett venceram o restante da praça principal e alcançaram a base dos degraus do 𝕮𝖆𝖘𝖙𝖊𝖑𝖔 𝖉𝖊 𝕲𝖊𝖑𝖔 𝖊 𝕲𝖎𝖟 sem chamar a atenção de uma única criatura sequer.
 
 ㅤㅤAo erguerem os olhos para a entrada monumental da fortaleza, porém, uma surpresa desconcertante aguardava por ambas, ao contrário do que a memória de Amália anunciava onde fora necessário sangue para romper a passagem, os pesados portões do castelo encontravam-se estranhamente abertos. Do interior escuro daquela construção imponente, não escapava nenhum som de batalha, nenhuma voz ou passo, apenas o silêncio espesso e um vento cortante que soprava para fora como um convite mudo. Conseguiriam observarr uma gigantesca escadaria dando diretamente para o seu interior, convidando as duas para o castelo.
+
+─── ❖ ── ✦ ── 𝔄𝔪𝔞́𝔩𝔦𝔞 ℭ𝔩𝔞𝔴𝔱𝔥𝔬𝔯𝔫𝔢 ── ✦ ── ❖ ───
+ㅤㅤ
+ㅤㅤㅤAmália só permitiu que o ar escapasse de seus pulmões quando a criatura de gelo se afastou. Ainda sentia a proximidade daquele rosto cristalino e o frio que atravessara as penas de seu manto. Uma única falha bastaria para transformar a praça inteira em um campo de batalha; não pretendia confiar outra vez na sorte.
+ㅤㅤ
+ㅤㅤㅤAgora, aos pés dos degraus, os portões abertos prendiam seu olhar. A lembrança do sangue de Nicholas sobre a neve contrastava com aquela passagem escancarada. Amália não sabia quem a abrira, nem há quanto tempo. Também não sabia se Alec esperava visitas — apenas que, segundo Scarlett, ele estava lá dentro.
+ㅤㅤ
+ㅤㅤㅤEla desfez a ligação com o corvo, deixando que a visão da praça cedesse lugar aos próprios olhos. O retorno dos sentidos veio acompanhado de cansaço, e Amália piscou algumas vezes, consciente de que, por um breve intervalo, não poderia confiar inteiramente na própria percepção.
+ㅤㅤ
+ㅤㅤㅤ— Da última vez, aqueles portões não estavam assim. — o sussurro mal ultrapassou o abrigo das penas. — Pode significar que alguém entrou antes de nós. Não significa que a entrada esteja desprotegida.
+ㅤㅤ
+ㅤㅤㅤSem abandonar a cobertura do Shroud of the Plumed Shadow, Amália se aproximou com cautela dos primeiros degraus. Procurou examinar o gelo, a pedra e as bordas da passagem em busca de marcas recentes, inscrições ou fios que pudessem denunciar um mecanismo. Não tocou no portão nem ultrapassou o limiar; com os sentidos ainda exaustos, qualquer conclusão exigiria mais cuidado do que um simples olhar.
+ㅤㅤ
+ㅤㅤㅤSua mão repousou sobre o cabo da lâmina prateada. O silêncio do castelo a inquietava mais do que desejava admitir, mas avançar de armas em punho também poderia anunciar exatamente quem eram.
+ㅤㅤ
+ㅤㅤㅤ— Scarlett, você consegue sentir alguma pulsação próxima da entrada ou da escadaria? Se não houver nada ao alcance, podemos entrar devagar. Se houver, decidimos antes de atravessar.
+ㅤㅤ
+ㅤㅤㅤAmália manteve-se junto à sombra da entrada, atenta ao que conseguisse distinguir e aguardando a resposta antes de prosseguir.
+ㅤㅤㅤ
+─── ❖ ── ✦ ──
+ㅤㅤㅤ
+Resumo: Amália encerra a ligação com o corvo e reconhece o cansaço temporário de seus sentidos. Desconfiada dos portões abertos, tenta examinar a entrada sem atravessá-la e pede a Scarlett que procure pulsações próximas antes de decidirem como prosseguir.
+ㅤㅤㅤ
+Recursos Utilizados:
+⤿ Poder: Corvomancy: The Ashy Layer — encerramento da ligação já mantida com o corvo; nenhuma nova ativação.
+⤿ Consequência: exaustão dos sentidos — desvantagem em testes de Percepção por 1 turno após dispersar a ligação.
+⤿ Relíquia: Shroud of the Plumed Shadow — manutenção da tentativa de ofuscar a presença de Amália junto às sombras da entrada.
+⤿ Perícia: Análise Tática — observação cautelosa da passagem em busca de marcas, inscrições ou mecanismos.
+⤿ Item: Lâmina curta prateada — mantida ao alcance, sem ser desembainhada.
+
+𓆩 𝕾𝖈𝖆𝖗𝖑𝖊𝖙𝖙 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖚𝖒𝖕 𓆪  
+
+•━━━━━━━━━━━━━ •❧• ━━━━━━━━━━━━━•
+
+
+
+A facilidade daquela entrada a incomodava mais do que qualquer obstáculo teria incomodado. Depois de atravessarem uma cidade infestada de criaturas sem serem percebidas, encontrar justamente o castelo aberto e silencioso demais parecia até ser provocação.
+
+
+
+Antes de atravessar o limiar, Scarlett voltou a se concentrar, tentando perceber se havia alguma pulsação próxima demais da entrada, escondida atrás das paredes, da escadaria ou entre os corredores que não conseguiam enxergar dali. Procurou distinguir qualquer presença viva que pudesse estar aguardando imediatamente do outro lado e, acima de tudo, manteve a assinatura de Alec como referência, tentando perceber se ela se tornava mais forte conforme se aproximava da fortaleza.
+
+
+
+Ainda assim, não permaneceu parada por muito tempo. Havia uma impaciência crescente por baixo da cautela, alimentada não apenas pelo fato de finalmente saber que Alec estava ali, mas pela sensação insistente de que toda aquela preparação silenciosa talvez já fosse inútil. Scarlett não conseguia afastar a impressão de que os portões estavam abertos justamente porque alguém queria que elas entrassem. Virou o rosto para Amália.
+
+
+
+— Olha, parece que estão esperando pela gente, então vamos acabar logo com isso. 
+
+
+
+A mão direita permaneceu próxima ao corpo, pronta para recorrer à 𝕮𝖗𝖎𝖒𝖘𝖔𝖓 𝕳𝖆𝖓𝖉 caso alguma coisa surgisse no instante em que atravessassem. Scarlett subiu os degraus ao lado de Amália, entrando finalmente no Castelo de Gelo e Giz.
+
+
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+
+
+ㅤㅤEnquanto Amália permanecia mais atrás nos primeiros degraus, recompondo o fôlego diante do cansaço que ainda pesava em seus sentidos após encerrar a ligação com o corvo, Scarlett venceu o restante da escadaria e cruzou o limiar escancarado do 𝕮𝖆𝖘𝖙𝖊𝖑𝖔 𝖉𝖊 𝕲𝖊𝖑𝖔 𝖊 𝕲𝖎𝖟. A Beauchamp confirmava a impressão incômoda de que a assinatura de Alec pulsava ainda mais forte e profunda no interior da fortaleza, mas não havia ninguém escondido atrás das pilastras da entrada para uma emboscada imediata em vez disso, o pátio central guardava um espetáculo perturbador. O que fazia entender que as portas abertas não eram para a dupla.
+
+
+
+ㅤㅤO salão e as muralhas internas daquela fortaleza eram um mausoléu macabro, através dos múltiplos reflexos cristalinos da neve e do gelo translúcido que revestia as paredes, revelavam-se os corpos vítreos e petrificados dos antigos moradores daquele reino, que, em eras esquecidas, ostentava glória e prosperidade antes de ser condenado ao congelamento eterno.
+
+
+
+ㅤㅤE no centro do pátio amplo e silencioso, dezenas e dezenas de outras figuras permaneciam de pé, completamente imóveis, encarando o nada com olhos opacos e sem vida. Não pareciam inteiramente humanas eram como manequins grotescos moldados em horror visceral, com partes inteiras da pele rachadas e endurecidas em camadas brancas e quebradiças de giz, descamando sobre trechos de carne exposta e necrosada. O gelo invadia feridas abertas e costuras ressecadas, misturando-se à podridão úmida e escura que escorria devagar sob as crostas pálidas, transformando cada uma daquelas pessoas em uma espécie de cadáver preservado e corrompido, parado em silêncio absoluto como peças de um museu de cera morto-vivo. O silêncio era quebrado quando Scarlett ouvia passos vindo de uma escada próxima a ela, que dava para andares superiores do Castelo, ela havia a chance de se esconder ou enfrentar o quer que esteja se aproximando.
+
+
+
+ㅤㅤLá fora, nos degraus da entrada, se Amália olhasse para trás em direção às ruínas da praça, veria que o movimento já não se limitava mais apenas às criaturas; das portas caídas e janelas quebradas das casas destruídas, mais silhuetas igualmente pálidas e apodrecidas saíam em fila lenta e arrastada, caminhando sem hesitação entre os monstros de gelo e seguindo todas na mesma direção subindo devagar em direção ao interior aberto do castelo.
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+ㅤㅤEnquanto Amália permanecia mais atrás nos primeiros degraus, recompondo o fôlego diante do cansaço que ainda pesava em seus sentidos após encerrar a ligação com o corvo, Scarlett venceu o restante da escadaria e cruzou o limiar escancarado do 𝕮𝖆𝖘𝖙𝖊𝖑𝖔 𝖉𝖊 𝕲𝖊𝖑𝖔 𝖊 𝕲𝖎𝖟. A Beauchamp confirmava a impressão incômoda de que a assinatura de Alec pulsava ainda mais forte e profunda no interior da fortaleza, mas não havia ninguém escondido atrás das pilastras da entrada para uma emboscada imediata em vez disso, o pátio central guardava um espetáculo perturbador. O que fazia entender que as portas abertas não eram para a dupla.
+
+ㅤㅤO salão e as muralhas internas daquela fortaleza eram um mausoléu macabro, através dos múltiplos reflexos cristalinos da neve e do gelo translúcido que revestia as paredes, revelavam-se os corpos vítreos e petrificados dos antigos moradores daquele reino, que, em eras esquecidas, ostentava glória e prosperidade antes de ser condenado ao congelamento eterno.
+
+ㅤㅤE no centro do pátio amplo e silencioso, dezenas e dezenas de outras figuras permaneciam de pé, completamente imóveis, encarando o nada com olhos opacos e sem vida. Não pareciam inteiramente humanas eram como manequins grotescos moldados em horror visceral, com partes inteiras da pele rachadas e endurecidas em camadas brancas e quebradiças de giz, descamando sobre trechos de carne exposta e necrosada. O gelo invadia feridas abertas e costuras ressecadas, misturando-se à podridão úmida e escura que escorria devagar sob as crostas pálidas, transformando cada uma daquelas pessoas em uma espécie de cadáver preservado e corrompido, parado em silêncio absoluto como peças de um museu de cera morto-vivo. O silêncio era quebrado quando Scarlett ouvia passos vindo de uma escada próxima a ela, que dava para andares superiores do Castelo, ela havia a chance de se esconder ou enfrentar o quer que esteja se aproximando.
+
+ㅤㅤLá fora, nos degraus da entrada, se Amália olhasse para trás em direção às ruínas da praça, veria que o movimento já não se limitava mais apenas às criaturas; das portas caídas e janelas quebradas das casas destruídas, mais silhuetas igualmente pálidas e apodrecidas saíam em fila lenta e arrastada, caminhando sem hesitação entre os monstros de gelo e seguindo todas na mesma direção subindo devagar em direção ao interior aberto do castelo.
