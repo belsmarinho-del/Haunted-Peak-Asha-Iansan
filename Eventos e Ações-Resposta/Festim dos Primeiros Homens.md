@@ -187,3 +187,9 @@ Recursos Utilizados:
 ![GIF enviado por Gabriel](https://64.media.tumblr.com/4e67a49d800225ee23ccafcc684285a3/7e4b1a118a4276d3-c0/s540x810/6d90dba3f91e776ef4875ac3778b8752c98da1ed.gif)
 
 Fonte: link enviado por Gabriel — https://64.media.tumblr.com/4e67a49d800225ee23ccafcc684285a3/7e4b1a118a4276d3-c0/s540x810/6d90dba3f91e776ef4875ac3778b8752c98da1ed.gifv
+
+### GIF — Lovie Simone (chegada a Nightvale)
+
+![Lovie Simone como Selah, close de perfil com o rosto parcialmente sombreado e folhagem desfocada ao fundo, erguendo o olhar grave e alerta em silêncio](https://64.media.tumblr.com/5caffded460f2647e132651d92cd5268/57ca0bca961e5089-66/s540x810/e53824de8bb81d69927e5045aa0303628603d99a.gif)
+
+Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
