@@ -89,3 +89,9 @@ Recursos Utilizados:
 ⤿ Perícia: Análise Tática — organização das informações sobre Gretel, a barreira, o Labirinto e Nightvale, e identificação do alvo prioritário como ponto ainda indefinido da missão.
 ⤿ Perícia: Liderança — posicionamento firme diante do grupo ao recusar a desistência e formular a pergunta central.
 ⤿ Item: Lâmina curta prateada — mantida embainhada junto ao corpo.
+
+### GIF — Lovie Simone
+
+![Lovie Simone como Selah, ao ar livre diante de cadeira ornamental de jardim, falando firme com alguém fora de quadro](https://64.media.tumblr.com/a2319b56591353661d17fd4f54c269dd/57ca0bca961e5089-a2/s540x810/4a11d6cc8df21960adfef2bed85d2fc1221dc494.gif)
+
+Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
