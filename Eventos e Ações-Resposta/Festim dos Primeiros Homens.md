@@ -28,7 +28,12 @@ Mesmo sem certeza, ela decidiu se mover: já tinha visto o véu de vidro ceder e
 
 **Resumo:** Amália acorda na galeria de estudo sob os efeitos do pesadelo, vê a figura alada e a fenda esverdeada, tenta ler a intenção das vozes sem obter certeza e, mesmo assim, atende ao chamado: lâmina prateada embainhada e Shroud desperto sobre os ombros, descendo ao pátio central sem olhar para trás.
 
-**Recursos utilizados:** *speak no evil* (leitura da intenção das vozes, sem confirmação); *shroud of the plumed shadow* (desperto sobre os ombros, sem expansão). *Corvomancy: the ashy layer* não foi acionada.
+Recursos Utilizados:
+⤿ Poder passivo: speak no evil — leitura da intenção das vozes vindas da fenda, sem confirmação de que sejam confiáveis; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — desperto sobre os ombros, pronto para se expandir; nenhuma tentativa de ocultação.
+⤿ Perícia: Análise Tática — avaliação do chamado e decisão de atender a ele sem se aproximar da fenda.
+⤿ Item: Lâmina curta prateada — levada junto ao corpo, mantida embainhada.
+⤿ Poder: Corvomancy: The Ashy Layer — não acionada.
 
 ## GIF — Lovie Simone
 
