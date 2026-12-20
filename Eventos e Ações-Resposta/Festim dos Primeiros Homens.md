@@ -40,3 +40,52 @@ Recursos Utilizados:
 ![Lovie Simone como Selah, em biblioteca escura com brilho verde, erguendo o olhar alerta](https://64.media.tumblr.com/a6378b7c3a3e14052f02d0cf029a4245/57ca0bca961e5089-1a/s540x810/37a8c4c63c5914f35d73018f4bacd268568134dd.gif)
 
 Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
+
+---
+
+## Continuação — A reunião no campo
+
+### Narração
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺‧☽಄☾‧⁺˖⋆
+
+ㅤㅤㅤ⤿ O limiar se fechou atrás deles como uma cortina de névoa e, de repente, o som das batalhas, dos corvos e da pedra rachada deu lugar a uma vastidão serena: um campo verde e longo, estendido sob um céu de entardecer perpétuo onde a grama parecia respirar ao compasso de uma brisa morna. Ao longe, recortadas contra o horizonte dourado-acinzentado, silhuetas aguardavam em formação solene.
+
+ㅤㅤUm pássaro de plumagem escura desprendeu-se do ar e pousou diretamente nas mãos de 𝕮𝖔𝖗𝖉𝖊𝖑𝖎𝖆 𝕮𝖑𝖆𝖜𝖙𝖍𝖔𝖗𝖓𝖊, figura já conhecida dos presentes. Ao lado dela, um homem de meia-idade trajava um manto rubro esvoaçante que parecia ter vontade própria. Do flanco oposto, destacava-se 𝕯𝖚𝖓𝖈𝖆𝖓 𝕭𝖎𝖘𝖍𝖔𝖕, embalando nos braços um filhote de cabra de olhos serenos; mais adiante, 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 𝕿𝖗𝖎𝖒𝖊𝖌𝖎𝖘𝖙𝖚𝖘 ergueu a mão num aceno caloroso ao reconhecer os parentes. Por fim, na outra extremidade do campo, 𝕬𝖓𝖉𝖗𝖊𝖜 𝕽𝖔𝖇𝖎𝖓𝖘𝖔𝖓 chamou o neto com um gesto discreto da ponta dos dedos.
+
+ㅤㅤEntre todos, estendia-se uma mesa monumental, coberta por travessas de doces elaborados, iguarias fumegantes, xícaras de chá flutuando em órbitas lentas e cadeiras mágicas que se ajustavam ao porte de cada recém-chegado. Era uma festa do chá grandiosa, quase teatral em sua hospitalidade, contrastando com a gravidade do que seria tratado ali.
+
+ㅤㅤ⸻ Vocês chegaram! Que bom, então podemos começar. ⸻ anunciou 𝕬𝖓𝖉𝖗𝖊𝖜 𝕽𝖔𝖇𝖎𝖓𝖘𝖔𝖓, pousando o baixo-machado sobre a madeira com um baque surdo que fez as xícaras tilintarem.
+
+ㅤㅤ⸻ Começando a primeira reunião oficial com os recrutas da 𝕳𝖊𝖝𝖊𝖓𝖟𝖎𝖗𝖐𝖊𝖑... ⸻ provocou 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍, arrancando um bufar irritado do homem de madeixas brancas e negras, enquanto a capa em seu pescoço esvoaçava.
+
+ㅤㅤ⸻ Nós NÃO vamos nos chamar assim, eu já disse isso!
+
+ㅤㅤ⸻ 𝕰𝖉𝖗𝖎𝖈, querido, onde está seu bom gosto? Toda Congregação possui um título. Até mesmo aquela de Ozyria tinha um... ⸻ rebateu 𝕰𝖉𝖜𝖎𝖓𝖆 𝕭𝖎𝖘𝖍𝖔𝖕, cruzando as pernas na cadeira encantada com um sorriso enviesado.
+
+ㅤㅤ⸻ Bem, não importa. Eles precisam saber sobre os 𝕻𝖗𝖎𝖒𝖊𝖎𝖗𝖔𝖘 𝕳𝖚𝖒𝖆𝖓𝖔𝖘 e o 𝕽𝖎𝖙𝖚𝖆𝖑 𝖉𝖆 𝕽𝖚𝖕𝖙𝖚𝖗𝖆. Não temos tempo para debates inúteis.
+
+ㅤㅤ⸻ E nós não gastaremos esse tempo. ⸻ emendou 𝕮𝖔𝖗𝖉𝖊𝖑𝖎𝖆, erguendo um candelabro para aprofundar a claridade sobre a mesa. ⸻ Eu vim aqui a pedido de minha avó, 𝕸𝖆𝖗𝖞 𝕬𝖓𝖓, como vocês bem sabem... As 𝕸𝖆𝖙𝖊𝖗𝖘 estão em busca de uma forma de libertar 𝕲𝖗𝖊𝖙𝖊𝖑 𝖁𝖔𝖓 𝕱𝖆𝖎𝖙𝖍 do 𝕿𝖊𝖒𝖕𝖚𝖘 𝕴𝖓𝖋𝖎𝖓𝖎𝖙𝖚𝖒 que a mantém presa em 𝕰𝖑𝖉𝖊𝖗𝖇𝖊𝖆𝖘𝖙, pois 𝕬𝖑𝖎𝖈𝖊 foi avisada por um sonho — o mesmo que vocês viram — sobre o objetivo dos 𝕻𝖗𝖎𝖊𝖒𝖎𝖗𝖔𝖘 𝕳𝖚𝖒𝖆𝖓𝖔𝖘.
+
+ㅤㅤ⸻ Eles pretendem derrubar a barreira imposta pelo 𝕽𝖊𝖝 𝕹𝖊𝖒𝖔𝖗𝖊𝖓𝖘𝖎𝖘, que separa nosso mundo do É𝖉𝖊𝖓, ou, como é mais conhecido, 𝕵𝖎𝖓𝖝𝖍𝖊𝖑𝖒. Porque alguém conseguiu libertar os espíritos dos 𝕳𝖚𝖒𝖆𝖓𝖔𝖘 que estavam contidos no 𝕷𝖆𝖇𝖎𝖗𝖎𝖓𝖙𝖔, ainda não sabemos quem foi. ⸻ completou 𝕯𝖚𝖓𝖈𝖆𝖓.
+
+ㅤㅤ⸻ Bem, o 𝕮𝖔𝖓𝖘𝖊𝖑𝖍𝖔 está ocupado tentando conter os danos. 𝕿𝖜𝖎𝖑𝖎𝖌𝖍𝖙 𝕱𝖆𝖑𝖑𝖘 e 𝕸𝖎𝖉𝖓𝖎𝖌𝖍𝖙 𝕱𝖆𝖑𝖑𝖘 foram comprometidos... E descobrimos que os 𝕻𝖗𝖎𝖗𝖊𝖎𝖗𝖔𝖘 almejam ir para 𝕹𝖎𝖌𝖍𝖙𝖛𝖆𝖑𝖊, a 𝕮𝖎𝖉𝖆𝖉𝖊𝖑𝖆 𝖉𝖆𝖘 𝕭𝖗𝖚𝖝𝖆𝖘, que antigamente era o primeiro 𝖟𝖎𝖌𝖚𝖗𝖆𝖙𝖊 e o primeiro lugar onde tivemos uma civilização mortal: a 𝕭𝖆𝖇𝖎𝖑ô𝖓𝖎𝖆. ⸻ explicou 𝕰𝖉𝖗𝖎𝖈, enquanto as dobras de seu manto sustentavam no ar a própria xícara de chá.
+
+ㅤㅤ⸻ Selecionamos vocês para a missão de interceptar o ataque e impedir o ritual. Temos um 𝕺𝖓𝖎𝖗𝖔𝖒𝖆𝖓𝖙𝖊 e 𝕴𝖓𝖖𝖚𝖎𝖘𝖎𝖉𝖔𝖗, o 𝕹𝖊𝖝𝖚𝖘 𝕿𝖊𝖓𝖊𝖇𝖗á𝖗𝖎𝖔, que nos será útil contra os 𝕳𝖚𝖒𝖆𝖓𝖔𝖘, o 𝖁𝖊𝖗𝖓á𝖈𝖚𝖑𝖔 𝖉𝖔 𝕯𝖊𝖘𝖙𝖎𝖓𝖔, um 𝕿𝖊𝖒𝖕𝖑á𝖗𝖎𝖔 imortal que é a própria 𝕬𝖚𝖙𝖔𝖗𝖎𝖉𝖆𝖉𝖊 𝕾𝖔𝖑𝖆𝖗 e o 𝕮𝖑é𝖗𝖎𝖌𝖔 𝖉𝖆 𝖁𝖎𝖉𝖆, além de ser a próxima 𝕬𝖚𝖙𝖔𝖗𝖎𝖉𝖆𝖉𝖊 𝕷𝖚𝖓𝖆𝖗. Então acredito que vocês deem conta disso, principalmente porque precisamos de pessoas que possam entrar lá sem serem vistas ou chamar atenção, mas que sejam eficientes. ⸻ afirmou 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍, cravando o olhar nos irmãos.
+
+ㅤㅤ⸻ É importante que vocês também lembrem: se falharem, todos iremos sofrer com um mundo devastado, perigoso... E também há um fator: o 𝕽𝖊𝖝 ainda está solto. Não temos conhecimento dos planos atuais dele, mas não podemos o permitir vagar livre por nem mais um segundo. ⸻ disse 𝕰𝖉𝖜𝖎𝖓𝖆, erguendo-se com firmeza à cabeceira. ⸻ Alguma dúvida? Alguém quer desistir?
+
+### Ação-resposta da Amália
+
+Amália atravessou o limiar com a mão ainda perto da lâmina embainhada e só a afastou quando o campo verde se abriu diante dela, vasto demais e sereno demais depois do pesadelo, do frio na nuca e das vozes vindas da fenda. O olhar dela percorreu a mesa monumental, as xícaras flutuando em órbitas lentas e as silhuetas em formação solene, até parar em Cordélia, com o pássaro de plumagem escura pousado nas mãos. Por um instante, tudo o que Amália quis foi atravessar a grama e alcançar a irmã; em vez disso, permaneceu onde estava, as penas do Shroud assentando devagar sobre os ombros, escutando cada nome como quem recolhe fios soltos de uma trama: Gretel presa no Tempus Infinitum, a barreira do Rex Nemorensis entre o mundo e Éden, os espíritos libertados do Labirinto por alguém ainda sem rosto, Nightvale esperando como a primeira Babilônia. A hospitalidade teatral da festa do chá não a desarmou — pelo contrário, fez Amália prestar ainda mais atenção ao que não estava sendo dito entre um doce e outro, ao peso que havia por trás das provocações sobre nomes de Congregação e ao modo como todos falavam de urgência sem ainda dizer por onde, exatamente, eles deveriam entrar.
+
+Quando Edwina se ergueu à cabeceira e perguntou se alguém queria desistir, Amália não desviou os olhos, nem procurou uma cadeira para se esconder atrás da mesa. — Eu não vou desistir — disse, firme, com um último olhar para Cordélia antes de voltar-se para Edwina e para os demais. — Mas, se fomos escolhidos para entrar sem sermos vistos, preciso saber o que estamos interceptando primeiro: a chegada dos Primeiros a Nightvale, o Ritual da Ruptura em si ou o Rex solto pelo caminho? Porque, se alguém conseguiu libertar os espíritos do Labirinto sem que o Conselho percebesse, então talvez eles já saibam mais sobre nós do que nós sabemos sobre eles — e eu não pretendo guiar ninguém para dentro de uma armadilha chamando isso de missão.
+
+**Resumo:** Amália chega ao campo ainda alerta, reconhece Cordélia entre os anfitriões e escuta a exposição sobre Gretel, a barreira do Rex Nemorensis, os espíritos libertados do Labirinto e o alvo em Nightvale sem se deixar desarmar pela hospitalidade da festa do chá. Diante da pergunta de Edwina, ela recusa desistir e pede a definição do alvo prioritário da interceptação, alertando que quem libertou os espíritos pode já estar à frente deles.
+
+Recursos Utilizados:
+⤿ Poder passivo: speak no evil — leitura das intenções e do que não estava sendo dito entre os anfitriões, sem confirmação imposta; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — penas assentadas sobre os ombros; nenhuma tentativa de ocultação.
+⤿ Perícia: Análise Tática — organização das informações sobre Gretel, a barreira, o Labirinto e Nightvale, e identificação do alvo prioritário como ponto ainda indefinido da missão.
+⤿ Perícia: Liderança — posicionamento firme diante do grupo ao recusar a desistência e formular a pergunta central.
+⤿ Item: Lâmina curta prateada — mantida embainhada junto ao corpo.
