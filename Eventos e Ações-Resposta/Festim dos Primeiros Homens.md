@@ -144,3 +144,46 @@ Recursos Utilizados:
 ![Lovie Simone como Selah, ao ar livre com gramado verde ao fundo, virando o rosto por cima do ombro com expressão grave e determinada](https://64.media.tumblr.com/174fb6014235d7d412e8df604ff44bc8/57ca0bca961e5089-2b/s540x810/d47c99c2e3c362e990054c9ab50dff724581084c.gif)
 
 Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
+
+---
+
+## Continuação — A chegada a Nightvale
+
+### Narração
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤSem mais espaço para hesitações, o grupo atirou-se na espiral de energia gnóstica aberta por 𝕮𝖔𝖗𝖉𝖊𝖑𝖎𝖆. A travessia não durou mais do que um solavanco brusco de gravidade e um clarão frio de azul e violeta; no instante seguinte, o campo verdejante da festa do chá já havia desaparecido por completo, dando lugar ao ar seco, antigo e carregado de ozônio místico da cidadela mágica de 𝕹𝖎𝖌𝖍𝖙𝖛𝖆𝖑𝖊.
+
+ㅤㅤLogo ao alcançarem o solo, a visão diante deles impôs silêncio imediato. Várias 𝕭𝖗𝖚𝖝𝖆𝖘, marcadas por tatuagens azuladas que pareciam pulsar sob a pele em sincronia, marchavam em cadência rígida na direção do 𝕮𝖔𝖓𝖌𝖗𝖊𝖘𝖘𝖔 𝖉𝖆𝖘 𝕱𝖊𝖎𝖙𝖎𝖈𝖊𝖎𝖗𝖆𝖘 — uma larga estrutura de mármore em formato triangular, erguida sobre a cidadela e coberta por inúmeros símbolos mágicos gravados em suas faces.
+
+ㅤㅤAntes que qualquer um do grupo pudesse ser avistado pela procissão, uma camada densa de sombra abateu-se sobre eles de maneira súbita: fios negros tecidos diretamente sobre suas cabeças fecharam um manto opaco e silencioso ao redor dos recém-chegados, escondendo-os da vista sem que ainda pudessem distinguir com clareza a origem exata daquela ocultação.
+
+ㅤㅤAinda sob o véu sombrio, o grupo pôde observar outra parte dos 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗𝖊𝖘 marchando em direção à floresta recoberta de neve que cercava os limites da cidadela. Naquele mesmo instante, notaram que todos ali pareciam sussurrar na mesma língua — antiga, áspera e desconhecida para a maioria, mas perfeitamente compreensível aos ouvidos de 𝕬𝖙𝖑𝖆𝖘 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖒𝖕.
+
+ㅤㅤ⸻ O 𝕽𝖎𝖙𝖚𝖆𝖑 𝖉𝖆 𝕽𝖚𝖕𝖙𝖚𝖗𝖆 só pode ser alcançado quando a 𝕷𝖚𝖆 estiver em seu apogeu e tivermos um coração impuro dessa nova era. Como estão as buscas para nossas oferendas?
+
+ㅤㅤ⸻ A 𝕮𝖆ç𝖆𝖉𝖆 𝖕𝖊𝖑𝖔 𝕴𝖒𝖕𝖚𝖗𝖔 começará em breve, e já estamos nos organizando para os preparativos para seguir com o rito.
+
+ㅤㅤ⸻ Ótimo, mas vocês devem se apressar. Ainda temos que ir atrás dos poucos hereges que não foram purificados.
+
+ㅤㅤEnquanto o murmúrio ritualístico se afastava junto às colunas de 𝕰𝖒𝖆𝖉𝖆𝖉𝖔𝖗𝖊𝖘, o túnel de trevas tecido ao redor do grupo passou a se estender adiante, conduzindo-os em silêncio até a extremidade da floresta recoberta de neve — onde, enfim, puderam enxergar um trio já familiar aguardando nas sombras para que pudessem se reorganizar.
+
+### Ação-resposta da Amália
+
+Amália pousou em Nightvale com o clarão azul e violeta ainda atrás das pálpebras e o ar seco, antigo e carregado de ozônio queimando a garganta, mas não fez nenhum som quando as Bruxas de tatuagens azuladas pulsantes marcharam em cadência rígida rumo ao Congresso das Feiticeiras, porque o véu de fios negros que caiu sobre o grupo, fosse de quem fosse, era a única coisa entre eles e a procissão — e ela não seria a primeira a rasgá-lo por desconfiança. Sob aquela sombra opaca, com as penas do Shroud imóveis sobre os ombros e a lâmina curta prateada ainda embainhada junto ao corpo, Amália escutou a língua antiga que não compreendia procurando nela o que as palavras escondiam: a cadência de quem obedece, a pressa de quem teme atrasar um rito, a fome tranquila de quem fala de oferendas como quem fala de provisões. Lua em seu apogeu. Um coração impuro dessa nova era. A Caçada pelo Impuro prestes a começar, e hereges ainda não purificados esperando do outro lado daquela frase. Ela guardou cada pedaço como quem guarda nomes numa lista de mortos que ainda podem ser evitados, e seguiu pelo túnel de trevas até a floresta de neve pisando leve, sem deixar a respiração denunciar o grupo, até enxergar o trio familiar aguardando nas sombras; só então, com a voz baixa o bastante para morrer entre as árvores, Amália disse o que já tinha decidido desde a primeira palavra que entendera: — Eles ainda não têm o coração. Então é pela Caçada que a gente começa — antes que encontrem quem estão procurando.
+
+**Resumo:** Amália chega a Nightvale sob o véu de sombra de origem desconhecida, observa a procissão das Bruxas e escuta, sem compreender a língua antiga, as exigências do Ritual da Ruptura: a Lua em seu apogeu e um coração impuro ainda não capturado. Ao alcançar a floresta de neve e o trio que os aguardava, ela define a prioridade: começar pela Caçada pelo Impuro, antes que encontrem a oferenda.
+
+Recursos Utilizados:
+⤿ Poder passivo: speak no evil — leitura da cadência, das intenções e do peso por trás da língua antiga, sem compreender as palavras e sem confirmação imposta; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — penas imóveis sobre os ombros sob o véu de sombra alheio; nenhuma ocultação própria acionada.
+⤿ Perícia: Análise Tática — memorização das exigências do ritual e identificação da Caçada pelo Impuro como ponto de interceptação.
+⤿ Perícia: Assassino — deslocamento silencioso pelo túnel de trevas e pela neve, sem denunciar o grupo.
+⤿ Item: Lâmina curta prateada — mantida embainhada junto ao corpo.
+
+### GIF
+
+![GIF enviado por Gabriel](https://64.media.tumblr.com/4e67a49d800225ee23ccafcc684285a3/7e4b1a118a4276d3-c0/s540x810/6d90dba3f91e776ef4875ac3778b8752c98da1ed.gif)
+
+Fonte: link enviado por Gabriel — https://64.media.tumblr.com/4e67a49d800225ee23ccafcc684285a3/7e4b1a118a4276d3-c0/s540x810/6d90dba3f91e776ef4875ac3778b8752c98da1ed.gifv
