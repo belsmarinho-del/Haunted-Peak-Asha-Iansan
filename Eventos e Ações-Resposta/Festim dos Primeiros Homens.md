@@ -95,3 +95,52 @@ Recursos Utilizados:
 ![Lovie Simone como Selah, ao ar livre diante de cadeira ornamental de jardim, falando firme com alguém fora de quadro](https://64.media.tumblr.com/a2319b56591353661d17fd4f54c269dd/57ca0bca961e5089-a2/s540x810/4a11d6cc8df21960adfef2bed85d2fc1221dc494.gif)
 
 Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
+
+---
+
+## Continuação — A fenda de Cordélia
+
+### Narração
+
+ㅤ⠀ㅤㅤ⠀ㅤㅤ⠀⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤSobre a mesa longa da festa do chá, o vapor das xícaras flutuantes perdeu o ritmo sereno e passou a ondular como fumaça inquieta, enquanto a brisa do campo verde inclinava a grama num sussurro de aviso. Os talheres de prata repousaram sem ruído sobre a porcelana, e o brilho quente do candelabro de 𝕮𝖔𝖗𝖉𝖊𝖑𝖎𝖆 projetou sombras longas e trêmulas sobre os rostos reunidos — cada pausa entre as falas parecia pesar mais do que a própria ameaça.
+
+ㅤㅤ⸻ O 𝕷𝖆𝖇𝖎𝖗𝖎𝖓𝖙𝖔 era uma prisão criada para os 𝕻𝖗𝖎𝖒𝖊𝖎𝖗𝖔𝖘 𝕳𝖚𝖒𝖆𝖓𝖔𝖘, estruturado pela essência da própria 𝕽𝖆𝖎𝖓𝖍𝖆 𝕽𝖆𝖕𝖎𝖓𝖆, 𝕺 𝕲𝖗𝖆𝖓𝖉𝖊 𝕯𝖊𝖒ô𝖓𝖎𝖔 𝖉𝖔 𝕮𝖗𝖊𝖕ú𝖘𝖈𝖚𝖑𝖔. Ele foi desmantelado recentemente, por forças que nenhum de nós compreendemos... Por alguma razão, os eventos de lá não podem ser previstos ou acessados por nós. Algo está bloqueando nosso acesso. ⸻ 𝕮𝖔𝖗𝖉𝖊𝖑𝖎𝖆 respondeu à irmã, mantendo a voz firme apesar do leve tremor que atravessava a chama do candelabro.
+
+ㅤㅤNo extremo da mesa, 𝕬𝖓𝖉𝖗𝖊𝖜 𝕽𝖔𝖇𝖎𝖓𝖘𝖔𝖓 apoiou uma das mãos sobre o cabo do baixo-machado, o olhar sombrio fixo no horizonte onde o crepúsculo parecia engolir as últimas cores da tarde.
+
+ㅤㅤ⸻ Os 𝕻𝖗𝖎𝖒𝖊𝖎𝖗𝖔𝖘 𝕳𝖚𝖒𝖆𝖓𝖔𝖘 já estão lá, 𝕬𝖒á𝖑𝖎𝖆. Eles estão em muitos dos 𝕾𝖔𝖇𝖗𝖊𝖓𝖆𝖙𝖚𝖗𝖆𝖎𝖘 de nossa sociedade, mas também dos mortais. Os poderes que eles possuem remetem justamente à 𝕻𝖗𝖎𝖒𝖊𝖎𝖗𝖆 𝕰𝖗𝖆, e eles eram guerreiros formidáveis... Lá em 𝕹𝖎𝖌𝖍𝖙𝖛𝖆𝖑𝖊 estarão 𝕷𝖊𝖔𝖕𝖔𝖑𝖉 e 𝕾𝖚𝖟𝖆𝖓𝖓𝖊 𝕷𝖊𝖓𝖘𝖍𝖊𝖗𝖗 os esperando, juntamente de 𝕽𝖔𝖘𝖊𝖙𝖙𝖆. Eles abriram caminho e apenas esperam por vocês.
+
+ㅤㅤA conversa esfriou ainda mais quando 𝕬𝖒𝖆𝖗𝖆𝖓𝖙𝖍 inclinou o tronco sobre a toalha bordada, suavizando o tom de um jeito quase raro para quem carregava o peso da linhagem.
+
+ㅤㅤ⸻ Você precisa saber de algo, 𝕹𝖎𝖈𝖍𝖔𝖑𝖆𝖘... Os descendentes dos 𝕻𝖗𝖎𝖒𝖊𝖎𝖗𝖔𝖘 𝕳𝖚𝖒𝖆𝖓𝖔𝖘 têm o corpo mais aberto à essência de seus ancestrais. Talvez sua ex-esposa esteja entre aqueles que foram possuídos. E sabemos bem sobre o que ela fez com 𝕬𝖓𝖙𝖔𝖓, sentimos muito.
+
+ㅤㅤAo lado, 𝕰𝖉𝖗𝖎𝖈 𝕲𝖔𝖙𝖍𝖊𝖑 girou a borda da xícara flutuante sem beber, o manto rubro recolhendo-se num farfalhar seco enquanto o desconforto se estampava em cada linha de sua expressão.
+
+ㅤㅤ⸻ A única maneira que pensamos que seja possível de destruir a possessão é através da 𝕿𝖗𝖆𝖓𝖘𝖒𝖎𝖌𝖗𝖆çã𝖔 𝖉𝖊 𝕬𝖑𝖒𝖆𝖘. Mas não temos nenhum 𝕰𝖒𝖆𝖓𝖆𝖉𝖔𝖗 no momento com a capacidade de realizar tal 𝕾𝖆𝖈𝖗𝖎𝖑é𝖌𝖎𝖔. Então cremos que, infelizmente, a melhor opção seja os conter — embora não tenhamos a ambição de matar alguém, preferindo um banimento ou algum método de os aprisionar, não iremos julgar caso chegue ao ponto de precisarem matar.
+
+ㅤㅤPor fim, o campo inteiro pareceu prender o fôlego quando 𝕮𝖔𝖗𝖉𝖊𝖑𝖎𝖆 ergueu a mão livre e rasgou no ar uma espiral de energia gnóstica, abrindo uma fenda vibrante que iluminou de azul-pálido e violeta as faces atentas ao redor da mesa.
+
+ㅤㅤ⸻ Estão prontos para ir, correto? Não podemos mais postergar. Tem algo sombrio vindo ao horizonte... ⸻ concluiu ela, o eco da fenda vibrando sob os pés dos recrutas. ⸻ Boa sorte... Vocês virão a precisar.
+
+### Ação-resposta da Amália
+
+Amália escutou a irmã sem interromper, os olhos presos à chama trêmula do candelabro enquanto cada revelação se assentava sobre a mesa como mais um talher de prata pousado sem ruído: o Labirinto erguido da essência da Rainha Rapina e desmantelado por forças que ninguém compreendia, o bloqueio que impedia prever ou acessar o que acontecera lá dentro, os Primeiros já espalhados por sobrenaturais e mortais, Leopold, Suzanne e Rosetta esperando em Nightvale. Ela guardou cada nome em silêncio, inclusive os que não eram dirigidos a ela — Nicholas, a ex-esposa, Anton —, porque entendeu que aquela missão já vinha carregada de lutos alheios antes mesmo de começar. O que mais a inquietou não foi a força dos guerreiros da Primeira Era, mas a cegueira: se nem sonhos, nem previsões, nem os olhos de quem os enviava conseguiam alcançar o Labirinto, então eles entrariam em Nightvale sem saber quem, entre os rostos conhecidos, ainda era dono do próprio corpo.
+
+Quando Edric falou em conter, banir, aprisionar — e, se fosse preciso, matar sem julgamento —, Amália se ergueu da cadeira encantada e sentiu as penas do Shroud se moverem sobre os ombros, despertas pelo azul-pálido e violeta da fenda que Cordélia rasgara no ar. — Estou pronta — disse, olhando primeiro para a irmã e depois para os demais, a mão repousando sobre a lâmina ainda embainhada. — Mas entramos para conter e separar, não para executar quem foi tomado. Se existir um jeito de tirar os Primeiros de dentro das pessoas, nós procuramos esse jeito primeiro; matar só quando não houver mais ninguém ali para salvar. Então Amália deu o primeiro passo em direção à fenda, sem pressa e sem recuar, levando consigo os nomes, o aviso e a promessa que acabara de fazer diante da mesa.
+
+**Resumo:** Amália escuta as revelações sobre o Labirinto, a Rainha Rapina, o bloqueio às previsões e os possuídos já infiltrados, guardando também os nomes de quem os espera em Nightvale e o luto em torno de Nicholas e Anton. Diante da fenda aberta por Cordélia, ela se declara pronta, mas estabelece que a prioridade é conter e separar os Primeiros dos corpos tomados, recorrendo à morte apenas quando não houver mais ninguém para salvar, e avança em direção à fenda.
+
+Recursos Utilizados:
+⤿ Poder passivo: speak no evil — leitura das intenções e dos pesos não ditos ao redor da mesa, sem confirmação imposta; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — penas despertas sobre os ombros diante da fenda; nenhuma tentativa de ocultação.
+⤿ Perícia: Análise Tática — organização das informações sobre o Labirinto, os possuídos e Nightvale, com a cegueira sobre o Labirinto identificada como o maior risco da entrada.
+⤿ Perícia: Liderança — posicionamento diante do grupo ao definir a prioridade de conter e separar antes de matar.
+⤿ Item: Lâmina curta prateada — mantida embainhada junto ao corpo.
+
+### GIF — Lovie Simone
+
+![Lovie Simone como Selah, ao ar livre com gramado verde ao fundo, virando o rosto por cima do ombro com expressão grave e determinada](https://64.media.tumblr.com/174fb6014235d7d412e8df604ff44bc8/57ca0bca961e5089-2b/s540x810/d47c99c2e3c362e990054c9ab50dff724581084c.gif)
+
+Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
