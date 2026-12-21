@@ -193,3 +193,52 @@ Fonte: link enviado por Gabriel — https://64.media.tumblr.com/4e67a49d800225ee
 ![Lovie Simone como Selah, close de perfil com o rosto parcialmente sombreado e folhagem desfocada ao fundo, erguendo o olhar grave e alerta em silêncio](https://64.media.tumblr.com/5caffded460f2647e132651d92cd5268/57ca0bca961e5089-66/s540x810/e53824de8bb81d69927e5045aa0303628603d99a.gif)
 
 Fonte: gif pack da Lovie Simone em *Selah and the Spades* no Tumblr — https://antsvault.tumblr.com/gifs/lovie
+
+---
+
+## Continuação — A Matrona e a convulsão de Atlas
+
+### Narração
+
+ㅤㅤㅤㅤㅤㅤ⛧⃝𓄃 𝑵𝑨𝑹𝑹𝑨𝑪̧𝑨̃𝑶 ⋆˖⁺͎☽಄☾‧⁺˖⋆
+
+ㅤㅤ𝕮𝖆𝖊𝖑 𝕿𝖗𝖎𝖒𝖊𝖌𝖎𝖘𝖙𝖚𝖘 absorveu o pedido de 𝕹𝖎𝖈𝖍𝖔𝖑𝖆𝖘 e o eco telepático de 𝕰𝖉𝖌𝖆𝖗, o clérigo sentiu o peso do céu sobre os ombros, erguendo o olhar para a lua rubra percebendo que a 𝕬𝖚𝖙𝖔𝖗𝖎𝖉𝖆𝖉𝖊 dentro de si ainda não estava totalmente fortalecida... Mas, se ele continuasse fugindo de seu destino, talvez ele nunca assumisse a totalidade de seus poderes. 𝕹𝖎𝖈𝖍𝖔𝖑𝖆𝖘 𝕿𝖗𝖎𝖘𝖒𝖊𝖌𝖎𝖘𝖙𝖔 sentiu um arrepio subir por seu corpo... Um sussurro chegando aos seus ouvidos, e ele então sentiria aquela sensação de que algo estava o acompanhando. Algo que já lhe era extremamente familiar. Ao encarar os céus, ele veria um par de olhos brilhantes, que logo sumiam, e então enxergava acima dele e de seu irmão, a silhueta já conhecida das Sombras. 
+
+ㅤㅤ𝕵𝖆𝖈𝖎𝖆𝖗𝖆, coroada pela decomposição e com a Cornucópia pesando sobre o ombro, respondeu à chegada dos companheiros com um riso rouco e úmido que fez as raízes sob a neve estalarem, saboreando a ironia de encarar antigos aliados como quem fareja um banquete de carnificina... Logo, sobre seus olhos, ela conseguiu observar pontos de pura energia mágica se manifestando... Havia algo ali que não era natural. 
+
+ㅤㅤ𝕬𝖒á𝖑𝖎𝖆 𝕮𝖑𝖆𝖜𝖙𝖍𝖔𝖗𝖓𝖊 manteve o passo contido sob seu Véu e firmou a prioridade do grupo em silêncio, deixando claro que a urgência de antecipar a 𝕮𝖆ç𝖆𝖉𝖆 𝖕𝖊𝖑𝖔 𝕴𝖒𝖕𝖚𝖗𝖔 não vinha somente dela, mas quase como uma intuição no fundo de sua alma... Algo gritando para que ela se movesse mais rápido.  Todavia, diante ela, a garota observou o rosto esquelético da divina que lhe regia; 𝔄 𝔐𝔞𝔱𝔯𝔬𝔫𝔞 somente a encarou, a faceta humanóide transmutada entre os clarões de luz para se tornar um rosto decomposto. 
+
+ㅤㅤㅤ⸻ 𝐕𝐨𝐜𝐞̂ 𝐣𝐚́ 𝐞𝐬𝐭𝐞𝐯𝐞 𝐚𝐪𝐮𝐢 𝐚𝐧𝐭𝐞𝐬, 𝐀𝐦𝐚́𝐥𝐢𝐚. 𝐕𝐨𝐜𝐞̂ 𝐩𝐨𝐝𝐞 𝐟𝐚𝐳𝐞𝐫 𝐝𝐢𝐟𝐞𝐫𝐞𝐧𝐭𝐞 𝐚𝐠𝐨𝐫𝐚. 
+
+ㅤㅤ𝕰𝖉𝖌𝖆𝖗 𝖂𝖔𝖓𝖉𝖊𝖗𝖜𝖊𝖎𝖘𝖘 sustentou o vínculo onírico até o limite da clareira e, mesmo após o embaraço do abraço em 𝕷𝖊𝖔𝖕𝖔𝖑𝖉, manteve os fios dourados e violetas atentos a qualquer fissura mental que o trio recém-reencontrado pudesse esconder. Sentindo ainda o aperto apressado de 𝕰𝖉𝖌𝖆𝖗 no casaco, 𝕷𝖊𝖔𝖕𝖔𝖑𝖉 𝕷𝖊𝖓𝖘𝖍𝖊𝖗𝖗 deixou escapar um meio sorriso discreto, que logo desfez, e pousou a mão firme por um instante sobre o ombro do 𝖂𝖔𝖓𝖉𝖊𝖗𝖜𝖊𝖎𝖘𝖘 antes de encarar os demais, pigarreando. 
+
+ㅤㅤ⸻ Bom ver que você está bem, 𝕰𝖉𝖌𝖆𝖗. Bom ver que todos vocês chegaram em segurança. ⸻ disse 𝕷𝖊𝖔𝖕𝖔𝖑𝖉, apontando com o queixo para as trilhas fechadas pela neve. ⸻ Nós já esquadrilhamos o perímetro inteiro.  Eles pretendem fazer algo grandioso, como um Sabbat,  mas não entendemos ainda o propósito. 
+
+ㅤㅤAo lado dele, 𝕾𝖚𝖟𝖆𝖓𝖓𝖊 𝕷𝖊𝖓𝖘𝖍𝖊𝖗𝖗 cruzou os braços sobre o casaco escuro e deu um passo à frente, percorrendo as árvores com o olhar preciso de quem já havia deixado cada detalhe engatilhado.
+
+ㅤㅤ⸻ Preparamos várias armadilhas ao longo dessa faixa da floresta: fios de contenção sob a neve, selos ocultos nas raízes e maneiras de os ferir muito gravemente. ⸻ explicou ela, firme e direta. ⸻ Não vai parar o culto inteiro sozinho, mas vai rasgar a linha de frente e nos dar a brecha pra interceptar os 𝕻𝖗𝖎𝖒𝖊𝖎𝖗𝖔𝖘 𝕳𝖚𝖒𝖆𝖓𝖔𝖘 antes que eles consigam arrastar quem quer que seja até o 𝖟𝖎𝖌𝖚𝖗𝖆𝖙𝖊.
+
+ㅤㅤMais afastada, 𝕽𝖔𝖘𝖊𝖙𝖙𝖆 aproximou-se do filho, no mesmo momento em que 𝕬𝖙𝖑𝖆𝖘 𝕭𝖊𝖆𝖚𝖈𝖍𝖆𝖒𝖕 forçou o elo com 𝕽𝖊𝖝 𝕹𝖊𝖒𝖔𝖗𝖊𝖓𝖘𝖎𝖘 através dos sussurros antigos, mas não encontrou nenhuma coordenada clara do paradeiro da entidade, mas, a visão que dominou 𝕬𝖙𝖑𝖆𝖘 dobrou-se sobre aquela mesma floresta nevada, mostrando seu próprio corpo erguendo um coração entre as mãos com um sorriso alheio nos lábios, enquanto um cadáver tombava sobre a neve gotejando sangue e, por cima de tudo, o sorriso maligno de 𝕽𝖊𝖝 rasgava a cena. Atlas babava, os olhos revirando enquanto a saliva acumulava pelo canto dos seus lábios, seu corpo todo tremendo enquanto os dedos se contorciam e ele balbuciava.
+
+ㅤㅤ⸻ Filho, o que aconteceu!? Vem cá, deixa eu te ajudar, você tá pálido. ⸻ falava a Nexus, enquanto amparava o corpo do garoto, que ainda convulsionava. 
+
+### Ação-resposta da Amália
+
+Amália sustentou o olhar do rosto esquelético sem dar um passo para trás, embora a frase da Matrona tivesse atravessado a neve, o Véu e a intuição que gritava no fundo da alma dela para se mover mais rápido: *você já esteve aqui antes; você pode fazer diferente agora*. Ela não perguntou diferente de quê, porque sabia que a divina que a regia raramente entregava a resposta junto com o aviso — guardou as palavras como quem guarda uma lâmina ainda embainhada, para o momento em que a floresta tentasse fazê-la repetir um erro que ela nem lembrava de ter cometido. Sob a lua rubra, escutou Leopold falar de algo grandioso como um Sabbat e Suzanne listar fios de contenção, selos nas raízes e maneiras de ferir muito gravemente, e foi só então que a voz dela cortou a clareira, baixa e firme: — O propósito nós já ouvimos na cidadela: Lua no apogeu, um coração impuro e hereges para purificar. Suzanne, me mostra quais armadilhas contêm e quais ferem, e por onde a gente pisa sem cair nelas. Se eles arrastarem alguém por essa faixa, a armadilha não pode matar a pessoa junto com quem a carrega.
+
+Quando Atlas começou a convulsionar nos braços de Rosetta, Amália já estava de joelhos na neve do outro lado dele, afastando raízes e pedras de perto da cabeça do garoto sem tentar segurar os dedos que se contorciam nem calar o balbucio que escapava entre a saliva. Ela tinha ouvido o suficiente para entender o que ele forçara — o elo com Rex através dos sussurros antigos — e o que aquilo significava, mesmo sem saber o que ele vira: — Atlas. Atlas, volta. — Depois, sem tirar os olhos dele, falou para os demais com a mesma firmeza com que tinha definido a prioridade na mesa de Cordélia: — Ele chamou o Rex e o Rex respondeu. Ninguém deixa ele sozinho, ninguém força outro elo, e ninguém segue para as armadilhas até a gente saber o que ele viu. Se a Caçada ainda não encontrou o coração, talvez seja porque o Rex acabou de mostrar onde pretende procurar.
+
+**Resumo:** Amália recebe o aviso da Matrona — já esteve ali antes e pode fazer diferente agora — sem recuar, e conecta o Sabbat mencionado por Leopold às exigências ouvidas em Nightvale. Ela pede a Suzanne que distinga as armadilhas de contenção das que ferem gravemente e indique as passagens seguras, para não matar quem for arrastado junto. Ao ver Atlas convulsionar após forçar o elo com Rex, ela se ajoelha na neve para protegê-lo, chama-o de volta e estabelece que ninguém o deixará sozinho nem forçará outro elo antes de saber o que ele viu.
+
+Recursos Utilizados:
+⤿ Poder passivo: speak no evil — leitura das intenções ao redor da clareira e do peso do aviso da Matrona, sem confirmação imposta; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — penas despertas sobre os ombros sob a lua rubra; nenhuma ocultação própria acionada.
+⤿ Perícia: Análise Tática — ligação entre o Sabbat, as exigências do ritual e a Caçada, e avaliação das armadilhas de Suzanne.
+⤿ Perícia: Liderança — definição de prioridades diante do grupo: distinguir contenção de ferimento e não deixar Atlas sozinho.
+⤿ Item: Lâmina curta prateada — mantida embainhada, afastada de Atlas durante a convulsão.
+
+### GIF — Lovie Simone
+
+![Lovie Simone em cena noturna, casaco escuro e luz quente de um lado do rosto, o outro em sombra, olhar grave e abalado mas firme](https://64.media.tumblr.com/81e493094c9f6bf2946ee3ebe07adfff/90e7a76fb1100cf9-b2/s540x810/382d0d0bdf7b9e29ed0fad81b18570b4ada082a2.gif)
+
+Fonte: gif pack da Lovie Simone em *Raising Kanan* S01 no Tumblr, por @dcminions — https://dcminions.tumblr.com/lsp
