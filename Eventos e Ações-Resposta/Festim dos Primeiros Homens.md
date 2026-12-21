@@ -269,3 +269,29 @@ Recursos Utilizados:
 ![Lovie Simone como Selah, de rabo de cavalo longo e blusa branca de gola alta, virando o corpo para a câmera, erguendo o queixo e avançando com olhar fixo e firme, sem recuar](https://64.media.tumblr.com/4b5e756990cb5c858feb318b0f597d77/5326779644cbe680-dd/s400x600/bc5726485d3bb5cd0c7014315f5405af042a06f0.gif)
 
 Fonte: post “Lovie Simone as Selah Summers in Selah and The Spades (2019)” no Tumblr, por @phoebedynevors — https://www.tumblr.com/phoebedynevors/627987680973717504/lovie-simone-as-selah-summers-in-selah-and-the
+
+## Continuação — Rex ataca Rosetta
+
+Narração de 2026-12-21, 20h03, no post do evento no Facebook. Resumo: Atlas abraçou Rosetta pedindo respostas sobre o coração na neve e o próprio rosto tomado por Rex; a mãe tentou ancorá-lo no presente. Cinco corvos grasnaram um aviso tardio e um golpe brutal atingiu o peitoral de Amália, arremessando-a metros pela neve, com a silhueta da Matrona dos Corvos pairando acima dela em silêncio. No centro da clareira, a pressão esmagou Atlas contra o chão, imóvel, enquanto Rex, em trajes tribais de couro e ferro negro, ria, erguia a lâmina negra e avançava sobre Rosetta com ameaças de fazê-la sofrer diante do filho. Rosetta envolveu-se em fios protetores para cobrir Atlas, abrindo brecha para ele tentar romper a imobilização, cuspiu no rosto de Rex, quebrou-lhe o braço e atravessou-lhe a garganta com um tronco de energia necrótica; a carne do Perpétuo se recompôs em segundos e ele devolveu a ameaça: era a vez dele.
+
+### Ação-resposta da Amália
+
+Amália rolou na neve até o ombro encontrar um tronco, o peitoral ainda queimando onde o golpe a tinha arrancado do lado de Atlas, e não perdeu tempo tentando entender a silhueta da Matrona pairando acima dela — aviso ou cobrança, aquilo esperaria. Quando Rex ergueu a lâmina negra e partiu para cima de Rosetta, ela já estava se desfazendo na sombra mais próxima, atravessando a escuridão entre as árvores para emergir entre o Perpétuo e a mãe que cobria o filho imobilizado com o próprio corpo, as penas do Shroud abertas e a lâmina curta ainda embainhada, porque não era aço que ia parar aquilo. O frio da travessia mordeu-lhe os ossos e o mundo voltou torto por um instante, mas ela firmou os pés na neve diante de Rosetta e ergueu o queixo para o rosto que Rex tinha roubado do garoto: — Você já teve a sua vez. E desperdiçou rindo.
+
+Então ela teceu. Os fios do destino saíram dos dedos dela como linhas de sombra viva e se abriram em corvos que bateram asas ao redor de Rex, fechando uma barreira de penas, garras e escuridão entre ele e os dois atrás dela, cada fio puxando para enredar braço, lâmina e avanço antes que o golpe dele encontrasse Rosetta. A enxaqueca cegante subiu atrás dos olhos de Amália no mesmo instante, e ela a atravessou sem baixar as mãos, porque Atlas continuava imóvel na neve e ninguém ali ia ser o coração que Rex tinha mostrado nas mãos. — Quer sofrer alguém, Rex? — disse, sem recuar um passo da barreira que os corvos sustentavam. — Então passa por mim primeiro. E eu não sou a mamãe leoa. Eu sou o agouro.
+
+**Resumo:** Arremessada metros pela neve pelo golpe de Rex, Amália atravessa as sombras para se reposicionar entre o Perpétuo e Rosetta, que protege Atlas imobilizado, e tece a barreira de corvos de sombra do fate's weave para enredar o avanço e a lâmina dele, desafiando-o a passar por ela primeiro.
+
+Recursos Utilizados:
+⤿ Ação 1 — Poder ativo: shadow stride: umbral traversal — travessia pelas sombras da floresta para emergir entre Rex e Rosetta/Atlas; tributo de hipotermia e desorientação, com desvantagem em Percepção e Destreza.
+⤿ Ação 2 — Poder ativo: fate's weave: shadow crows — barreira de corvos de sombra e fios do destino tecida para enredar Rex e barrar o avanço sobre Rosetta e Atlas, sem resultado imposto; tributo de enxaqueca cegante e suscetibilidade psíquica.
+⤿ Poder passivo: speak no evil — leitura da intenção cruel de Rex durante o avanço; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — penas abertas ao emergir diante de Rosetta; nenhuma ocultação acionada.
+⤿ Item: Lâmina curta prateada — mantida embainhada; contenção por barreira, sem ataque armado.
+⤿ Esquiva: não utilizada neste turno.
+
+### GIF — fate's weave: shadow crows (Honkai: Star Rail)
+
+![Mãos enluvadas da Kafka tecendo fios vermelho-rosados brilhantes entre os dedos sobre fundo preto estrelado com redemoinho cósmico roxo, formando uma rede de fios do destino](https://media1.tenor.com/m/WY2_wW2vKdwAAAAC/kafka-hands.gif)
+
+Fonte: GIF da Kafka, de Honkai: Star Rail, no Tenor — https://tenor.com/pt-BR/view/kafka-hands-black-hole-star-threads-gif-6453024678581578204
