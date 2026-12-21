@@ -242,3 +242,30 @@ Recursos Utilizados:
 ![Lovie Simone em cena noturna, casaco escuro e luz quente de um lado do rosto, o outro em sombra, olhar grave e abalado mas firme](https://64.media.tumblr.com/81e493094c9f6bf2946ee3ebe07adfff/90e7a76fb1100cf9-b2/s540x810/382d0d0bdf7b9e29ed0fad81b18570b4ada082a2.gif)
 
 Fonte: gif pack da Lovie Simone em *Raising Kanan* S01 no Tumblr, por @dcminions — https://dcminions.tumblr.com/lsp
+
+## Continuação — Forger e o selo de Percival
+
+Narração de 2026-12-21, 15h00, no post do evento no Facebook. Resumo da narração e das ações anteriores a ela: Edgar dispersou o enxame de Jaciara com areia onírica e avisou que o disfarce do grupo acabou; Francis Ruthven procurava a origem do véu negro sobre Nightvale; Percival Wingrave, sentindo o cheiro de anti-magia na neve, teceu uma teia rubra sobre o peito e as têmporas de Atlas para conter o refluxo da hemorragia interna. Antes que pudesse recolher o fio de sangue, uma armadilha ancestral de raízes luminescentes imobilizou Percival pelas pernas, e Forger Trimegistus desceu sobre a clareira com a aura da Magia do Avatar, golpeando-o com flechas de luz solar e fios de sombra que lhe amarraram os pulsos, torceram o tronco e romperam um pulso. Forger chamou Percival de Anticristo e selou de golpe o acesso dele à Magia Selvagem, à Magia Gnóstica e à Magia Cabalística, deixando-o preso entre raízes, sombras e nevasca.
+
+### Ação-resposta da Amália
+
+Amália se moveu antes que o estalo do pulso de Percival terminasse de ecoar pela mata, colocando-se entre Atlas e a linha de fogo de Forger sem dar as costas a nenhum dos dois. As penas do Shroud se abriram sobre ela e se estenderam em direção a Rosetta e ao garoto, uma cortina viva de escuridão para tirar os dois do centro da clareira exposta, enquanto os olhos dela iam da teia rubra ainda tensa sobre o peito de Atlas ao homem selado entre raízes e sombras, lendo intenção, medo e mentira em cada rosto que a luz dos orbes alcançava. O cheiro podre de anti-magia continuava impregnado na neve, e ela não precisou de ninguém para lhe dizer que aquilo não tinha começado com a chegada de Forger. — Atlas primeiro — disse, e a voz saiu baixa, mas cortou a clareira inteira. — Ninguém arranca essa teia, ninguém quebra mais nada em ninguém até eu entender quem acabou de salvar quem aqui. Forger, você chamou ele de Anticristo e selou três magias dele num golpe só; ótimo, então ele já está contido. Agora prova. Com palavras, não com outro pulso quebrado.
+
+Ela não sacou a lâmina. Com o disfarce desfeito pelo enxame disperso e o Sol de Nicholas ainda chamando olhos para o céu, Amália ergueu dois dedos e chamou os corvos próximos para a própria mente, soltando-os em leque sobre a floresta e a cidadela para enxergar o que a clareira não alcançava: a Caçada pelo Impuro, os batedores, qualquer sinal de um coração sendo arrastado para o zigurate. Enquanto os olhos dela voavam, a voz ficou no chão, firme, distribuindo o que restava de ordem: — Edgar, cobre a gente. Suzanne, as passagens seguras, agora. Rosetta, fica com ele e me diz se a teia está segurando. — E só então voltou o olhar para Forger, sem recuar um passo da frente de Atlas: — Se você veio ajudar, ajuda. Se veio caçar o Percival, a conversa espera o garoto respirar e a gente saber onde está o coração. Eu já vi gente demais ser chamada de monstro antes de alguém perguntar o nome dela.
+
+**Resumo:** Amália se interpõe entre Atlas e Forger, expande o Shroud para cobrir Atlas e Rosetta e impede que a teia rubra de Percival seja arrancada ou que mais violência seja feita antes de entender a cena. Ela exige que Forger prove a acusação de Anticristo com palavras, já que Percival está contido e selado, e usa a corvomancy para vigiar a Caçada, os batedores e sinais do coração enquanto organiza Edgar, Suzanne e Rosetta pela voz.
+
+Recursos Utilizados:
+⤿ Poder passivo: speak no evil — leitura das intenções de Forger e Percival e de possíveis mentiras na acusação, sem confirmação imposta; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — expansão das penas como cortina viva cobrindo Amália, Atlas e Rosetta contra detecção e exposição na clareira.
+⤿ Conhecimento adquirido: Iniciação à Arte da Khemia — percepção da anti-magia impregnada na neve e atenção a resíduos do selo e da armadilha ancestral.
+⤿ Poder ativo: corvomancy: the ashy layer — conexão com corvos próximos para vigiar a Caçada pelo Impuro, batedores e sinais do coração, 1 vez por cena; desvantagem em Percepção por 1 turno após dispersar o bando.
+⤿ Perícia: Análise Tática — leitura da clareira exposta, da teia sobre Atlas e da janela criada pela distração de Nicholas.
+⤿ Perícia: Liderança — ordens diretas a Edgar, Suzanne e Rosetta e contenção do confronto com Forger.
+⤿ Item: Lâmina curta prateada — mantida embainhada; nenhuma ameaça armada contra Forger ou Percival.
+
+### GIF — Lovie Simone
+
+![Lovie Simone como Selah, de rabo de cavalo longo e blusa branca de gola alta, virando o corpo para a câmera, erguendo o queixo e avançando com olhar fixo e firme, sem recuar](https://64.media.tumblr.com/4b5e756990cb5c858feb318b0f597d77/5326779644cbe680-dd/s400x600/bc5726485d3bb5cd0c7014315f5405af042a06f0.gif)
+
+Fonte: post “Lovie Simone as Selah Summers in Selah and The Spades (2019)” no Tumblr, por @phoebedynevors — https://www.tumblr.com/phoebedynevors/627987680973717504/lovie-simone-as-selah-summers-in-selah-and-the
