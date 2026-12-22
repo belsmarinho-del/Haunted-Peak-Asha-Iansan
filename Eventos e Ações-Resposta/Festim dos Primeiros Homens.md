@@ -316,7 +316,7 @@ Recursos Utilizados:
 ⤿ Item: Lâmina curta prateada — mantida embainhada; as mãos ocupadas pressionando o ferimento de Rosetta.
 ⤿ Esquiva: não utilizada neste turno.
 
-### GIF — uivante do viúvo vorpal (Honkai: Star Rail)
+### GIF — uivante do viúvo vorpal (Jujutsu Kaisen)
 
 ![Castorice emergindo de escuridão violeta cercada por borboletas roxas luminosas, com véu escuro esvoaçante como mortalha viva](https://64.media.tumblr.com/932bc1aff3b2880b5788d5ec27336133/9c9f7bdc92b4edfd-b3/s640x960/0ea22d34748465ae958cdba0f5d07d2589ccfda9.gif)
 
