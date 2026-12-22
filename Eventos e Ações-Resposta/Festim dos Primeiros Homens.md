@@ -318,6 +318,6 @@ Recursos Utilizados:
 
 ### GIF — uivante do viúvo vorpal (Honkai: Star Rail)
 
-![Castorice emergindo de escuridão violeta cercada por borboletas roxas luminosas, com véu escuro esvoaçante como mortalha viva](https://64.media.tumblr.com/1120968cf25343a0a178b725e142cafd/3a681699274f6a10-c7/s640x960/8a60f456c4ab8e6f6487bf97615fbee2dbfd2c55.gif)
+![Castorice emergindo de escuridão violeta cercada por borboletas roxas luminosas, com véu escuro esvoaçante como mortalha viva](https://64.media.tumblr.com/932bc1aff3b2880b5788d5ec27336133/9c9f7bdc92b4edfd-b3/s640x960/0ea22d34748465ae958cdba0f5d07d2589ccfda9.gif)
 
-Fonte: gifset do trailer “Epitaph” da Castorice, de Honkai: Star Rail, no Tumblr, por @121231212i — https://www.tumblr.com/121231212i/780231052964823040/honkai-star-rail-castorice-trailer-epitaph
+Fonte: gifset “Epitaph” da Castorice, de Honkai: Star Rail, no Tumblr, por @b1adie — https://www.tumblr.com/b1adie/780233095548911616/death-once-a-pair-of-hands-has-also-split-us-in
