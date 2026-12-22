@@ -295,3 +295,29 @@ Recursos Utilizados:
 ![Mãos enluvadas da Kafka tecendo fios vermelho-rosados brilhantes entre os dedos sobre fundo preto estrelado com redemoinho cósmico roxo, formando uma rede de fios do destino](https://media1.tenor.com/m/WY2_wW2vKdwAAAAC/kafka-hands.gif)
 
 Fonte: GIF da Kafka, de Honkai: Star Rail, no Tenor — https://tenor.com/pt-BR/view/kafka-hands-black-hole-star-threads-gif-6453024678581578204
+
+## Continuação — Rex arrasta Amália e fere Rosetta
+
+Narração de 2026-12-22, nas respostas ao comentário de narração de 2026-12-21 20h03 no post do evento no Facebook. Resumo: Rex testou a barreira de corvos de sombra de Amália e percebeu que ela não cederia à força bruta; chamou Amália de “minha irmã, minha doce Destino”, acusou-a de ter se permitido mudar graças à “Abominação” com quem divide a essência e fechou as mãos, fazendo inúmeros espectros azulados irromperem sobre ela, agarrarem-lhe braços e tronco e arrastarem-na para longe, com o toque dos Primeiros Humanos queimando sua pele como geada em brasa. Acima dela, a silhueta corvina observava em silêncio e um fio dourado começou a se dobrar diante de seus olhos, formando um símbolo inacabado. Com o caminho aberto, Rex atravessou a lâmina negra no estômago de Rosetta; ela agarrou os ombros dele e tentou arrastá-lo para longe com sombras e fios de Magia Selvagem, dizendo a Atlas que estava tudo bem e que o amava. Atlas ergueu um labirinto vivo de pedra que cortou o avanço de Rex, e Rosetta tombou na neve sangrando, pedindo ao filho que fosse embora com os amigos e impedisse o Ritual.
+
+### Ação-resposta da Amália
+
+Amália não lutou contra as mãos dos espectros — ela se desfez nelas. A pele ainda queimava onde o toque dos Primeiros Humanos tinha agarrado braços e tronco, e o símbolo dourado se dobrando diante dos olhos dela ficou para trás quando a silhueta líquida mergulhou na sombra dos galhos retorcidos e emergiu, intangível, do outro lado da clareira, de joelhos na neve ao lado de Rosetta. O frio da travessia mordeu-lhe os ossos outra vez e o mundo voltou torto, mas as mãos dela já estavam sobre o ferimento no estômago da Senhora da Lua, pressionando sem hesitar enquanto o sangue tingia a neve de rubro. — Não. Você não vai fazer isso com ele — disse, olhando Rosetta nos olhos para mantê-la ali, presente, acordada. — Você não se despede do seu filho na minha frente, Rosetta. Fica. Olha pra mim e fica.
+
+Então a sombra de Rosetta se ergueu. Grandes ovelhas de lã de pura escuridão se enrolaram ao redor do corpo dela como mortalhas vivas, absorvendo o peso, o frio e o impacto, enquanto ao redor da clareira as silhuetas dos espectros ganharam presas: chacais e cães tricéfalos de sombra saltaram sobre os Primeiros Humanos pelos pontos cegos, rasgando e drenando o fôlego deles a cada mordida, e tudo o que roubavam voltava em novas ovelhas correndo para reforçar o escudo sobre Rosetta e fechar o que pudesse ser fechado do ferimento. Amália manteve as mãos pressionando, sem soltar, sem recuar, com a enxaqueca do destino ainda ecoando atrás dos olhos e a Matrona em silêncio sobre os galhos. — Atlas, mantém esse labirinto de pé — chamou, sem tirar os olhos da mãe dele. — Sua mãe não morre hoje. Não enquanto eu estiver aqui.
+
+**Resumo:** Arrastada pelos espectros azulados, Amália se dissolve nas sombras e emerge ao lado de Rosetta, pressionando o ferimento no estômago dela e mantendo-a acordada. Com o uivante do viúvo vorpal, ovelhas umbrais envolvem Rosetta para absorver impacto e curar, alimentadas pelo que os chacais de sombra drenam dos espectros, enquanto ela manda Atlas manter o labirinto de pé.
+
+Recursos Utilizados:
+⤿ Ação 1 — Poder ativo: shadow stride: umbral traversal — nova travessia dentro da janela de até 3 turnos da ativação anterior, dissolvendo-se das mãos dos espectros e emergindo ao lado de Rosetta; tributo de hipotermia, calafrios e desorientação, com desvantagem em Percepção e Destreza por 2 turnos.
+⤿ Ação 2 — Poder ativo: uivante do viúvo vorpal — ovelhas umbrais enroladas ao redor de Rosetta absorvendo impacto e curando ferimentos, reforçadas pela energia drenada pelos chacais e cães tricéfalos de sombra que atacam os espectros; matilha ativa por até 2 turnos, sem resultado imposto. Tributo ao término: sombra com peso colossal ancorada no solo por 2 turnos, com paralisia motora severa, impedindo deslocamentos e esquivas.
+⤿ Poder passivo: speak no evil — leitura da intenção de Rex ao chamá-la de irmã e Destino; ressoar de atordoamento não ativado.
+⤿ Relíquia: Shroud of the Plumed Shadow — penas despertas sobre os ombros na neve; nenhuma ocultação acionada.
+⤿ Item: Lâmina curta prateada — mantida embainhada; as mãos ocupadas pressionando o ferimento de Rosetta.
+⤿ Esquiva: não utilizada neste turno.
+
+### GIF — uivante do viúvo vorpal (Honkai: Star Rail)
+
+![Fera lupina de juba branca e armadura escura com uma lâmina enorme e serrilhada atravessando o primeiro plano](https://media1.tenor.com/m/nR-SDdvKpp0AAAAd/feixiao-feixiao-hsr.gif)
+
+Fonte: GIF de Honkai: Star Rail no Tenor — https://tenor.com/pt-BR/view/feixiao-feixiao-hsr-hoolay-hsr-honkai-star-rail-gif-11321928576452437661
