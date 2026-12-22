@@ -318,6 +318,6 @@ Recursos Utilizados:
 
 ### GIF — uivante do viúvo vorpal (Honkai: Star Rail)
 
-![Fera lupina de juba branca e armadura escura com uma lâmina enorme e serrilhada atravessando o primeiro plano](https://media1.tenor.com/m/nR-SDdvKpp0AAAAd/feixiao-feixiao-hsr.gif)
+![Castorice emergindo de escuridão violeta cercada por borboletas roxas luminosas, com véu escuro esvoaçante como mortalha viva](https://64.media.tumblr.com/1120968cf25343a0a178b725e142cafd/3a681699274f6a10-c7/s640x960/8a60f456c4ab8e6f6487bf97615fbee2dbfd2c55.gif)
 
-Fonte: GIF de Honkai: Star Rail no Tenor — https://tenor.com/pt-BR/view/feixiao-feixiao-hsr-hoolay-hsr-honkai-star-rail-gif-11321928576452437661
+Fonte: gifset do trailer “Epitaph” da Castorice, de Honkai: Star Rail, no Tumblr, por @121231212i — https://www.tumblr.com/121231212i/780231052964823040/honkai-star-rail-castorice-trailer-epitaph
